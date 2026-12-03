@@ -1,0 +1,61 @@
+# Course data and downloaded archives
+/code/Dataset/
+/code/Dataset.zip
+
+# Course-only report with private video frames and annotated examples
+/code/report/
+
+# Environments and download caches
+/code/.venv/
+/code/.uv-cache/
+/code/.cache/
+/code/.python-build/
+
+# Locally cloned dependency (maintained in its own Git repository)
+/code/LlamaFactory/
+
+# Model weights, checkpoints, and generated experiment artifacts
+/code/models/
+/code/checkpoints/
+/code/outputs/
+/code/runs/
+/code/logs/
+/code/wandb/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.onnx
+*.gguf
+
+# Private media and preprocessed datasets, including accidentally copied files
+*.mp4
+*.mov
+*.wav
+*.flac
+*.arrow
+*.parquet
+*.zip
+*.tar
+*.tar.gz
+
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local credentials and editor files
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.pem
+*.key
