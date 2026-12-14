@@ -1,0 +1,52 @@
+# FIX-PACK v3.3 — 推荐默认（先跑通"引导真的能改变输出"，再调目标权重）
+out_dir: outputs/run
+sd_ckpt: runwayml/stable-diffusion-inpainting
+if_pack: buffalo_l
+res: 512
+steps: 45
+# ---- 引导 ----
+# 每步位移 w = guide_scale × schedule(t)；解析优先级:
+#   FACEANON_GUIDE_SCALE(env) > guide_scale > guide_unit×lam
+guide_scale: 0.1          # 主旋钮: 先扫 0.1 / 0.2 / 0.4
+guide_unit: 0.01
+lam: 0.8                  # 旧旋钮（被 guide_scale 覆盖）
+guide_schedule: late      # 晚段权重高（w=scale×(1-σ_t)）——修复"看不见"的关键
+guide_from: 0
+guide_until: 999          # >=实际步数 = 全程参与；不要再写 15 之类（会把后段切掉）
+guide_take_every: 1
+grad_clip: 1.0            # 兼容保留
+text_cfg: 5.0
+prompt: "a photo of a person's face, realistic, high quality, sharp, natural lighting"
+negative_prompt: "blurry, low quality, distorted, artifacts, cartoon, painting"
+seed: 0
+mask_mode: hull
+keep_regions: []
+dilate: 21
+num_candidates: 8
+alpha: 1.0
+beta: 1.0
+gamma: 0.5
+# ---- 损失权重 ----
+# 跑通后可换"选择性搬运"目标组: w_attr 2.5 / w_anchor 0 / w_anon 1.5 / tau_anon 0.1
+w_preserve: 1.0
+w_anon: 1.0
+w_attr: 1.0
+w_qual: 0.5
+w_tv: 0.2
+w_anchor: 0.5
+tau_anon: 0.30
+e_backbone: resnet18
+e_layer: layer3
+e_crop: 1.0
+e_center: false
+lpips_net: alex
+refine_iters: 120
+refine_lr: 0.02
+# ---- LoRA（微调后的 G；空=原始预训练 G）----
+lora_path: "models/lora_g_arc1000_v6.pt"
+lora_rank: 16
+lora_alpha: 16.0
+arcface_onnx: models/w600k_r50.onnx
+id_backend: auto
+variant: fp16
+det_size: 640

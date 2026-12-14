@@ -1,0 +1,36 @@
+# Caches and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.cache/
+
+# Data and generated artifacts
+face_data/
+outputs/
+logs/
+hf_cache/
+submission.csv
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+*.bin
+third_party/Face-Anonymization/assets/face_parsing/*.pth
+
+# Archives and temporary files
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.log
+*.pid
+*.tmp
+*.bak
+~$*
+.DS_Store
+Thumbs.db

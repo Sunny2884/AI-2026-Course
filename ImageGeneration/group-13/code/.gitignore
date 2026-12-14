@@ -1,0 +1,52 @@
+# Python / editor
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Datasets (only manifests/README are tracked)
+face_data/
+data/*
+!data/README.md
+dataset/
+DATA_orign/
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+*.bin
+models/*
+!models/README.md
+semantic_v1/models/*
+!semantic_v1/models/README.md
+third_party/Face-Anonymization/assets/face_parsing/*.pth
+
+# Generated artifacts and logs
+outputs/
+logs/
+semantic_v1/data/
+semantic_v1/logs/
+hf_cache/
+build/
+dist/
+*.log
+*.pid
+
+# Local temporary files
+*.tmp
+*.bak
+~$*

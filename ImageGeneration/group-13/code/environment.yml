@@ -1,0 +1,25 @@
+﻿name: faceanon
+channels: [defaults, conda-forge]
+dependencies:
+  - python=3.10
+  - pip
+  - numpy=1.26.4
+  - scipy
+  - scikit-image
+  - scikit-learn
+  - opencv
+  - pyyaml
+  - pandas
+  - requests
+  - tqdm
+  - pip:
+      - torch==2.2.2
+      - torchvision==0.17.2
+      - diffusers==0.27.2
+      - transformers==4.40.2
+      - accelerate==0.30.1
+      - insightface==0.7.3
+      - onnxruntime-gpu==1.17.1
+      - lpips==0.1.4
+      - facenet-pytorch==2.5.3
+      - gradio==4.44.0
