@@ -1,6 +1,6 @@
 # RGB-D 小目标实例分割
 
-这是 `ccc-dev` 分支的课程项目。输入 1024×1024 的 RGB 图像、配准深度图和相机内参，输出每个零件的实例掩码与置信度。评估指标为 Mask APₛ@[0.50:0.95]。
+这是第 18 组的课程项目，提交分支为 `group-18`。输入 1024×1024 的 RGB 图像、配准深度图和相机内参，输出每个零件的实例掩码与置信度。评估指标为 Mask APₛ@[0.50:0.95]。
 
 项目以 MaskDINO 为基础，将深度几何特征与 RGB 特征融合。推理时合并全图和四个局部视野的预测，在原图尺度修正掩码边界，再按掩码质量调整置信度。
 
@@ -12,7 +12,7 @@
 
 ## 环境与输入
 
-使用 Linux、Python 3.10、PyTorch 2.6.0（CUDA 12.4）和 TorchVision 0.21.0。全分辨率推理建议使用约 24 GB 显存的 NVIDIA GPU。以下命令从仓库根目录运行，编译前将 `CUDA_HOME` 指向 CUDA Toolkit。
+使用 Linux、Python 3.10、PyTorch 2.6.0（CUDA 12.4）和 TorchVision 0.21.0。全分辨率推理建议使用约 24 GB 显存的 NVIDIA GPU。以下命令均在本 README 所在的 `code/` 目录内运行；若当前位于课程仓库根目录，请先执行 `cd ImageSegmentation/group-18/code`。编译前将 `CUDA_HOME` 指向 CUDA Toolkit。
 
 ```bash
 git clone https://github.com/IDEA-Research/MaskDINO.git ../MaskDINO
@@ -41,7 +41,7 @@ python maskdino/apply_torch_compat.py ../MaskDINO
 
 ## 运行
 
-在仓库根目录设置路径，替换以下示例中的绝对路径。
+在 `ImageSegmentation/group-18/code/` 目录设置路径，替换以下示例中的绝对路径。
 
 ```bash
 export CCC_MASKDINO_SRC="$(cd ../MaskDINO && pwd)"

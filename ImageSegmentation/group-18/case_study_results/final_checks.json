@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "coverage": {
+    "T0": 128,
+    "T1": 128,
+    "T2": 128,
+    "T3": 128,
+    "T4": 128
+  },
+  "workers_completed": 4,
+  "checkpoint_unchanged": true,
+  "ground_truth_hash_verified": true,
+  "inference_sources_unchanged": true,
+  "reference_prediction_check": "passed",
+  "cases": 8,
+  "case_figures_visually_reviewed": true,
+  "matching": "one-to-one; score>=0.25; IoU>=0.50"
+}

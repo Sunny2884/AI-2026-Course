@@ -41,6 +41,8 @@ Python3.10、PyTorch2.6.0+CUDA12.4、TorchVision0.21.0，其余依赖见 `requir
 
 ## 运行
 
+以下命令从 `ImageSegmentation/group-18/code/` 目录开始执行，再进入 `maskdino/`。
+
 ```bash
 cd maskdino
 export CCC_MASKDINO_SRC=/path/to/MaskDINO

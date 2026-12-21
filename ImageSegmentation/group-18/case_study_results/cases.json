@@ -1,0 +1,618 @@
+[
+  {
+    "case_id": "case_01",
+    "kind": "\u5c0f\u76ee\u6807\uff1a\u51e0\u4f55\u6b8b\u5dee\u7684\u4f5c\u7528",
+    "other": "T1",
+    "direction": "gain",
+    "index": 64,
+    "image_id": 202108001,
+    "gt_id": 2414,
+    "source_annotation_id": 20210800100029,
+    "area": 73.0,
+    "bbox": [
+      550.0,
+      797.0,
+      35.0,
+      3.0
+    ],
+    "variants": {
+      "T0": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.9863013698630136,
+        "iou": 0.9863013698630136,
+        "score": 0.3835623562335968,
+        "candidate_id": "full:BR:14",
+        "view": "BR",
+        "overlapping_candidates50": 1
+      },
+      "T1": {
+        "matched50": false,
+        "matched75": false,
+        "best_iou": 0.0,
+        "iou": 0.0,
+        "score": null,
+        "candidate_id": null,
+        "view": null,
+        "overlapping_candidates50": 0
+      },
+      "T2": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.9864864864864865,
+        "iou": 0.9864864864864865,
+        "score": 0.39260292053222656,
+        "candidate_id": "unit_gate:BR:16",
+        "view": "BR",
+        "overlapping_candidates50": 1
+      },
+      "T3": {
+        "matched50": false,
+        "matched75": false,
+        "best_iou": 0.0,
+        "iou": 0.0,
+        "score": null,
+        "candidate_id": null,
+        "view": null,
+        "overlapping_candidates50": 0
+      },
+      "T4": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.9863013698630136,
+        "iou": 0.9863013698630136,
+        "score": 0.3835623562335968,
+        "candidate_id": "full:BR:14",
+        "view": "BR",
+        "overlapping_candidates50": 2
+      }
+    },
+    "figure": "figures/case_01_202108001.png",
+    "pdf": "figures/case_01_202108001.pdf",
+    "crop_xyxy": [
+      519,
+      750,
+      615,
+      846
+    ]
+  },
+  {
+    "case_id": "case_02",
+    "kind": "\u7a7a\u95f4\u95e8\u63a7\u7684\u4f5c\u7528",
+    "other": "T2",
+    "direction": "gain",
+    "index": 17,
+    "image_id": 201997003,
+    "gt_id": 919,
+    "source_annotation_id": 20199700300025,
+    "area": 4616.0,
+    "bbox": [
+      266.0,
+      612.0,
+      120.0,
+      58.0
+    ],
+    "variants": {
+      "T0": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.9769280068361461,
+        "iou": 0.9769280068361461,
+        "score": 0.7527257204055786,
+        "candidate_id": "full:full:2",
+        "view": "full",
+        "overlapping_candidates50": 1
+      },
+      "T1": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.9685574676014447,
+        "iou": 0.9685574676014447,
+        "score": 0.6745266914367676,
+        "candidate_id": "no_geometry:full:2",
+        "view": "full",
+        "overlapping_candidates50": 1
+      },
+      "T2": {
+        "matched50": false,
+        "matched75": false,
+        "best_iou": 0.00043606235691703914,
+        "iou": 0.00043606235691703914,
+        "score": 0.7907520532608032,
+        "candidate_id": "unit_gate:full:1",
+        "view": "full",
+        "overlapping_candidates50": 0
+      },
+      "T3": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.9769280068361461,
+        "iou": 0.9769280068361461,
+        "score": 0.7527257204055786,
+        "candidate_id": "full:full:2",
+        "view": "full",
+        "overlapping_candidates50": 1
+      },
+      "T4": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.9769280068361461,
+        "iou": 0.9769280068361461,
+        "score": 0.7527257204055786,
+        "candidate_id": "full:full:2",
+        "view": "full",
+        "overlapping_candidates50": 1
+      }
+    },
+    "figure": "figures/case_02_201997003.png",
+    "pdf": "figures/case_02_201997003.pdf",
+    "crop_xyxy": [
+      224,
+      539,
+      428,
+      743
+    ]
+  },
+  {
+    "case_id": "case_03",
+    "kind": "\u5c0f\u76ee\u6807\uff1a\u56db\u89d2\u88c1\u526a\u89c6\u91ce\u7684\u4f5c\u7528",
+    "other": "T3",
+    "direction": "gain",
+    "index": 4,
+    "image_id": 201968002,
+    "gt_id": 237,
+    "source_annotation_id": 20196800200087,
+    "area": 966.0,
+    "bbox": [
+      797.0,
+      541.0,
+      50.0,
+      26.0
+    ],
+    "variants": {
+      "T0": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.9917440660474717,
+        "iou": 0.9917440660474717,
+        "score": 0.922002911567688,
+        "candidate_id": "full:BR:14",
+        "view": "BR",
+        "overlapping_candidates50": 1
+      },
+      "T1": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.8764044943820225,
+        "iou": 0.8764044943820225,
+        "score": 0.896040678024292,
+        "candidate_id": "no_geometry:BR:31",
+        "view": "BR",
+        "overlapping_candidates50": 1
+      },
+      "T2": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.9411157024793388,
+        "iou": 0.9411157024793388,
+        "score": 0.9199658632278442,
+        "candidate_id": "unit_gate:BR:10",
+        "view": "BR",
+        "overlapping_candidates50": 1
+      },
+      "T3": {
+        "matched50": false,
+        "matched75": false,
+        "best_iou": 0.0025010421008753647,
+        "iou": 0.0025010421008753647,
+        "score": 0.7388898730278015,
+        "candidate_id": "full:full:2",
+        "view": "full",
+        "overlapping_candidates50": 0
+      },
+      "T4": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.9917440660474717,
+        "iou": 0.9917440660474717,
+        "score": 0.922002911567688,
+        "candidate_id": "full:BR:14",
+        "view": "BR",
+        "overlapping_candidates50": 2
+      }
+    },
+    "figure": "figures/case_03_201968002.png",
+    "pdf": "figures/case_03_201968002.pdf",
+    "crop_xyxy": [
+      774,
+      506,
+      870,
+      602
+    ]
+  },
+  {
+    "case_id": "case_04",
+    "kind": "NMS \u53bb\u91cd\u4e0e\u5019\u9009\u4fdd\u7559",
+    "other": "T4",
+    "direction": "gain",
+    "index": 2,
+    "image_id": 201963006,
+    "gt_id": 91,
+    "source_annotation_id": 20196300600004,
+    "area": 902.0,
+    "bbox": [
+      273.0,
+      608.0,
+      47.0,
+      47.0
+    ],
+    "variants": {
+      "T0": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.9835886214442013,
+        "iou": 0.9835886214442013,
+        "score": 0.8168177008628845,
+        "candidate_id": "full:BL:22",
+        "view": "BL",
+        "overlapping_candidates50": 1
+      },
+      "T1": {
+        "matched50": false,
+        "matched75": false,
+        "best_iou": 0.3143285821455364,
+        "iou": 0.3143285821455364,
+        "score": 0.6650320887565613,
+        "candidate_id": "no_geometry:full:1",
+        "view": "full",
+        "overlapping_candidates50": 0
+      },
+      "T2": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.9835886214442013,
+        "iou": 0.9835886214442013,
+        "score": 0.842406690120697,
+        "candidate_id": "unit_gate:BL:25",
+        "view": "BL",
+        "overlapping_candidates50": 1
+      },
+      "T3": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.9469613259668508,
+        "iou": 0.9469613259668508,
+        "score": 0.25775134563446045,
+        "candidate_id": "full:full:57",
+        "view": "full",
+        "overlapping_candidates50": 1
+      },
+      "T4": {
+        "matched50": false,
+        "matched75": false,
+        "best_iou": 0.0,
+        "iou": 0.0,
+        "score": null,
+        "candidate_id": null,
+        "view": null,
+        "overlapping_candidates50": 0
+      }
+    },
+    "figure": "figures/case_04_201963006.png",
+    "pdf": "figures/case_04_201963006.pdf",
+    "crop_xyxy": [
+      248,
+      583,
+      344,
+      679
+    ]
+  },
+  {
+    "case_id": "case_05",
+    "kind": "\u540c\u4e00\u76ee\u6807\u7684\u8de8\u89c6\u91ce\u91cd\u590d\u9884\u6d4b",
+    "other": "T4",
+    "direction": "gain",
+    "index": 67,
+    "image_id": 202116004,
+    "gt_id": 2451,
+    "source_annotation_id": 20211600400012,
+    "area": 91.0,
+    "bbox": [
+      582.0,
+      606.0,
+      26.0,
+      11.0
+    ],
+    "variants": {
+      "T0": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.8541666666666666,
+        "iou": 0.8541666666666666,
+        "score": 0.4179418981075287,
+        "candidate_id": "full:BL:38",
+        "view": "BL",
+        "overlapping_candidates50": 1
+      },
+      "T1": {
+        "matched50": false,
+        "matched75": false,
+        "best_iou": 0.01984732824427481,
+        "iou": 0.01984732824427481,
+        "score": 0.7947738170623779,
+        "candidate_id": "no_geometry:full:12",
+        "view": "full",
+        "overlapping_candidates50": 0
+      },
+      "T2": {
+        "matched50": true,
+        "matched75": false,
+        "best_iou": 0.5161290322580645,
+        "iou": 0.5161290322580645,
+        "score": 0.48259562253952026,
+        "candidate_id": "unit_gate:full:12",
+        "view": "full",
+        "overlapping_candidates50": 1
+      },
+      "T3": {
+        "matched50": true,
+        "matched75": false,
+        "best_iou": 0.5161290322580645,
+        "iou": 0.5161290322580645,
+        "score": 0.39813435077667236,
+        "candidate_id": "full:full:14",
+        "view": "full",
+        "overlapping_candidates50": 1
+      },
+      "T4": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.8829787234042553,
+        "iou": 0.8541666666666666,
+        "score": 0.4179418981075287,
+        "candidate_id": "full:BL:38",
+        "view": "BL",
+        "overlapping_candidates50": 12
+      }
+    },
+    "figure": "figures/case_05_202116004.png",
+    "pdf": "figures/case_05_202116004.pdf",
+    "crop_xyxy": [
+      547,
+      563,
+      643,
+      659
+    ]
+  },
+  {
+    "case_id": "case_06",
+    "kind": "\u51e0\u4f55\u6b8b\u5dee\u6539\u5584\u63a9\u7801\u8d34\u5408",
+    "other": "T1",
+    "direction": "gain",
+    "index": 69,
+    "image_id": 202123007,
+    "gt_id": 2491,
+    "source_annotation_id": 20212300700008,
+    "area": 18177.0,
+    "bbox": [
+      378.0,
+      588.0,
+      175.0,
+      178.0
+    ],
+    "variants": {
+      "T0": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.9794162491831845,
+        "iou": 0.9794162491831845,
+        "score": 0.8886808753013611,
+        "candidate_id": "full:full:12",
+        "view": "full",
+        "overlapping_candidates50": 1
+      },
+      "T1": {
+        "matched50": true,
+        "matched75": false,
+        "best_iou": 0.5087634925724057,
+        "iou": 0.5087634925724057,
+        "score": 0.7274415493011475,
+        "candidate_id": "no_geometry:full:4",
+        "view": "full",
+        "overlapping_candidates50": 1
+      },
+      "T2": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.9794628751974723,
+        "iou": 0.9794628751974723,
+        "score": 0.8604490160942078,
+        "candidate_id": "unit_gate:full:9",
+        "view": "full",
+        "overlapping_candidates50": 1
+      },
+      "T3": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.9794162491831845,
+        "iou": 0.9794162491831845,
+        "score": 0.8886808753013611,
+        "candidate_id": "full:full:12",
+        "view": "full",
+        "overlapping_candidates50": 1
+      },
+      "T4": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.9794162491831845,
+        "iou": 0.9794162491831845,
+        "score": 0.8886808753013611,
+        "candidate_id": "full:full:12",
+        "view": "full",
+        "overlapping_candidates50": 1
+      }
+    },
+    "figure": "figures/case_06_202123007.png",
+    "pdf": "figures/case_06_202123007.pdf",
+    "crop_xyxy": [
+      314,
+      526,
+      616,
+      828
+    ]
+  },
+  {
+    "case_id": "case_07",
+    "kind": "\u5931\u8d25\u6848\u4f8b\uff1a\u5b8c\u6574\u6a21\u578b\u4e0d\u5982\u5173\u95ed\u51e0\u4f55",
+    "other": "T1",
+    "direction": "regression",
+    "index": 16,
+    "image_id": 201996001,
+    "gt_id": 886,
+    "source_annotation_id": 20199600100036,
+    "area": 2628.0,
+    "bbox": [
+      630.0,
+      359.0,
+      72.0,
+      70.0
+    ],
+    "variants": {
+      "T0": {
+        "matched50": false,
+        "matched75": false,
+        "best_iou": 0.0,
+        "iou": 0.0,
+        "score": null,
+        "candidate_id": null,
+        "view": null,
+        "overlapping_candidates50": 0
+      },
+      "T1": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.9756006006006006,
+        "iou": 0.9756006006006006,
+        "score": 0.8585672378540039,
+        "candidate_id": "no_geometry:full:2",
+        "view": "full",
+        "overlapping_candidates50": 1
+      },
+      "T2": {
+        "matched50": false,
+        "matched75": false,
+        "best_iou": 0.0,
+        "iou": 0.0,
+        "score": null,
+        "candidate_id": null,
+        "view": null,
+        "overlapping_candidates50": 0
+      },
+      "T3": {
+        "matched50": false,
+        "matched75": false,
+        "best_iou": 0.0,
+        "iou": 0.0,
+        "score": null,
+        "candidate_id": null,
+        "view": null,
+        "overlapping_candidates50": 0
+      },
+      "T4": {
+        "matched50": false,
+        "matched75": false,
+        "best_iou": 0.0,
+        "iou": 0.0,
+        "score": null,
+        "candidate_id": null,
+        "view": null,
+        "overlapping_candidates50": 0
+      }
+    },
+    "figure": "figures/case_07_201996001.png",
+    "pdf": "figures/case_07_201996001.pdf",
+    "crop_xyxy": [
+      605,
+      333,
+      727,
+      455
+    ]
+  },
+  {
+    "case_id": "case_08",
+    "kind": "\u5931\u8d25\u6848\u4f8b\uff1a\u5b8c\u6574\u6a21\u578b\u4e0d\u5982\u56fa\u5b9a\u95e8\u63a7",
+    "other": "T2",
+    "direction": "regression",
+    "index": 81,
+    "image_id": 202144007,
+    "gt_id": 2647,
+    "source_annotation_id": 20214400700006,
+    "area": 4983.0,
+    "bbox": [
+      542.0,
+      691.0,
+      138.0,
+      99.0
+    ],
+    "variants": {
+      "T0": {
+        "matched50": false,
+        "matched75": false,
+        "best_iou": 0.0027121270825261525,
+        "iou": 0.0027121270825261525,
+        "score": 0.8655580282211304,
+        "candidate_id": "full:full:5",
+        "view": "full",
+        "overlapping_candidates50": 0
+      },
+      "T1": {
+        "matched50": false,
+        "matched75": false,
+        "best_iou": 0.0038881748071979434,
+        "iou": 0.0038881748071979434,
+        "score": 0.8460583090782166,
+        "candidate_id": "no_geometry:full:3",
+        "view": "full",
+        "overlapping_candidates50": 0
+      },
+      "T2": {
+        "matched50": true,
+        "matched75": true,
+        "best_iou": 0.9557609123082973,
+        "iou": 0.9557609123082973,
+        "score": 0.2525407373905182,
+        "candidate_id": "unit_gate:full:82",
+        "view": "full",
+        "overlapping_candidates50": 1
+      },
+      "T3": {
+        "matched50": false,
+        "matched75": false,
+        "best_iou": 0.0027121270825261525,
+        "iou": 0.0027121270825261525,
+        "score": 0.8655580282211304,
+        "candidate_id": "full:full:5",
+        "view": "full",
+        "overlapping_candidates50": 0
+      },
+      "T4": {
+        "matched50": false,
+        "matched75": false,
+        "best_iou": 0.0027121270825261525,
+        "iou": 0.0027121270825261525,
+        "score": 0.8655580282211304,
+        "candidate_id": "full:full:5",
+        "view": "full",
+        "overlapping_candidates50": 0
+      }
+    },
+    "figure": "figures/case_08_202144007.png",
+    "pdf": "figures/case_08_202144007.pdf",
+    "crop_xyxy": [
+      494,
+      623,
+      728,
+      857
+    ]
+  }
+]
