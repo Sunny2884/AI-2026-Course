@@ -20,49 +20,88 @@
 
 ## 快速运行
 
-### 在 CPU 上复核上表
+### 1. 准备环境
 
-从课程仓库根目录执行。已验证 Linux、Python 3.13.5。此路径只需 NumPy 和 pycocotools，无需显卡、课程数据包或模型权重。
+从课程仓库根目录开始。已在 Linux 和 Python 3.13.5 下验证。进入 `code/` 后，请在同一虚拟环境中执行后续命令。复核已有结果请继续第 2 步，使用 GPU 重新推理可跳到第 3 步。
 
 ```bash
 cd ImageSegmentation/group-21/code
 python3.13 -m venv .venv
 source .venv/bin/activate
+```
+
+### 2. CPU 快速复核
+
+```bash
 python -m pip install -r requirements-demo.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 python demo.py
 ```
 
-[demo.py](code/demo.py) 读取两张图的 [三份样例预测 CSV](results/predictions/) 和 [三个目标的压缩 RLE 标注](results/cases.json)，校验提交格式并重新计算 9 个 IoU。输出中 `*` 表示未匹配。这里使用已保存的模型输出。
+[demo.py](code/demo.py) 读取随仓库提供的[预测 CSV](results/predictions/) 和[真实掩码](results/cases.json)，重算三个小目标在 S0、S1、S4 下的 9 个 IoU，无需模型权重或课程数据包。`*` 表示未匹配。S4 三行应依次为 `0.9680`、`0.9958`、`0.0010*`。
 
-### 使用 GPU 重新推理
+### 3. GPU 环境与权重
 
-以下命令沿用上面的 `code/` 目录和虚拟环境。安装完整依赖（PyTorch 2.7.1、Transformers 4.53.2 等），按 [权重说明](code/docs/model_weights.md) 放好 S4 的两个文件。推荐使用具有充足显存的 NVIDIA GPU，原实验使用单张 A100 40 GB。
+完整方法为 S4。安装包含 PyTorch 2.7.1 和 Transformers 4.53.2 的依赖，选择空闲显卡。示例使用第 0 张卡，单卡推理已在 A100 和 A800 上验证。
 
 ```bash
 python -m pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
-python tools/predict_dpseg.py check-manifest --stage S4 --verify-weights
-python -m unittest discover -s tests
+export CUDA_VISIBLE_DEVICES=0
+python -c "import torch; print(torch.cuda.get_device_name(0))"
+mkdir -p pretrained/dpseg_weights/swin-large
 ```
 
-使用带标注的课程 `blender.zip` 复现上表。将路径替换为本机归档，保持压缩包原样。索引从 0 开始，1638 和 1749 对应图像 202532007 和 202553006。
+从 [weights-v2](https://huggingface.co/Lemma456/DPSeg/tree/weights-v2/swin-large) 或[镜像下载页](code/docs/model_weights.md)下载以下两个文件，保留原名放入刚创建的目录。
+
+- `dpseg_rgbd_swin_l_depth_e15.safetensors` 为 RGB-D 基座。
+- `dpseg_points_swin_l_e06.safetensors` 为深度感知点头。
+
+运行校验，确认输出中的 `weights_verified` 为 `true`。下面两种推理方式任选其一。每次运行请为 `--output` 指定尚不存在的目录。
+
+```bash
+python tools/predict_dpseg.py check-manifest --stage S4 --verify-weights
+```
+
+### 4. GPU 推理
+
+**方式 A - 使用自己的 RGB-D 图像**
+
+将路径替换成已配准的 1024 × 1024 RGB 图和单通道 uint16 深度 PNG。深度应为沿相机光轴的距离，`--depth-scale-m` 表示每个深度单位对应的米数。示例为 0.0001 米，若原始单位为毫米则改为 0.001。默认深度值 0 无效，其他无效值可通过 `--depth-invalid` 指定。
+
+```bash
+python tools/predict_dpseg.py pair --stage S4 \
+  --rgb /path/to/rgb.png --depth /path/to/depth.png \
+  --depth-scale-m 0.0001 --output outputs/pair
+```
+
+**方式 B - 从课程归档复现三个展示目标**
+
+将 `COURSE_ZIP` 设为课程提供的带标注归档路径，无需解压。索引从 0 开始，1638 和 1749 对应图像 202532007 和 202553006。
 
 ```bash
 export COURSE_ZIP=/path/to/blender.zip
-CUDA_VISIBLE_DEVICES=0 python tools/predict_dpseg.py dataset \
+python tools/predict_dpseg.py dataset --stage S4 \
   --archive "$COURSE_ZIP" --split test --indices 1638,1749 \
-  --stage S4 --output outputs/s4-demo
+  --output outputs/s4-demo
 python demo.py --submission outputs/s4-demo/submission.csv
 ```
 
-`New` 列显示本次模型输出与 GT 的 IoU。运行全量评测时使用新目录。
+在输出表中对照 `New` 和 `S4` 两列，分别查看本次推理和归档预测的 IoU。
+
+两种方式都会在各自输出目录生成 `submission.csv` 和 `predictions.jsonl`。其中 CSV 的两列为 `image_id` 和 `PredictionString`。后者保存类别、置信度与 COCO 压缩 RLE 掩码组成的 JSON 列表。单张输入默认使用图像编号 1，可通过 `--image-id` 指定编号。单图和两张样例的 CSV 只包含所选图像，不能用作完整测试集提交。
+
+### 5. 全量评测（可选）
+
+使用方式 B 的 `COURSE_ZIP` 评测全部 2,112 张本地测试图。只有带标注的完整划分可使用 `--evaluate`。
 
 ```bash
-CUDA_VISIBLE_DEVICES=0 python tools/predict_dpseg.py dataset \
+python tools/predict_dpseg.py dataset --stage S4 \
   --archive "$COURSE_ZIP" --split test --all --evaluate \
-  --stage S4 --output outputs/s4-test
+  --output outputs/s4-test
 ```
 
-预测写入 `submission.csv` 和 `predictions.jsonl`，全量评测额外生成 `evaluation.json`。每次运行请使用尚不存在的输出目录。无课程归档时可按 [单张 RGB-D 推理说明](code/docs/model_weights.md#单张输入) 处理自己的图像。
+在 `outputs/s4-test/evaluation.json` 的 `metrics` 中查看 `mask_ap_small`、`mask_ar_small` 和 `mask_ap`。验证集评测请改用 `--split val` 并更换输出目录。
+
+复现下表其他配置时，更改 `--stage` 和 `--output`，按[权重对照表](code/docs/model_weights.md)选择对应文件。安装完整依赖后可用 `python -m unittest discover -s tests` 运行单元测试。
 
 ## 全量结果与消融
 
