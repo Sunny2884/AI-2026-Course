@@ -1,0 +1,3 @@
+# Preserve the exact source and configuration bytes checked by check-manifest.
+code/** -text
+*.webp binary

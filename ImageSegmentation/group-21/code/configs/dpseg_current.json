@@ -1,0 +1,453 @@
+{
+  "schema": "dpseg-current-v1",
+  "created_at_utc": "2026-11-06T10:14:40.956497+00:00",
+  "status": "current_default_adopted",
+  "default": {
+    "strategy": "global_guard_edge_consensus",
+    "overlap": 0.4,
+    "overlap_config": "overlap40",
+    "tile_size_px": 640,
+    "tiles": 4,
+    "include_whole_image": true,
+    "views_including_whole": 5,
+    "point_refinement": true,
+    "probability_depth_refinement": true,
+    "max_detections": 100
+  },
+  "model": {
+    "backbone": "Swin-Large",
+    "depth_encoding": "depth",
+    "configuration": "swinl_depth_no_k",
+    "base_epoch": 15,
+    "depth_point_head_epoch": 6,
+    "input_keys": [
+      "image",
+      "depth_m",
+      "depth_valid"
+    ],
+    "camera_intrinsics_used": false,
+    "xyz_backprojection": false,
+    "precision": "fp32",
+    "tf32": false
+  },
+  "protocol": {
+    "path": "reports/course_swinl_guarded_merge640_v1/protocol.json",
+    "sha256": "faa7e01fd67b79b8a0715a3ef850690d132b6c5def23bf4f04413540ffca7808"
+  },
+  "system_protocol": {
+    "path": "reports/course_swinl_depth_no_k_v1/swinl_depth_no_k/protocol_system.json",
+    "sha256": "b0d7f0588a476c82204d0c9bde79ea29357747fb7c7caad779fabadf369ab568"
+  },
+  "weights": {
+    "base": {
+      "path": "reports/course_swinl_depth_no_k_v1/swinl_depth_no_k/base15/final.pt",
+      "sha256": "9cb107dd389ee5df08cad28da63708a274cb45345cf566ee6f682be516f44af8"
+    },
+    "heads": {
+      "path": "reports/course_swinl_depth_no_k_v1/swinl_depth_no_k/points6/heads_epoch_06.pt",
+      "sha256": "86124a11728e805a907e9cf41f9f4422a55787be482363e400b21901415d5783"
+    }
+  },
+  "source_sha256": {
+    "tools/run_course_dafusion.py": "359f6354d4b781337cfd5953ff3af865114eca38428736e5d3cb3c8573bca378",
+    "rgbd_seg/course_depth_data.py": "f6fcb8b9f9f0cd5d62cd5f0ff0a6d1a65d767fa9cd359c10a3eba5a00eaf7f96",
+    "rgbd_seg/course_dafusion_eval.py": "e9a3df29636c7780a7e72e5457eb38d05bdd575f0056d699d885f9b1f19668f8",
+    "rgbd_seg/course_dafusion.py": "18ff74462c8c31c9a88550a2dfded24e52e01b2fcf47c671ab0442ed1ca83cec",
+    "rgbd_seg/course_training_data.py": "d2145b73ee14f81fa2cc6084d9bab92002bc18d3a54deb756ef3235818f866eb",
+    "rgbd_seg/course_finetune_eval.py": "68a118aa292d474cffe543db7d62b939116f077af9cc144ac5f43ad776d9ab8a",
+    "rgbd_seg/course_finetune_mask2former.py": "e6d4a6e3aa922b1ae612213fc941f8388a93c8eccc7e0344c6394d127e1cd18f",
+    "rgbd_seg/course_mask2former.py": "265aaad977fb208db1de8f1c829c5b0d928201f5eec4b1ca7efcd4b655482e4a",
+    "rgbd_seg/course_archive.py": "e5acb37e9ee319c000e699e2c4c190c3b51e69856fbd9b205082b9340a858844",
+    "rgbd_seg/course_submission.py": "1b37f5ebaac939a36fcd9d650caee8a2f373f50a9e665b9130ca0f2674c355d1",
+    "third_party/DA-Fusion/source_receipt.json": "1663212b49420057fe77484888f40892059c53ce8d62637b1e9c1e43e2ebf124",
+    "third_party/DA-Fusion/dafusion/dafusion/modeling/fusion/__init__.py": "214f925c034868e1058db7f35f6de650351373c4efbb0a839ef9cd441b4ee288",
+    "third_party/DA-Fusion/dafusion/dafusion/modeling/fusion/deformable_self_attention.py": "c3f7a2e57a2c2022609ee915d71fa6e9ffabe9f1f2d6d850c8f400cffe568830",
+    "third_party/DA-Fusion/dafusion/dafusion/modeling/fusion/deformable_cross_attention.py": "cacdafb9264940e69b7e4b916cd6795c001d53be67078df17df5afe66778af23",
+    "third_party/DA-Fusion/dafusion/dafusion/modeling/fusion/fusion_stage.py": "9d13360b92f6ed0e4c1bf11a24ff514f57513ba49f93878607c64f457a03d5f1",
+    "third_party/DA-Fusion/dafusion/dafusion/modeling/fusion/geometry_prior.py": "f76a8ec7a6b502acf9fd93cc53c146bcdfba9cdf9c8715efb8ff56122d9720ac",
+    "third_party/DA-Fusion/dafusion/dafusion/modeling/fusion/offset_network.py": "d8fb8520ab98c1f98041df1956628b8b6a10250817322d9460eb68c7bc0a0835",
+    "third_party/DA-Fusion/dafusion/dafusion/modeling/fusion/relative_position_bias.py": "5fc54b67a6bb88dbf3b0fd59f646067840808c4163ef9b074cd6e0a3f514b9ef",
+    "third_party/DA-Fusion/dafusion/dafusion/modeling/fusion/sampling.py": "17fc6b5436fa03785e4b01f4c6f2c32b5cd2b8f82e5895a2ae69032156485cf5",
+    "third_party/DA-Fusion/dafusion/dafusion/modeling/backbone/depth_adapter.py": "c64505e7dd2c0999b1d658f1368d484f244aee94147ef1a6af279586b93635ac",
+    "third_party/DA-Fusion/dafusion/dafusion/modeling/backbone/dual_fusion_backbone.py": "f1345f49b02a2780eb8320a97e7c10535f5fab0adf17ac97dfc3bff85a7308a1",
+    "third_party/DA-Fusion/dafusion/dafusion/data/depth_xyz.py": "85471d049fe0b63f298924b529e7c876849355c1d03e80ee40908618b7e3db8e",
+    "third_party/DA-Fusion/dafusion/dafusion/data/hha.py": "3f92aa7f75a0b7bc30ca0f59f8c9053b48325c69c9c3385b76ea73d669c7c614",
+    "third_party/DA-Fusion/dafusion/dafusion/data/dataset_mappers/dafusion_mapper.py": "d083c33d5149ed6fc1b8b20e3827e1d50326c354ac4981f972c962e747b0ab3b",
+    "third_party/DA-Fusion/dafusion/dafusion/config.py": "ee8be8b485b7fd5c63eef9dd7637239b512d98b7952fe960dab8047edc9e3a97",
+    "third_party/DA-Fusion/dafusion/configs/Base-DAFusion-SwinL.yaml": "901e4844bd83b805c369b156ef73c3f170b4df6ce3649c172dfc822a3f0a185e",
+    "third_party/DA-Fusion/dafusion/configs/dafusion_rgbd_uoais_stage1.yaml": "4e686a73e999263c5fff5122b706bd144904358bd8538de9185dcffc15c130e0",
+    "third_party/DA-Fusion/dafusion/README.md": "7aedd733221809c598fd70c6ccac54dc833704b1a1e4a1d824489f3ac9305f74",
+    "rgbd_seg/course_resolution.py": "e560425007f7df93d0050827e2f70f55cd60d6f6bfad5d367acc52252d7080e5",
+    "rgbd_seg/course_distributed_eval.py": "1591a54738a37e47312034053ad0a3f819f3d476a5790f568aacefebefbf5e0c",
+    "rgbd_seg/course_depth_backbone.py": "890ed2c8fd9ec2fac6bbb06f0c4b576d1112d6859f9eb149291d8131c5b08207",
+    "rgbd_seg/course_depth_backbone_eval.py": "9f42336907d17564cc38da9ff44a1c5e6cdc5a3d9af40f625bee295028d67ba4",
+    "rgbd_seg/course_longer_training.py": "8e438abba17caa7382700c613c7da7888e68227a9b2e5d02ad7df87e1baa1628",
+    "tools/run_course_depth_backbone.py": "6d5f715f0a7f42b04d5ab6d99582031b6cdd822ee339afd18bdd5ea19a9f631a",
+    "rgbd_seg/course_depth_backbone_points.py": "32a5a682105c23e65c6aa3b4a3b4fd4a4ea4a6da7dbefa7a4d0ce4916d6dbdf3",
+    "rgbd_seg/course_depth_backbone_system.py": "2d1733ff083c6839d2a49156403f6d00869ed8b990bb5b335fa248423dda75ce",
+    "tools/run_course_depth_backbone_system.py": "dc23188f009498fa630162a2346fd8e65d6f177b0a8d6f4e46fa4e9072766467",
+    "rgbd_seg/course_point_refinement.py": "d5214ab90a597272f975ce1c2214b804b1ca54f14a93d2db01176f46a78238b6",
+    "rgbd_seg/course_tiled_probability.py": "11bbac620744e58fef14dd15476f5958f51754336af74c862f6391b0bc7e643a",
+    "rgbd_seg/course_depth_refinement.py": "8c7adaad81e580734f91581858eb1f2aace820b0ea3f62d873a5bba1837090c2",
+    "rgbd_seg/course_swinl_removal.py": "84cdba72eb1b89e6ce1de891a3cdebc67b07c6e38f172074d510e9c001f42164",
+    "tools/evaluate_course_swinl_removal.py": "3075cb919c979b1dc221a1e1591a654bca2b59a742f25c3ba7e82267c7e8c6f0",
+    "tools/evaluate_course_swinl_ablation.py": "3673607e35cba1fb603cd29da220c511cc423e1d51080ca8909540fce7c0f1ba",
+    "rgbd_seg/course_tile_size.py": "2b8e0d633b0b5a68aa092e8b6ea7701908dea91837e29f6c64de0f99427c99b1",
+    "rgbd_seg/course_guarded_merge.py": "687eb4dbdd961be645e69bc528422e22aa0d34815c9114b1beb5c6eef1c3d673",
+    "tools/check_course_prediction_reload.py": "740826a0edee9153ca5ce4cad354f478c35113bccc7a774f5d28a6cb4a5e7eef",
+    "tools/evaluate_course_guarded_merge.py": "abd6d8b0f37835d68256989da4374b82597332b1c2fd1c16becea15fe3cea2a3",
+    "rgbd_seg/course_dpseg.py": "9b4d7bb5ae890f74ac862af235975cf48211eff933feab1907f2a24a5698b1e3",
+    "tools/predict_dpseg.py": "ded24d995acd4385a1e92006e3b8c729b6a7290513044f4bda8c3e1067df44fc",
+    "rgbd_seg/dpseg_inference.py": "c493d8d4717ea299701a55d79ef5fe169f4f5be406d3374ec2d0b971f39c1f8b"
+  },
+  "dataset": {
+    "archive": "../downloads/buaa_image_segmentation/blender.zip",
+    "archive_sha256": "931708a0bbfbdc0908c3118098897fccf9a05e4f6d768758ba7328136898c94e",
+    "split_counts": {
+      "val": 2584,
+      "test": 2112
+    },
+    "image_size": [
+      1024,
+      1024
+    ],
+    "archive_verification": "Dataset command validates split metadata; --verify-archive additionally verifies all archive bytes."
+  },
+  "overlap_configs": {
+    "overlap00": {
+      "tile_size_px": 512,
+      "target_overlap_ratio": 0.0,
+      "actual_overlap_ratio": 0.0,
+      "actual_overlap_px": 0,
+      "axis_starts_px": [
+        0,
+        512
+      ],
+      "bounds": [
+        [
+          0,
+          0,
+          1024,
+          1024
+        ],
+        [
+          0,
+          0,
+          512,
+          512
+        ],
+        [
+          512,
+          0,
+          1024,
+          512
+        ],
+        [
+          0,
+          512,
+          512,
+          1024
+        ],
+        [
+          512,
+          512,
+          1024,
+          1024
+        ]
+      ],
+      "tiles": 4,
+      "views_including_whole": 5,
+      "model_input_size": [
+        1024,
+        1024
+      ],
+      "coverage_fraction": 1.0,
+      "magnification": 2.0
+    },
+    "overlap20": {
+      "tile_size_px": 569,
+      "target_overlap_ratio": 0.2,
+      "actual_overlap_ratio": 0.20035149384885764,
+      "actual_overlap_px": 114,
+      "axis_starts_px": [
+        0,
+        455
+      ],
+      "bounds": [
+        [
+          0,
+          0,
+          1024,
+          1024
+        ],
+        [
+          0,
+          0,
+          569,
+          569
+        ],
+        [
+          455,
+          0,
+          1024,
+          569
+        ],
+        [
+          0,
+          455,
+          569,
+          1024
+        ],
+        [
+          455,
+          455,
+          1024,
+          1024
+        ]
+      ],
+      "tiles": 4,
+      "views_including_whole": 5,
+      "model_input_size": [
+        1024,
+        1024
+      ],
+      "coverage_fraction": 1.0,
+      "magnification": 1.7996485061511422
+    },
+    "overlap40": {
+      "tile_size_px": 640,
+      "target_overlap_ratio": 0.4,
+      "actual_overlap_ratio": 0.4,
+      "actual_overlap_px": 256,
+      "axis_starts_px": [
+        0,
+        384
+      ],
+      "bounds": [
+        [
+          0,
+          0,
+          1024,
+          1024
+        ],
+        [
+          0,
+          0,
+          640,
+          640
+        ],
+        [
+          384,
+          0,
+          1024,
+          640
+        ],
+        [
+          0,
+          384,
+          640,
+          1024
+        ],
+        [
+          384,
+          384,
+          1024,
+          1024
+        ]
+      ],
+      "tiles": 4,
+      "views_including_whole": 5,
+      "model_input_size": [
+        1024,
+        1024
+      ],
+      "coverage_fraction": 1.0,
+      "magnification": 1.6
+    },
+    "overlap60": {
+      "tile_size_px": 731,
+      "target_overlap_ratio": 0.6,
+      "actual_overlap_ratio": 0.5991792065663475,
+      "actual_overlap_px": 438,
+      "axis_starts_px": [
+        0,
+        293
+      ],
+      "bounds": [
+        [
+          0,
+          0,
+          1024,
+          1024
+        ],
+        [
+          0,
+          0,
+          731,
+          731
+        ],
+        [
+          293,
+          0,
+          1024,
+          731
+        ],
+        [
+          0,
+          293,
+          731,
+          1024
+        ],
+        [
+          293,
+          293,
+          1024,
+          1024
+        ]
+      ],
+      "tiles": 4,
+      "views_including_whole": 5,
+      "model_input_size": [
+        1024,
+        1024
+      ],
+      "coverage_fraction": 1.0,
+      "magnification": 1.4008207934336525
+    },
+    "overlap80": {
+      "tile_size_px": 853,
+      "target_overlap_ratio": 0.8,
+      "actual_overlap_ratio": 0.7995310668229777,
+      "actual_overlap_px": 682,
+      "axis_starts_px": [
+        0,
+        171
+      ],
+      "bounds": [
+        [
+          0,
+          0,
+          1024,
+          1024
+        ],
+        [
+          0,
+          0,
+          853,
+          853
+        ],
+        [
+          171,
+          0,
+          1024,
+          853
+        ],
+        [
+          0,
+          171,
+          853,
+          1024
+        ],
+        [
+          171,
+          171,
+          1024,
+          1024
+        ]
+      ],
+      "tiles": 4,
+      "views_including_whole": 5,
+      "model_input_size": [
+        1024,
+        1024
+      ],
+      "coverage_fraction": 1.0,
+      "magnification": 1.2004689331770222
+    }
+  },
+  "guarded_merge_policy": {
+    "tile_size_px": 640,
+    "full_size": [
+      1024,
+      1024
+    ],
+    "small_area_max": 1024,
+    "reliable_score_min": 0.5,
+    "duplicate_iou_threshold": 0.5,
+    "internal_edge_distance_px": 8,
+    "edge_priority_multiplier": 0.75,
+    "contained_fraction_min": 0.8,
+    "whole_to_tile_area_ratio_min": 1.5,
+    "consensus_iou_min": 0.5,
+    "consensus_priority_floor": 0.75,
+    "consensus_priority_weight": 0.25,
+    "max_detections": 100,
+    "final_score": "unchanged",
+    "final_order": "score descending, view_id, query_id",
+    "same_view_suppression": false,
+    "mask_union": false
+  },
+  "inference_order": [
+    "whole_image_and_four_corner_views",
+    "global_guard_edge_consensus_candidate_selection",
+    "source_view_depth_point_refinement",
+    "full_image_probability_depth_refinement",
+    "unchanged_score_top100_output"
+  ],
+  "scope_notes": [
+    "Guard priority chooses representatives during conflict resolution; the final top100 still uses original scores and reserves no whole-image slots.",
+    "Each crop is resized to 1024 by 1024. Changing overlap also changes tile size and magnification at a fixed four-tile count.",
+    "No camera intrinsics, XYZ backprojection, ground-truth masks, or annotations are supplied to predict_dpseg."
+  ],
+  "test_evidence": {
+    "status": "completed_historical_strategy_run",
+    "split": "test",
+    "images": 2112,
+    "metrics": {
+      "mask_ap": 0.8874529183166668,
+      "mask_ap50": 0.9533133655024585,
+      "mask_ap75": 0.9112134869569904,
+      "mask_ap_small": 0.5287096719783478,
+      "mask_ap_medium": 0.9245783485544911,
+      "mask_ap_large": 0.9827638508782183,
+      "mask_ar_1": 0.02767485621902414,
+      "mask_ar_10": 0.2687630860565583,
+      "mask_ar_100": 0.9147690228194323,
+      "mask_ar_small": 0.6746056949296073,
+      "mask_ar_medium": 0.946974913136336,
+      "mask_ar_large": 0.9904907040536421
+    },
+    "predicted_instances": 140993,
+    "csv_rows_identical_to_scored_predictions": 2112,
+    "artifacts": {
+      "results": {
+        "path": "reports/course_swinl_guarded_merge640_v1/results.json",
+        "sha256": "4b348d05380781bb91f73db7d9d704cb189f7444ab9e0c13aced2b7cc2f34bc5"
+      },
+      "evaluation": {
+        "path": "reports/course_swinl_guarded_merge640_v1/global_guard_edge_consensus/evaluation.json",
+        "sha256": "e1e7e3c654eb053da8c1bfcd264bba5d2229e5a55968f120eaa37433e5203b05"
+      },
+      "predictions": {
+        "path": "reports/course_swinl_guarded_merge640_v1/global_guard_edge_consensus/predictions.jsonl",
+        "sha256": "97d3407dc4f0fd803b00576eb4b024cce886fe1f3a1ca46487b0da98c53bdff5"
+      },
+      "csv": {
+        "path": "reports/course_swinl_guarded_merge640_v1/submissions/dpseg_swinl_depth_no_k_guarded640_global_guard_edge_consensus.csv",
+        "sha256": "6f75831ace88fa4145311b749311c70ff21ebeaf9640473f18cabc5238226024"
+      }
+    }
+  },
+  "adoption": {
+    "historical_protocols_modified": false,
+    "selected_from": "completed local test strategy comparison",
+    "validation_full_split_retested_for_adopted_strategy": false,
+    "kaggle_submission_retested_for_adopted_strategy": false,
+    "new_cli_full_split_retested": false,
+    "note": "The current default adopts the tested guarded640 strategy. The new CLI and other overlap settings do not inherit new full-val or Kaggle measurements."
+  },
+  "inference": {
+    "path": "artifacts/protocols/dpseg_large.json",
+    "sha256": "5f61807775d57525898ba1cc2a5b21ef64c93501c9c217902ce99d2e4b7b16c1"
+  }
+}
