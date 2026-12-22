@@ -1,8 +1,8 @@
-# 图像分割 · 第 21 组 · DPSeg
+# 图像分割 - 第 21 组 - DPSeg
 
 **面向小目标实例分割的深度引导点渲染框架**
 
-[交互演示](https://yurylee.github.io/DPSeg/#cases) · [53 秒短片](https://yurylee.github.io/DPSeg/#video) · [技术报告](https://yurylee.github.io/DPSeg/assets/dpseg-report.pdf) · [原项目](https://github.com/YuryLee/DPSeg/tree/4bc8c4d213fea3e8a1462a02d957045b69460cc7) · [权重与配置](code/docs/model_weights.md)
+[交互演示](https://yurylee.github.io/DPSeg/#cases) - [53 秒短片](https://yurylee.github.io/DPSeg/#video) - [技术报告](https://yurylee.github.io/DPSeg/assets/dpseg-report.pdf) - [原项目](https://github.com/YuryLee/DPSeg/tree/4bc8c4d213fea3e8a1462a02d957045b69460cc7) - [权重与配置](code/docs/model_weights.md)
 
 当堆叠的电子元器件只露出一小段外壳时，整图模型容易漏掉它。DPSeg 用双分支 Swin Transformer 融合对齐的 RGB 和深度图，再用整图与四个重叠切片补充候选。模型先合并跨视图的重复实例，再利用局部深度细化不确定点和掩码概率图。输入为 1024 × 1024 的图像对，无需相机内参。输出为单类 `component` 的实例掩码和置信度。
 
@@ -10,7 +10,7 @@
 
 以下局部图均取自课程本地测试集。青绿色为真实标注（GT），蓝色为预测。图下数值是完整实例掩码的 IoU。在置信度至少为 0.50 的候选中取最大 IoU，低于 0.50 时标为未匹配。
 
-| 目标 | RGB | GT | Mask2Former · S0 | RGB-D 基线 · S1 | DPSeg · S4 |
+| 目标 | RGB | GT | Mask2Former - S0 | RGB-D 基线 - S1 | DPSeg - S4 |
 | --- | --- | --- | --- | --- | --- |
 | [遮挡细边](https://yurylee.github.io/DPSeg/#target-20253200700049)<br>341 像素 | ![细边原图](results/images/sliver-rgb.webp) | ![细边标注](results/images/sliver-gt.webp) | 未匹配<br>0.3097 | 未匹配<br>0.0035 | ![DPSeg 检出细边](results/images/sliver-S4.webp)<br>**0.9680** |
 | [外壳边界](https://yurylee.github.io/DPSeg/#target-20253200700025)<br>952 像素 | ![外壳原图](results/images/boundary-rgb.webp) | ![外壳标注](results/images/boundary-gt.webp) | ![S0 外壳](results/images/boundary-S0.webp)<br>0.8223 | ![S1 外壳](results/images/boundary-S1.webp)<br>0.8229 | ![S4 外壳](results/images/boundary-S4.webp)<br>**0.9958** |
@@ -78,14 +78,14 @@ CUDA_VISIBLE_DEVICES=0 python tools/predict_dpseg.py dataset \
 
 单加点细化时整体 AP 上升，小目标 AP 略降。加入四个 640 × 640、相邻重叠 40% 的切片后，APₛ 较 S3 提高 0.0523，单图耗时从 1.19 秒增至 4.69 秒。耗时是在单张 A100 40 GB 上用 32 张验证图重复三轮的均值，采用 FP32 和 batch size 1。
 
-[完整精度与耗时 CSV](results/metrics.csv) · [评测协议](https://github.com/YuryLee/DPSeg/blob/4bc8c4d213fea3e8a1462a02d957045b69460cc7/docs/results/course_ablation_swinl_current.md) · [测速记录](https://github.com/YuryLee/DPSeg/blob/4bc8c4d213fea3e8a1462a02d957045b69460cc7/docs/results/course_efficiency_swinl_current.md)
+[完整精度与耗时 CSV](results/metrics.csv) - [评测协议](https://github.com/YuryLee/DPSeg/blob/4bc8c4d213fea3e8a1462a02d957045b69460cc7/docs/results/course_ablation_swinl_current.md) - [测速记录](https://github.com/YuryLee/DPSeg/blob/4bc8c4d213fea3e8a1462a02d957045b69460cc7/docs/results/course_efficiency_swinl_current.md)
 
 本地测试结果参与了候选合并策略的选择。以上数据仅代表该课程归档上的评测，Kaggle 隐藏测试集另行计分。
 
 ## 代码导航
 
-- [推理入口](code/tools/predict_dpseg.py) · [模型构建](code/rgbd_seg/dpseg_inference.py) · [完整推理流程](code/rgbd_seg/course_dpseg.py)
-- [RGB-D 融合](code/rgbd_seg/course_dafusion.py) · [切片候选合并](code/rgbd_seg/course_guarded_merge.py) · [点细化](code/rgbd_seg/course_point_refinement.py) · [概率图细化](code/rgbd_seg/course_tiled_probability.py)
-- [课程数据读取](code/rgbd_seg/course_archive.py) · [CSV 校验](code/rgbd_seg/course_submission.py) · [测试](code/tests/)
+- [推理入口](code/tools/predict_dpseg.py) - [模型构建](code/rgbd_seg/dpseg_inference.py) - [完整推理流程](code/rgbd_seg/course_dpseg.py)
+- [RGB-D 融合](code/rgbd_seg/course_dafusion.py) - [切片候选合并](code/rgbd_seg/course_guarded_merge.py) - [点细化](code/rgbd_seg/course_point_refinement.py) - [概率图细化](code/rgbd_seg/course_tiled_probability.py)
+- [课程数据读取](code/rgbd_seg/course_archive.py) - [CSV 校验](code/rgbd_seg/course_submission.py) - [测试](code/tests/)
 
 本目录保留复核结果和运行 S0–S4 所需的代码。历史训练协议与完整实验记录见[原项目复现说明](https://github.com/YuryLee/DPSeg/blob/4bc8c4d213fea3e8a1462a02d957045b69460cc7/docs/reproduction.md)。融合模块沿用 [DA-Fusion](https://github.com/teamROBI/DA-Fusion/tree/c5bf9e0395c11ed1c2fbb2b88e7d0589a90df570) 的部分实现，保留[原始 MIT 许可](code/third_party/DA-Fusion/LICENSE)。

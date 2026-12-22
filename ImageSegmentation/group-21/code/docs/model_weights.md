@@ -1,6 +1,6 @@
 # DPSeg 权重与推理
 
-[返回第 21 组说明](../../README.md) · [Hugging Face 模型卡](https://huggingface.co/Lemma456/DPSeg) · [固定版本 weights-v2](https://huggingface.co/Lemma456/DPSeg/tree/weights-v2/swin-large)
+[返回第 21 组说明](../../README.md) - [Hugging Face 模型卡](https://huggingface.co/Lemma456/DPSeg) - [固定版本 weights-v2](https://huggingface.co/Lemma456/DPSeg/tree/weights-v2/swin-large)
 
 ## 模型文件
 

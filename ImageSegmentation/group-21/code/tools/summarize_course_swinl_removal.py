@@ -373,7 +373,7 @@ APₛ、ARₛ、AP 均采用 COCO 掩码评测，在 IoU=0.50:0.05:0.95 上平�
 
 {limits}完整配置与无切片配置均逐图精确复现已有 S4、S3，四组 CSV 与评分预测完全一致。
 
-[完整报告、提交文件路径与复现命令](docs/results/course_removal_swinl.md) · [指标 CSV](docs/results/course_removal_swinl.csv) · [核验 JSON](docs/results/course_removal_swinl.json)。
+[完整报告、提交文件路径与复现命令](docs/results/course_removal_swinl.md) - [指标 CSV](docs/results/course_removal_swinl.csv) - [核验 JSON](docs/results/course_removal_swinl.json)。
 {end}'''
     readme = ROOT/'README.md'
     original = readme.read_text()
