@@ -28,9 +28,10 @@
 |---|---|
 | `code/` | 可运行的 V3 修改后完整源码：`main.py`、`optimization.py`、`criteria/joint_loss.py`、`criteria/expression_loss.py`、`ldm/`、`configs/`、`scripts/`、`tests/`、`clip/`、`FaceParsing/`、`requirements.txt` 等；V3 最终配置为 `code/configs/joint_loss/v3.json` |
 | `tools/` | 打包与评测脚本：`export_image_csv.py`、`make_submission.py`、`test.csv`、`val.csv`、`evaluation/`（评测与审计脚本）、`server_env/`（原服务器环境记录） |
+| `results/` | 少量结果示例：V3 表情保持对比图与三张验证图、上一版 2000 张对比图与汇总指标、4 张正式提交图示例（256×256 JPEG） |
 | `README.md` | 本说明 |
 
-> 完整测试结果（`submission.csv`、2000 张预览图、指标、对比图与损失日志，约 50 MB）因体积原因未提交到仓库，保留在本地备份中。
+> 完整测试结果（`submission.csv`、2000 张预览图、逐图指标与损失日志，约 50 MB）因体积原因未提交到仓库，仅保留上述示例，完整文件在本地备份中。
 
 ---
 
@@ -153,6 +154,11 @@ python ../tools/evaluation/audit_final_joint.py --help       # 图像、完成�
 
 - 完成时间：2026-11-04 21:02:10（北京时间），2000/2000 全部完成，中位速度约 18.5 秒/张。
 - 提交文件 `submission.csv`：25,156,106 字节，SHA-256 `e7ac0aab1a2128302d554ddae2b2d28745d384c17f8cfa2aa4700d8e465bd1d3`；`id,image_b64` 两列，表头 + 2000 行，与 `tools/test.csv` 逐行对应；256×256 JPEG q75 Base64，无占位图。
+- 提交图示例（从 `submission.csv` 提取，`results/提交图_JPEG256/`）：
+
+  | face_00001 | face_00500 | face_01000 | face_02000 |
+  |---|---|---|---|
+  | ![face_00001](results/提交图_JPEG256/face_00001.jpg) | ![face_00500](results/提交图_JPEG256/face_00500.jpg) | ![face_01000](results/提交图_JPEG256/face_01000.jpg) | ![face_02000](results/提交图_JPEG256/face_02000.jpg) |
 
 ### 5.2 V2 与 V3 表情保持对比（三张验证图）
 
@@ -168,7 +174,17 @@ python ../tools/evaluation/audit_final_joint.py --help       # 图像、完成�
 | background_l1 | 0.01163 | 0.01163 |
 | SSIM | 0.7712 | 0.7721 |
 
-V3 表情保持项使表情差异由 0.0658 降至 0.0546，属性保持略有提升，身份相似度与画质基本持平。对比图与三张生成图保留在本地结果备份中。
+V3 表情保持项使表情差异由 0.0658 降至 0.0546，属性保持略有提升，身份相似度与画质基本持平。
+
+对比图（每行一张验证图，从左到右为 Original / V2 / V3）：
+
+![V3 对比图](results/v3_trial/preview/comparison.png)
+
+V3 三张验证图：
+
+| val_00001 | val_01001 | val_02000 |
+|---|---|---|
+| ![val_00001_v3](results/v3_trial/preview/val_00001_v3.png) | ![val_01001_v3](results/v3_trial/preview/val_01001_v3.png) | ![val_02000_v3](results/v3_trial/preview/val_02000_v3.png) |
 
 ### 5.3 上一版联合损失与基线 2000 张对比
 
@@ -184,9 +200,13 @@ V3 表情保持项使表情差异由 0.0658 降至 0.0546，属性保持略有�
 | ssim | 0.7225 | 0.7219 |
 | brisque | 8.158 | 8.363 |
 
+对比预览图（前 8 张测试图，来自 `results/baseline_comparison_2000/comparison_test_first8.png`）：
+
+![上一版联合损失对比](results/baseline_comparison_2000/comparison_test_first8.png)
+
 ### 5.4 说明
 
 - 三张图的 V2/V3 对比为固定样本的小规模验证试验，不代表 2000 张全量统计。
 - 本仓库不含模型权重、原始人脸数据、512×512 PNG 原件和全量运行日志；复跑需按第三节准备资源。
 - `code/scripts/run_joint.sh`、`run_selected_suite.sh` 为原服务器脚本，含 `/root/rivermind-data/...` 绝对路径，迁移时需修改。
-- 完整结果文件（`submission.csv`、2000 张预览图、指标表、对比图、损失日志）保留在本地结果备份中，未提交到仓库。
+- 仓库中 `results/` 仅保留少量示例（对比图、验证图、提交图示例、汇总指标）；完整结果文件（`submission.csv`、2000 张预览图、逐图指标、损失日志）保留在本地备份中。
