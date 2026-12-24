@@ -1,0 +1,16 @@
+{
+  "attr_weight": 1.0,
+  "identity_weight": 0.0,
+  "background_weight": 10.0,
+  "perceptual_weight": 0.5,
+  "texture_weight": 0.05,
+  "identity_margin": 0.3,
+  "guidance_strength": 100.0,
+  "max_grad_rms": 0.01,
+  "start_fraction": 0.3,
+  "ramp_fraction": 0.1,
+  "farl_checkpoint": "assets/farl/FaRL-Base-Patch16-LAIONFace20M-ep64.pth",
+  "clip_checkpoint": "/root/.cache/clip/ViT-B-16.pt",
+  "facenet_checkpoint": "/root/.cache/torch/checkpoints/20180402-114759-vggface2.pt",
+  "squeezenet_checkpoint": "/root/.cache/torch/hub/checkpoints/squeezenet1_1-b8a52dc0.pth"
+}

@@ -1,0 +1,7 @@
+{
+  "attr_weight": 1.0,
+  "identity_weight": 0.0,
+  "background_weight": 10.0,
+  "perceptual_weight": 0.5,
+  "texture_weight": 0.05
+}

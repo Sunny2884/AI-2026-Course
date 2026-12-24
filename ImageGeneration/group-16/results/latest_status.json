@@ -1,0 +1,25 @@
+{
+  "stage": "complete",
+  "total": 2000,
+  "completed": 2000,
+  "updated_at": "2026-11-04 21:02:10 +0800",
+  "median_recent_seconds_per_image": 18.53,
+  "estimated_remaining_hours": 0.0,
+  "submission": "/root/rivermind-data/face_expression_v3_test2000_20261104/deliverables/submission.csv",
+  "export_check": {
+    "rows": 2000,
+    "columns": [
+      "id",
+      "image_b64"
+    ],
+    "jpeg_size": [
+      256,
+      256
+    ],
+    "quality": 75,
+    "placeholders_used": false,
+    "sha256": "e7ac0aab1a2128302d554ddae2b2d28745d384c17f8cfa2aa4700d8e465bd1d3",
+    "bytes": 25156106,
+    "source_images": "/root/rivermind-data/face_expression_v3_test2000_20261104/repo/results/test2000/images"
+  }
+}
