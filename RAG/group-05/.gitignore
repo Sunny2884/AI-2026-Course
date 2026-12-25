@@ -1,0 +1,14 @@
+/code/outputs/
+/code/logs/
+/code/evaluation/CriticRAG/dataset/
+/code/train/data/*.json
+!/code/train/data/dataset_info.json
+/code/train/data_weaklabel/*.json
+!/code/train/data_weaklabel/dataset_info.json
+*.safetensors
+*.ckpt
+*.pt
+*.bin
+*.tar
+*.tar.gz
+*.zip

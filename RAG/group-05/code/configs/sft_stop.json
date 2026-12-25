@@ -1,0 +1,13 @@
+{
+  "base_model": "/data/mmc_stu/lyj/project/ReasonAlignment/outputs/clm8b_llama_auto_author_2gpu/merged",
+  "max_sequence_tokens": 2048,
+  "max_target_tokens": 128,
+  "epochs": 2,
+  "gradient_accumulation": 4,
+  "learning_rate": 0.00002,
+  "weight_decay": 0.01,
+  "action_weight": 4.0,
+  "lora_rank": 16,
+  "lora_alpha": 64,
+  "seed": 42
+}

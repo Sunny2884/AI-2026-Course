@@ -1,0 +1,14 @@
+{
+    "rationale_2k_8b": {
+      "file_name": "rationale_2k_8b.json"
+    },
+    "rationale_2k_7b": {
+      "file_name": "rationale_2k_8b.json"
+    },
+    "rationale_2k_14b": {
+      "file_name": "rationale_2k_8b.json"
+    },
+    "critic_rationale_2k_3b_contrast05b_nolabel_gold":{
+      "file_name": "critic_rationale_2k_3b_contrast05b_nolabel_gold.json"
+    }
+  }

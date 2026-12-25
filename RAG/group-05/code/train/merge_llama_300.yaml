@@ -1,0 +1,12 @@
+### model
+# Merge the LLaMA3.1-8B CLM8B LoRA adapter into the LLaMA base model.
+model_name_or_path: /home/mmc_stu/hdd_data/lyj/llm_weights/LLM-Research/Meta-Llama-3.1-8B-Instruct
+adapter_name_or_path: outputs/clm8b_llama/checkpoint-300
+template: llama3
+trust_remote_code: true
+
+### export
+export_device: cpu
+export_dir: outputs/clm8b_llama/merged_300
+export_legacy_format: false
+export_size: 2

@@ -1,0 +1,12 @@
+{
+  "source_data": "evaluation/CriticRAG/dataset/2WikiMultiHopQA/train_grpo.jsonl",
+  "generator_model": "/home/mmc_stu/hdd_data/lyj/llm_weights/Qwen/Qwen2.5-7B-Instruct",
+  "critic_model": "/data/mmc_stu/lyj/project/ReasonAlignment/outputs/clm8b_llama_auto_author_2gpu/merged",
+  "sample_size": 2000,
+  "critique_candidates": 2,
+  "min_improvements": 20,
+  "n_docs": 5,
+  "max_initial_tokens": 1024,
+  "max_action_tokens": 160,
+  "seed": 42
+}
