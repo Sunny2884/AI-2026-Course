@@ -1,0 +1,18 @@
+# Weak rationale generator used for the paper's contrastive CLM data.
+model2path:
+  Qwen2.5-0.5B-Instruct: /home/mmc_stu/hdd_data/lyj/llm_weights/Qwen/Qwen2.5-0.5B-Instruct
+
+save_dir: log/
+framework: vllm
+generator_model: Qwen2.5-0.5B-Instruct
+generator_max_input_len: 8192
+generator_batch_size: 1
+gpu_memory_utilization: 0.85
+
+generation_params:
+  do_sample: true
+  max_tokens: 1024
+  temperature: 0.7
+  top_p: 0.8
+
+use_fid: false

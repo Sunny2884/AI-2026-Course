@@ -1,0 +1,18 @@
+# LLaMA3.1-8B is the strong teacher used to generate synthetic critiques.
+model2path:
+  Llama-3.1-8B-Instruct: /home/mmc_stu/hdd_data/lyj/llm_weights/LLM-Research/Meta-Llama-3.1-8B-Instruct
+
+save_dir: log/
+framework: vllm
+generator_model: Llama-3.1-8B-Instruct
+generator_max_input_len: 8192
+generator_batch_size: 1
+gpu_memory_utilization: 0.85
+
+generation_params:
+  do_sample: false
+  max_tokens: 1024
+  temperature: 0.6
+  top_p: 0.9
+
+use_fid: false

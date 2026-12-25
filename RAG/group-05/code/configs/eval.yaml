@@ -1,0 +1,32 @@
+# Generator used in phase 1 and phase 3.
+generator_model: qwen_7b
+generator_max_input_len: 8192
+generator_batch_size: 1
+framework: vllm
+gpu_memory_utilization: 0.85
+
+generation_params:
+  do_sample: false
+  max_tokens: 1024
+  temperature: 0.6
+  top_p: 0.9
+
+model2path:
+  qwen_7b: "/home/mmc_stu/hdd_data/lyj/llm_weights/Qwen/Qwen2.5-7B-Instruct"
+  clm_8b: "/home/mmc_stu/hdd_data/lyj/project/ReasonAlignment/outputs/clm8b_llama/merged"
+
+# The direct launcher passes the actual model path on the command line.
+model_name_or_path: "/home/mmc_stu/hdd_data/lyj/llm_weights/Qwen/Qwen2.5-7B-Instruct"
+
+metric_setting:
+  retrieval_recall_topk: 5
+
+metrics:
+  - em
+  - f1
+  - acc
+  - precision
+  - recall
+
+save_dir: log/
+use_fid: false
