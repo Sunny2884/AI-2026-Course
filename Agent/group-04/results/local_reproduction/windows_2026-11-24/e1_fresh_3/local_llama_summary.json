@@ -1,0 +1,25 @@
+{
+  "query_ids": [
+    "manual_acl:0485",
+    "inline_nonacl:0186",
+    "manual_acl:0462"
+  ],
+  "metrics": {
+    "recall@5": 0.3333333333333333,
+    "hit@5": 0.3333333333333333,
+    "mrr@5": 0.3333333333333333,
+    "ndcg@5": 0.3333333333333333,
+    "recall@50": 1.0,
+    "query_count": 3,
+    "valid_query_count": 3,
+    "excluded_empty_gold": 0,
+    "average_retrieval_seconds": 0.19641109994457415,
+    "average_ranking_seconds": 117.61073890002444,
+    "average_seconds": 117.80714999996901,
+    "failures": 0,
+    "failure_rate": 0.0
+  },
+  "llama_batches": 30,
+  "llama_fallback_batches": 0,
+  "changed_top5_vs_bm25": 3
+}

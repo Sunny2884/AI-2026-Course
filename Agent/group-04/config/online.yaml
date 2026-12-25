@@ -1,0 +1,20 @@
+sources: [arxiv, semantic_scholar, openalex, crossref]
+per_source_limit: 50
+candidate_limit: 50
+top_k: 5
+request_timeout_seconds: 30
+request_retries: 4
+retry_statuses: [409, 429]
+retry_base_seconds: 5
+retry_max_seconds: 120
+parallel_sources: true
+source_cache_ttl_seconds: 86400
+user_agent: LiteratureAgent/1.0 (academic course project)
+# Optional: set a real contact email to enter Crossref's polite pool.
+crossref_mailto: null
+download_pdfs: true
+pdf_timeout_seconds: 60
+cache_dir: data/online_cache
+report_dir: reports
+max_paper_chunks: 8
+chunk_chars: 5000

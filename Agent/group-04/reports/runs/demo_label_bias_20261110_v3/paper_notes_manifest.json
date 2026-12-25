@@ -1,0 +1,170 @@
+[
+  {
+    "paper": {
+      "paper_id": "arxiv:1909.03434v1",
+      "title": "Order-free Learning Alleviating Exposure Bias in Multi-label Classification",
+      "abstract": "Multi-label classification (MLC) assigns multiple labels to each sample. Prior studies show that MLC can be transformed to a sequence prediction problem with a recurrent neural network (RNN) decoder to model the label dependency. However, training a RNN decoder requires a predefined order of labels, which is not directly available in the MLC specification. Besides, RNN thus trained tends to overfit the label combinations in the training set and have difficulty generating unseen label sequences. In this paper, we propose a new framework for MLC which does not rely on a predefined label order and thus alleviates exposure bias. The experimental results on three multi-label classification benchmark datasets show that our method outperforms competitive baselines by a large margin. We also find the proposed approach has a higher probability of generating label combinations not seen during training than the baseline models. The result shows that the proposed approach has better generalization capability.",
+      "authors": [
+        "Che-Ping Tsai",
+        "Hung-Yi Lee"
+      ],
+      "year": 2019,
+      "doi": null,
+      "arxiv_id": "1909.03434v1",
+      "source_ids": {
+        "arxiv": "1909.03434v1"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/1909.03434v1",
+      "pdf_url": "https://arxiv.org/pdf/1909.03434v1",
+      "initial_score": 8.51503513228564,
+      "agent_score": 85.0,
+      "final_rank": 1,
+      "agent_reason": "Proposes a new framework for multi-label classification that alleviates exposure bias.",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    "basis": "full_text",
+    "evidence_path": "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v3/papers/arxiv_1909.03434v1/evidence.json",
+    "summary_path": "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v3/papers/arxiv_1909.03434v1/summary.md"
+  },
+  {
+    "paper": {
+      "paper_id": "arxiv:2106.03103v1",
+      "title": "Enhancing Label Correlation Feedback in Multi-Label Text Classification via Multi-Task Learning",
+      "abstract": "In multi-label text classification (MLTC), each given document is associated with a set of correlated labels. To capture label correlations, previous classifier-chain and sequence-to-sequence models transform MLTC to a sequence prediction task. However, they tend to suffer from label order dependency, label combination over-fitting and error propagation problems. To address these problems, we introduce a novel approach with multi-task learning to enhance label correlation feedback. We first utilize a joint embedding (JE) mechanism to obtain the text and label representation simultaneously. In MLTC task, a document-label cross attention (CA) mechanism is adopted to generate a more discriminative document representation. Furthermore, we propose two auxiliary label co-occurrence prediction tasks to enhance label correlation learning: 1) Pairwise Label Co-occurrence Prediction (PLCP), and 2) Conditional Label Co-occurrence Prediction (CLCP). Experimental results on AAPD and RCV1-V2 datasets show that our method outperforms competitive baselines by a large margin. We analyze low-frequency label performance, label dependency, label combination diversity and coverage speed to show the effectiveness of our proposed method on label correlation learning.",
+      "authors": [
+        "Ximing Zhang",
+        "Qian-Wen Zhang",
+        "Zhao Yan",
+        "Ruifang Liu",
+        "Yunbo Cao"
+      ],
+      "year": 2021,
+      "doi": null,
+      "arxiv_id": "2106.03103v1",
+      "source_ids": {
+        "arxiv": "2106.03103v1"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/2106.03103v1",
+      "pdf_url": "https://arxiv.org/pdf/2106.03103v1",
+      "initial_score": 4.326234503118383,
+      "agent_score": 85.0,
+      "final_rank": 2,
+      "agent_reason": "Method addresses label order bias and cardinality in LLM-based multi-label text classification.",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    "basis": "full_text",
+    "evidence_path": "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v3/papers/arxiv_2106.03103v1/evidence.json",
+    "summary_path": "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v3/papers/arxiv_2106.03103v1/summary.md"
+  },
+  {
+    "paper": {
+      "paper_id": "doi:10.18653/v1/2026.findings-acl.1617",
+      "title": "OPINE: A Prior-calibrated Scoring Framework for LLM-based Multi-label Scientific Opinion Classification",
+      "abstract": "Scientific opinion classification based on discourse functions provides a structured semantic basis for analytical tasks such as gap identification and hypothesis generation.However, this task is uniquely challenged by the multi-label nature of scientific expressions and AIMRaD structural constraints.Existing LLM-based methods typically rely on direct label generation, which obscures decision logic, or treat discourse information as passive context rather than a structural prior.We propose OPINE, a multi-stage framework that reformulates classification as a controllable scoring-calibrationrefinement pipeline.By decoupling textual evidence from decision logic, OPINE generates independent label-wise affinity scores calibrated by AIMRaD priors.To resolve the multi-label challenge, we introduce a quantile-based decoding rule to naturally capture co-existing roles, alongside a pairwise refinement mechanism to mitigate confusion between similar categories.We contribute a new benchmark of 18 discourse functions across diverse sections.Experimental results show that OPINE generally outperforms strong baselines, reaching F1 scores of 63.20%, 53.68%, and 63.22% under Micro, Macro, and Example settings, respectively.Our analysis reveals that integrating discourse structures as explicit priors is superior to conventional passive context integration, while pairwise refinement successfully mitigates confusion between functionally similar categories.The code and dataset are available at https://github.com/znoodle63/OPINE.",
+      "authors": [
+        "Mengting Zhang",
+        "Gaofeng Pan",
+        "Zhixiong Zhang",
+        "Yang Li",
+        "Guangyin Zhang"
+      ],
+      "year": 2026,
+      "doi": "10.18653/v1/2026.findings-acl.1617",
+      "arxiv_id": null,
+      "source_ids": {
+        "openalex": "W7166882210"
+      },
+      "source_names": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.18653/v1/2026.findings-acl.1617",
+      "pdf_url": "https://aclanthology.org/2026.findings-acl.1617.pdf",
+      "initial_score": 3.918218411405613,
+      "agent_score": 85.0,
+      "final_rank": 3,
+      "agent_reason": "Directly addresses label order bias and label cardinality in LLM-based multi-label text classification",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    "basis": "full_text",
+    "evidence_path": "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v3/papers/doi_10.18653_v1_2026.findings-acl.1617/evidence.json",
+    "summary_path": "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v3/papers/doi_10.18653_v1_2026.findings-acl.1617/summary.md"
+  },
+  {
+    "paper": {
+      "paper_id": "doi:10.1609/aaai.v38i17.29814",
+      "title": "Enhancing Multi-Label Classification via Dynamic Label-Order Learning",
+      "abstract": "Generative methods tackle Multi-Label Classification (MLC) by autoregressively generating label sequences. These methods excel at modeling label correlations and have achieved outstanding performance. However, a key challenge is determining the order of labels, as empirical findings indicate the significant impact of different orders on model learning and inference. Previous works adopt static label-ordering methods, assigning a unified label order for all samples based on label frequencies or co-occurrences. Nonetheless, such static methods neglect the unique semantics of each sample. More critically, these methods can cause the model to rigidly memorize training order, resulting in missing labels during inference. In light of these limitations, this paper proposes a dynamic label-order learning approach that adaptively learns a label order for each sample. Specifically, our approach adopts a difficulty-prioritized principle and iteratively constructs the label sequence based on the sample s semantics. To reduce the additional cost incurred by label-order learning, we use the same SEQ2SEQ model for label-order learning and MLC learning and introduce a unified loss function for joint optimization. Extensive experiments on public datasets reveal that our approach greatly outperforms previous methods. We will release our code at https: //github.com/KagamiBaka/DLOL.",
+      "authors": [
+        "Jiangnan Li",
+        "Yice Zhang",
+        "Shiwei Chen",
+        "Ruifeng Xu"
+      ],
+      "year": 2024,
+      "doi": "10.1609/aaai.v38i17.29814",
+      "arxiv_id": null,
+      "source_ids": {
+        "openalex": "W4393156982"
+      },
+      "source_names": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.1609/aaai.v38i17.29814",
+      "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/29814/31412",
+      "initial_score": 7.1220864928980046,
+      "agent_score": 80.0,
+      "final_rank": 4,
+      "agent_reason": "Proposes a dynamic label-order learning approach for multi-label classification, which addresses label order bias.",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    "basis": "full_text",
+    "evidence_path": "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v3/papers/doi_10.1609_aaai.v38i17.29814/evidence.json",
+    "summary_path": "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v3/papers/doi_10.1609_aaai.v38i17.29814/summary.md"
+  },
+  {
+    "paper": {
+      "paper_id": "doi:10.18653/v1/2024.naacl-long.378",
+      "title": "Beyond Performance: Quantifying and Mitigating Label Bias in LLMs",
+      "abstract": "Large language models (LLMs) have shown remarkable adaptability to diverse tasks, by leveraging context prompts containing instructions, or minimal input-output examples.However, recent work revealed they also exhibit label bias-an undesirable preference toward predicting certain answers over others.Still, detecting and measuring this bias reliably and at scale has remained relatively unexplored.In this study, we evaluate different approaches to quantifying label bias in a model's predictions, conducting a comprehensive investigation across 279 classification tasks and ten LLMs.Our investigation reveals substantial label bias in models both before and after debiasing attempts, as well as highlights the importance of outcomes-based evaluation metrics, which were not previously used in this regard.We further propose a novel label bias calibration method tailored for few-shot prompting, which outperforms recent calibration approaches for both improving performance and mitigating label bias.Our results emphasize that label bias in the predictions of LLMs remains a barrier to their reliability.1",
+      "authors": [
+        "Yuval Reif",
+        "Roy Schwartz"
+      ],
+      "year": 2024,
+      "doi": "10.18653/v1/2024.naacl-long.378",
+      "arxiv_id": null,
+      "source_ids": {
+        "openalex": "W4401043286"
+      },
+      "source_names": [
+        "openalex"
+      ],
+      "url": "https://doi.org/10.18653/v1/2024.naacl-long.378",
+      "pdf_url": "https://aclanthology.org/2024.naacl-long.378.pdf",
+      "initial_score": 6.306502230796013,
+      "agent_score": 80.0,
+      "final_rank": 5,
+      "agent_reason": "Quantifies and mitigates label bias in LLMs, but not specifically addressing label order bias",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    "basis": "full_text",
+    "evidence_path": "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v3/papers/doi_10.18653_v1_2024.naacl-long.378/evidence.json",
+    "summary_path": "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v3/papers/doi_10.18653_v1_2024.naacl-long.378/summary.md"
+  }
+]

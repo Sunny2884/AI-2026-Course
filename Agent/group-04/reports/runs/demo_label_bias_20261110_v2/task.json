@@ -1,0 +1,18 @@
+{
+  "original_request": "What methods reduce label order bias and control label cardinality in LLM-based multi-label text classification?",
+  "keywords": [
+    "label order bias",
+    "LLM-based multi-label text classification",
+    "label cardinality"
+  ],
+  "expanded_queries": [
+    "reducing label order bias in LLM-based multi-label text classification",
+    "controlling label cardinality in LLM-based multi-label text classification"
+  ],
+  "focus_topics": [
+    "natural language processing",
+    "machine learning",
+    "text classification"
+  ],
+  "filters": {}
+}

@@ -1,0 +1,48 @@
+{
+  "E1": {
+    "recall@5": 0.4851666666666667,
+    "hit@5": 0.51,
+    "mrr@5": 0.37375,
+    "ndcg@5": 0.39530935135879586,
+    "recall@50": 0.6471666666666667,
+    "query_count": 200,
+    "valid_query_count": 200,
+    "excluded_empty_gold": 0,
+    "average_retrieval_seconds": 1.091754531415645,
+    "average_ranking_seconds": 28.128682590436657,
+    "average_seconds": 29.220437121852303,
+    "failures": 51,
+    "failure_rate": 0.255
+  },
+  "E7": {
+    "recall@5": 0.597,
+    "hit@5": 0.61,
+    "mrr@5": 0.49083333333333334,
+    "ndcg@5": 0.5135628358634021,
+    "recall@50": 0.8005,
+    "query_count": 200,
+    "valid_query_count": 200,
+    "excluded_empty_gold": 0,
+    "average_retrieval_seconds": 0.03027345030452125,
+    "average_ranking_seconds": 4.923794778325828,
+    "average_seconds": 4.954068228630349,
+    "failures": 3,
+    "failure_rate": 0.015,
+    "supplement_trigger_rate": 0.985,
+    "average_new_candidates": 27.715,
+    "decision_valid_rate": 0.985,
+    "decision_fallback_rate": 0.015
+  },
+  "delta": {
+    "recall@5": 0.11183333333333328,
+    "hit@5": 0.09999999999999998,
+    "mrr@5": 0.11708333333333332,
+    "ndcg@5": 0.11825348450460627,
+    "recall@50": 0.15333333333333332,
+    "average_seconds": -24.266368893221955,
+    "failure_rate": -0.24
+  },
+  "improved": 63,
+  "harmed": 28,
+  "unchanged": 109
+}

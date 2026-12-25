@@ -1,0 +1,2040 @@
+[
+  {
+    "query_id": "manual_acl:0485",
+    "query": "Which paper proposes to use rewriting based approaches to defending against adversarial attacks in text classification?",
+    "gold_ids": [
+      "258947664"
+    ],
+    "gains": {
+      "258947664": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0186",
+    "query": "Could you suggest a dataset containing diverse, intricate natural language queries that necessitate multi-step reasoning, comparing attributes, and performing set operations for answering questions from a knowledge base, without depending on entity linking?",
+    "gold_ids": [
+      "247362971"
+    ],
+    "gains": {
+      "247362971": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0462",
+    "query": "Which paper first shows that it is possible to maintain high LLM reasoning performance with in-context examples that are absurdly wrong?",
+    "gold_ids": [
+      "254877569"
+    ],
+    "gains": {
+      "254877569": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0451",
+    "query": "Which paper first constructed a structured knowledge base to interconnect different human social roles and attributes?",
+    "gold_ids": [
+      "258480238"
+    ],
+    "gains": {
+      "258480238": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0478",
+    "query": "Which paper produces a dataset for text simplification in over 12 languages and evaluates both finetuning and in context learning approaches to text simplification in those languages?",
+    "gold_ids": [
+      "258887622"
+    ],
+    "gains": {
+      "258887622": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0319",
+    "query": "What research has been conducted on determining the ideal segment length for unsupervised keyphrase extraction?",
+    "gold_ids": [
+      "237513596"
+    ],
+    "gains": {
+      "237513596": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0201",
+    "query": "Could you suggest a thorough comparative analysis or review of the performance of different pretrained transformer architectures, such as BERT, in text ranking applications?",
+    "gold_ids": [
+      "222310837"
+    ],
+    "gains": {
+      "222310837": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0341",
+    "query": "Which paper presents a platform that emphasizes evaluating the robustness of models on benchmarks?",
+    "gold_ids": [
+      "233444226"
+    ],
+    "gains": {
+      "233444226": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0088",
+    "query": "Where can I find interdisciplinary research that investigates how creative natural language generation (NLG) systems are evaluated?",
+    "gold_ids": [
+      "236486131"
+    ],
+    "gains": {
+      "236486131": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0119",
+    "query": "Could you recommend a study that examines how incorporating external commonsense knowledge into conversational agents can better interpret user emotions and refine their response formulation techniques?",
+    "gold_ids": [
+      "247748640"
+    ],
+    "gains": {
+      "247748640": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0164",
+    "query": "Could you recommend research that explores identifying excess and insufficient translations in evaluating machine translation, especially regarding resolving label discrepancies in cases of omitted content?",
+    "gold_ids": [
+      "247223093"
+    ],
+    "gains": {
+      "247223093": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0542",
+    "query": "What open-source dataset combined knowledge retrieval with constraint satisfaction queries?",
+    "gold_ids": [
+      "264439509"
+    ],
+    "gains": {
+      "264439509": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0132",
+    "query": "Could you recommend a study that investigates enhancing token alignment in speech processing by employing inverse document frequency (idf)?",
+    "gold_ids": [
+      "235097520"
+    ],
+    "gains": {
+      "235097520": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0193",
+    "query": "Could you suggest a study that explores a compression method that merges product quantization with integer quantization for token-level retrieval?",
+    "gold_ids": [
+      "244799249"
+    ],
+    "gains": {
+      "244799249": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0211",
+    "query": "Could you suggest research that examines how prompt tuning can be used for domain transfer?",
+    "gold_ids": [
+      "233296808"
+    ],
+    "gains": {
+      "233296808": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0178",
+    "query": "Could you recommend research that investigates using autoencoder architectures to generate e-commerce product descriptions by integrating product titles, features, and supplementary descriptions crafted by marketers?",
+    "gold_ids": [
+      "248780467"
+    ],
+    "gains": {
+      "248780467": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0106",
+    "query": "Are there studies that investigate debiasing language models automatically using prompting?",
+    "gold_ids": [
+      "248780440"
+    ],
+    "gains": {
+      "248780440": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0561",
+    "query": "What work first uses LLM to code robotic simulation tasks and show sim-to-real benefits with policy pre-training in simulation?",
+    "gold_ids": [
+      "263605851"
+    ],
+    "gains": {
+      "263605851": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0418",
+    "query": "Is there commonsense reasoning dataset which generates diverse sentences to describe the relation between concepts?",
+    "gold_ids": [
+      "254877165"
+    ],
+    "gains": {
+      "254877165": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0218",
+    "query": "Could you suggest research that examines the application of specialized architecture in pre-trained language models to enhance text-to-SQL tasks?",
+    "gold_ids": [
+      "225066679"
+    ],
+    "gains": {
+      "225066679": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0449",
+    "query": "Which paper first conducted the positioned error test for the MAUVE metric?",
+    "gold_ids": [
+      "254877323"
+    ],
+    "gains": {
+      "254877323": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0477",
+    "query": "Which paper presents an easy to implement and high performing method for OOD detection with language models?",
+    "gold_ids": [
+      "258832820"
+    ],
+    "gains": {
+      "258832820": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0172",
+    "query": "Could you recommend research that investigates merging speech and text modalities in a unified representation space for processing spoken language through encoder-decoder models?",
+    "gold_ids": [
+      "238856828"
+    ],
+    "gains": {
+      "238856828": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0092",
+    "query": "Where might I find research on the evaluation of consistency in generated summaries?",
+    "gold_ids": [
+      "244345901",
+      "237507028"
+    ],
+    "gains": {
+      "244345901": 1.0,
+      "237507028": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0315",
+    "query": "What research exists on the impact of scaling on prompt tuning efficiency in pre-trained language models?",
+    "gold_ids": [
+      "233296808"
+    ],
+    "gains": {
+      "233296808": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0288",
+    "query": "Is there any paper that tried fine-tuning mBERT to enhance word-level alignment in a multilingual setting?",
+    "gold_ids": [
+      "231648372"
+    ],
+    "gains": {
+      "231648372": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0528",
+    "query": "Is there any paper improves adversarial training by forming semantic aware label without extra pre-train time or data?",
+    "gold_ids": [
+      "258833682"
+    ],
+    "gains": {
+      "258833682": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0519",
+    "query": "Is there a paper that takes a mixed machine learning and solver based approach to code translation?",
+    "gold_ids": [
+      "262828485"
+    ],
+    "gains": {
+      "262828485": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0148",
+    "query": "Could you recommend research papers that explore applying knowledge distillation to information retrieval, specifically those that concentrate on methods using in-batch negatives",
+    "gold_ids": [
+      "235720578"
+    ],
+    "gains": {
+      "235720578": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0059",
+    "query": "In the context of machine translation, can you point me towards literature discussing the specifications for setting up encoder/decoder layers, attention heads, and other hyperparameters for a neural network model?",
+    "gold_ids": [
+      "216144650"
+    ],
+    "gains": {
+      "216144650": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0314",
+    "query": "What research exists on leveraging syntactic roles and semantic interpretations for backdoor attacks on natural language processing systems?",
+    "gold_ids": [
+      "235196099",
+      "235417102"
+    ],
+    "gains": {
+      "235196099": 1.0,
+      "235417102": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0411",
+    "query": "Is there any paper that utilizes Gaussian processes to analyze the vulnerability of text-conditioned generative models?",
+    "gold_ids": [
+      "258960443"
+    ],
+    "gains": {
+      "258960443": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0302",
+    "query": "What concerns or key points have been highlighted in scholarly articles about employing random divisions in machine learning datasets, especially with respect to contamination of the test set?",
+    "gold_ids": [
+      "218487319"
+    ],
+    "gains": {
+      "218487319": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0492",
+    "query": "Which paper used both automatically generated and manual templates with word tuples to adapt language models from one timestamp to another?",
+    "gold_ids": [
+      "251741028"
+    ],
+    "gains": {
+      "251741028": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0012",
+    "query": "Can you point me to studies that explore the impact of different data augmentation strategies, such as feature/token/span cutoff or dropout, in the context of contrastive learning for sentence representations?",
+    "gold_ids": [
+      "235187266",
+      "233296292"
+    ],
+    "gains": {
+      "235187266": 1.0,
+      "233296292": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0437",
+    "query": "Which paper about parameter-efficient finetuning first proposes to feed the pretrained weight instead of the activation to an adapter?",
+    "gold_ids": [
+      "258947572"
+    ],
+    "gains": {
+      "258947572": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0179",
+    "query": "Could you recommend research that proposed enhancing the RoBERTa model for event extraction by adding a Bi-LSTM and a CRF layer?",
+    "gold_ids": [
+      "236486171"
+    ],
+    "gains": {
+      "236486171": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0484",
+    "query": "Which paper proposes the two-stage training method, i.e., task-specific fine-tuning and cross-domain pre-training, to train an open-domain dialogue evaluator using the self-collected dataset.",
+    "gold_ids": [
+      "259370539"
+    ],
+    "gains": {
+      "259370539": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0354",
+    "query": "Could you recommend a dataset paper which presents relation extraction performance on translated data and compare it to English data?",
+    "gold_ids": [
+      "258557740"
+    ],
+    "gains": {
+      "258557740": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0021",
+    "query": "Can you suggest any literature that explores the idea of training neural networks to translate text passages into related questions?",
+    "gold_ids": [
+      "2172129"
+    ],
+    "gains": {
+      "2172129": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0309",
+    "query": "What recent research has been conducted on improving few-shot learning in pre-trained language models through the use of prompt-based fine tuning techniques?",
+    "gold_ids": [
+      "229923710"
+    ],
+    "gains": {
+      "229923710": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0282",
+    "query": "Is there a comprehensive dataset available for summarizing broad-spectrum conversational dialogues?",
+    "gold_ids": [
+      "234681504"
+    ],
+    "gains": {
+      "234681504": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0289",
+    "query": "Is there any research that investigates how to use Transformer decoders to extract interactive shared representations from CNN networks on clinical notes?",
+    "gold_ids": [
+      "236459913"
+    ],
+    "gains": {
+      "236459913": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0471",
+    "query": "Which paper introduces the R-GCN technique into document-level joint entity and relation extraction?",
+    "gold_ids": [
+      "259370653"
+    ],
+    "gains": {
+      "259370653": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0394",
+    "query": "Is there any paper that combines causal inference and finetuning for language models?",
+    "gold_ids": [
+      "259203213"
+    ],
+    "gains": {
+      "259203213": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0096",
+    "query": "Which studies should I look into that have explored the task of factuality in abstractive summarization and proposed ways to detect hallucinated content in generated text?",
+    "gold_ids": [
+      "218487034",
+      "226254579",
+      "196183567",
+      "233407441",
+      "204976362"
+    ],
+    "gains": {
+      "218487034": 1.0,
+      "226254579": 1.0,
+      "196183567": 1.0,
+      "233407441": 1.0,
+      "204976362": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0131",
+    "query": "Could you recommend a study that investigates enhancing prompt engineering techniques for generative models using meta-learning strategies?",
+    "gold_ids": [
+      "252519660"
+    ],
+    "gains": {
+      "252519660": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0427",
+    "query": "What limitations do large language models have in evaluating information-seeking question answering?",
+    "gold_ids": [
+      "258615193"
+    ],
+    "gains": {
+      "258615193": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0313",
+    "query": "What research exists on incorporating knowledge graphs into language models to improve their complex question-answering capabilities?",
+    "gold_ids": [
+      "259833781"
+    ],
+    "gains": {
+      "259833781": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0476",
+    "query": "Which paper measured how well the source-translation contribution by the translation model can be used to detect its own hallucinations?",
+    "gold_ids": [
+      "254823170"
+    ],
+    "gains": {
+      "254823170": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0251",
+    "query": "Could you suggest studies focused on emotion-classification within group dialogues?",
+    "gold_ids": [
+      "252819095"
+    ],
+    "gains": {
+      "252819095": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0483",
+    "query": "Which paper proposes a memory-efficient optimizer considering the confidence of each update during the optimization?",
+    "gold_ids": [
+      "259342823"
+    ],
+    "gains": {
+      "259342823": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0415",
+    "query": "Is there any work that allows large numbers of model outputs to be encoded and compared by causal language models in a single forward pass?",
+    "gold_ids": [
+      "258999673"
+    ],
+    "gains": {
+      "258999673": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0247",
+    "query": "Could you suggest research that shows multilingual language models can understand plural/singular verb agreement across multiple languages?",
+    "gold_ids": [
+      "255894238"
+    ],
+    "gains": {
+      "255894238": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0184",
+    "query": "Could you recommend studies that tackle the issue of popularity bias within news recommendation engines and offer techniques to distinguish between user interests and the popularity of news items?",
+    "gold_ids": [
+      "235294032"
+    ],
+    "gains": {
+      "235294032": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0297",
+    "query": "What are some scholarly articles that explore the enhancement of dense retrieval in student models through the application of prediction distributions from teacher models?",
+    "gold_ids": [
+      "244799249"
+    ],
+    "gains": {
+      "244799249": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0401",
+    "query": "Is there any paper that leverages syntactic rules to explicitly guide text generation?",
+    "gold_ids": [
+      "259203682"
+    ],
+    "gains": {
+      "259203682": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0396",
+    "query": "Is there any paper that employs code LLMs to iteratively generate and refine code with execution results to improve the performance?",
+    "gold_ids": [
+      "258557186"
+    ],
+    "gains": {
+      "258557186": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0083",
+    "query": "Where can I find a large corpus of annotated social media posts concerning a variety of health conditions?",
+    "gold_ids": [
+      "252846763"
+    ],
+    "gains": {
+      "252846763": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0596",
+    "query": "Which paper systematically examed the input mismatch between training and sampling in diffusion models",
+    "gold_ids": [
+      "261276856"
+    ],
+    "gains": {
+      "261276856": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0317",
+    "query": "What research has been conducted on applying contrastive techniques to distinguish normal from abnormal imagery for the creation of radiology reports?",
+    "gold_ids": [
+      "235422047"
+    ],
+    "gains": {
+      "235422047": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0145",
+    "query": "Could you recommend a study that uses feedback-driven decoding for producing mathematical proofs using language models?",
+    "gold_ids": [
+      "249062748"
+    ],
+    "gains": {
+      "249062748": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0291",
+    "query": "Is there research on a specialized language model designed to detect mental health issues on social media platforms?",
+    "gold_ids": [
+      "240288892"
+    ],
+    "gains": {
+      "240288892": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0535",
+    "query": "Name a paper which proposes a probabilsitic formulation of retrosynthesis.",
+    "gold_ids": [
+      "264128166"
+    ],
+    "gains": {
+      "264128166": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0188",
+    "query": "Could you suggest a research article that explores generative methods for extracting information, specifically one that covers the generation of surface forms, labeling of entities, and classification of entity types?",
+    "gold_ids": [
+      "245144839"
+    ],
+    "gains": {
+      "245144839": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0262",
+    "query": "Have any research papers collected feedback from real users who were using LLMs for scientific writing?",
+    "gold_ids": [
+      "239009871"
+    ],
+    "gains": {
+      "239009871": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0075",
+    "query": "What research could I reference to understand the methodology for binarizing non-binary subtrees in the context of discourse parsing?",
+    "gold_ids": [
+      "173611"
+    ],
+    "gains": {
+      "173611": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0318",
+    "query": "What research has been conducted on creating neural network frameworks for parsing text into SQL?",
+    "gold_ids": [
+      "233210172"
+    ],
+    "gains": {
+      "233210172": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0506",
+    "query": "Can we reduce visual tokens in vision transformers right from the beginning?",
+    "gold_ids": [
+      "258041281"
+    ],
+    "gains": {
+      "258041281": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0347",
+    "query": "Which work shows that reducing the number of training epochs effectively limits the impact of backdoor attack, but the method decreases the prediction accuracy?",
+    "gold_ids": [
+      "233230124"
+    ],
+    "gains": {
+      "233230124": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0189",
+    "query": "Could you suggest a study examining how transformer models utilize feed-forward neural networks (FFNs) to encode factual information?",
+    "gold_ids": [
+      "229923720"
+    ],
+    "gains": {
+      "229923720": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0345",
+    "query": "Which work pushes the limit of model quantization in BERT models by introducing a ternary network?",
+    "gold_ids": [
+      "229923538"
+    ],
+    "gains": {
+      "229923538": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0409",
+    "query": "Is there any paper that uses prompt tuning in multi-answer QA?",
+    "gold_ids": [
+      "259370644"
+    ],
+    "gains": {
+      "259370644": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0303",
+    "query": "What difficulties do neural conversational models face, particularly concerning the decoder's ability to produce precise and fact-based replies?",
+    "gold_ids": [
+      "233296059"
+    ],
+    "gains": {
+      "233296059": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0171",
+    "query": "Could you recommend research that investigates how to use data augmentation for improving logical reasoning over text?",
+    "gold_ids": [
+      "234335834",
+      "247187518"
+    ],
+    "gains": {
+      "234335834": 1.0,
+      "247187518": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0351",
+    "query": "Are there any examples of using dense phrase retrieval systems in the automatic curation of entity dictionaries?",
+    "gold_ids": [
+      "252907578"
+    ],
+    "gains": {
+      "252907578": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0155",
+    "query": "Could you recommend research that evaluates the performance decline in various language models, like BLOOM, under 4-bit integer columnar weight-only quantization?",
+    "gold_ids": [
+      "247519241"
+    ],
+    "gains": {
+      "247519241": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0428",
+    "query": "What paper compares humans' and language models' non-literal interpretations of utterances featuring phenomena like deceit, irony, and humor?",
+    "gold_ids": [
+      "254591475"
+    ],
+    "gains": {
+      "254591475": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0421",
+    "query": "Provide an example of a paper which proposes a method to learn a dynamic (conditioned on the input) sequence tokenizer (segmenter) via standard gradient backpropagation.",
+    "gold_ids": [
+      "253581399"
+    ],
+    "gains": {
+      "253581399": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0414",
+    "query": "Is there any research paper that can extract attributes from both a predefined label set and the surrounding context?",
+    "gold_ids": [
+      "259370741"
+    ],
+    "gains": {
+      "259370741": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0177",
+    "query": "Could you recommend research that investigates the influence of cognitive biases on human interpretation of AI-generated explanations, specifically within the realm of explainable natural language processing?",
+    "gold_ids": [
+      "235669650"
+    ],
+    "gains": {
+      "235669650": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0015",
+    "query": "Can you recommend a conversational QA dataset where the human questioner does not have access to the evidence passage to simulate a more real-world information-seeking environment?",
+    "gold_ids": [
+      "52057510"
+    ],
+    "gains": {
+      "52057510": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0333",
+    "query": "What techniques exist for incorporating context in detecting emotions within dialogues by leveraging pre-trained language models?",
+    "gold_ids": [
+      "258179794"
+    ],
+    "gains": {
+      "258179794": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0294",
+    "query": "Is there work on text classification that explores using BERT for the text and using GNN for the label hierarchy?",
+    "gold_ids": [
+      "236460056"
+    ],
+    "gains": {
+      "236460056": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0452",
+    "query": "Which paper first explored In-context learning in a cross lingual setup and made use of alignment to better it's performance?",
+    "gold_ids": [
+      "258588286"
+    ],
+    "gains": {
+      "258588286": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0008",
+    "query": "Can you list some publications that discuss the evaluation metrics used in semantic role labeling tasks, specifically focusing on precision and evaluation scripts used in shared tasks like SemEval?",
+    "gold_ids": [
+      "561429",
+      "17553490",
+      "16509032"
+    ],
+    "gains": {
+      "561429": 1.0,
+      "17553490": 1.0,
+      "16509032": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0499",
+    "query": "Which vision-language model can demonstrate that visual grounding could facilitate efficient language acquisition? (OctoBERT)",
+    "gold_ids": [
+      "259165546"
+    ],
+    "gains": {
+      "259165546": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0491",
+    "query": "Which paper surveyed the datasets and tasks of asking clarification questions in conversational systems??",
+    "gold_ids": [
+      "258887719"
+    ],
+    "gains": {
+      "258887719": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0426",
+    "query": "What is the performance of large language models in text summarization under reference-based and reference-free human evaluations?",
+    "gold_ids": [
+      "254685611"
+    ],
+    "gains": {
+      "254685611": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0457",
+    "query": "Which paper first proposed extracting the pair of target and stance from sentences?",
+    "gold_ids": [
+      "259370562"
+    ],
+    "gains": {
+      "259370562": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0592",
+    "query": "Which paper trains on linear regression to hypothesize how fine-tuning affects language models?",
+    "gold_ids": [
+      "262054014"
+    ],
+    "gains": {
+      "262054014": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0312",
+    "query": "What research exists on employing generative models with latent variable to capture semantic dependencies in conversational systems?",
+    "gold_ids": [
+      "235358586"
+    ],
+    "gains": {
+      "235358586": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0066",
+    "query": "What are some of the key papers to look at for understanding how attention mechanisms have been used to enhance bidirectional recurrent neural networks in relation classification tasks?",
+    "gold_ids": [
+      "9870160"
+    ],
+    "gains": {
+      "9870160": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0192",
+    "query": "Could you suggest a study that explores a cohesive pre-training method for code representation learning across different modalities?",
+    "gold_ids": [
+      "247315559"
+    ],
+    "gains": {
+      "247315559": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0158",
+    "query": "Could you recommend research that examines how multihead attention networks discern word interrelations in news content for detecting political perspectives?",
+    "gold_ids": [
+      "236478070"
+    ],
+    "gains": {
+      "236478070": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0550",
+    "query": "What paper first showed that you can score the code explanations using the pass@k metric?",
+    "gold_ids": [
+      "260886874"
+    ],
+    "gains": {
+      "260886874": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0556",
+    "query": "What paper mitigates the vocabulary size limitation when pretraining multilingual masked language models using a contrastive loss?",
+    "gold_ids": [
+      "262013288"
+    ],
+    "gains": {
+      "262013288": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0565",
+    "query": "Which foundation model paper first proposed a time series model with proposed financial time series and text data?",
+    "gold_ids": [
+      "263829348"
+    ],
+    "gains": {
+      "263829348": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0489",
+    "query": "Which paper studies how current retrieval systems handle queries which contain multiple constraints?",
+    "gold_ids": [
+      "258822815"
+    ],
+    "gains": {
+      "258822815": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0510",
+    "query": "Are there any papers that use a world model for planning to ensure that decisions meet constraints?",
+    "gold_ids": [
+      "259924554"
+    ],
+    "gains": {
+      "259924554": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0265",
+    "query": "Have any research papers examined whether using language models for providing evidence in fact-checking systems risks propagating biases?",
+    "gold_ids": [
+      "232258000"
+    ],
+    "gains": {
+      "232258000": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0118",
+    "query": "Could you recommend a study that examines how cross project code summarization evaluation methodologies compare to time-segmented eval methodology.",
+    "gold_ids": [
+      "247958464"
+    ],
+    "gains": {
+      "247958464": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0200",
+    "query": "Could you suggest a study that proposes high-parameter efficeint fine-tuning techinque that only trains the bias terms?",
+    "gold_ids": [
+      "231672601"
+    ],
+    "gains": {
+      "231672601": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0230",
+    "query": "Could you suggest research that investigates across multiple languages how dictionary definitions and word embedding models compare?",
+    "gold_ids": [
+      "249151979"
+    ],
+    "gains": {
+      "249151979": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0207",
+    "query": "Could you suggest research that assesses if language models use extended contextual information, with experiments on the book dataset from Project Gutenberg?",
+    "gold_ids": [
+      "237572264"
+    ],
+    "gains": {
+      "237572264": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0498",
+    "query": "Which research paper leverages event structure information from Abstract Meaning Representation (AMR) graphs to aid in recognizing causal relations between events?",
+    "gold_ids": [
+      "258833194"
+    ],
+    "gains": {
+      "258833194": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0100",
+    "query": "Are there any recent papers investigating the use of expert and anti-expert models together to guide text generation and mitigate toxic output?",
+    "gold_ids": [
+      "235313967"
+    ],
+    "gains": {
+      "235313967": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0537",
+    "query": "What are the key advantages of coupling neural SDEs with neural CDEs for treatment effect estimation over existing baselines?",
+    "gold_ids": [
+      "264490587"
+    ],
+    "gains": {
+      "264490587": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0557",
+    "query": "What paper proposes breaking down programming problems by predicting the objects that a solution would create?",
+    "gold_ids": [
+      "260164542"
+    ],
+    "gains": {
+      "260164542": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0527",
+    "query": "Is there any paper applies off-shelf GPT-2 model in D4RL tasks, using PEFT techniques?",
+    "gold_ids": [
+      "264802494"
+    ],
+    "gains": {
+      "264802494": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0221",
+    "query": "Could you suggest research that examines the effects of starting language models with weights from pretrained nondiffusion models on the convergence behavior of diffusion losses?",
+    "gold_ids": [
+      "253237701"
+    ],
+    "gains": {
+      "253237701": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0198",
+    "query": "Could you suggest a study that explores the use of multi-modal pre-training techniques to improve the comprehension of documents with a high visual content?",
+    "gold_ids": [
+      "229923949"
+    ],
+    "gains": {
+      "229923949": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0004",
+    "query": "Are there papers that propose contextualized calibration for the probability of answers in language models?",
+    "gold_ids": [
+      "233296182"
+    ],
+    "gains": {
+      "233296182": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0116",
+    "query": "Could you recommend a paper that builds a writing assistant with autocomplete capabilities conditioned on user intent?",
+    "gold_ids": [
+      "233231544"
+    ],
+    "gains": {
+      "233231544": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0074",
+    "query": "What prior works suggested that exposure bias could lead to hallucinations in neural machine translation models?",
+    "gold_ids": [
+      "218538004",
+      "224818197"
+    ],
+    "gains": {
+      "218538004": 1.0,
+      "224818197": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0022",
+    "query": "Can you suggest literature on a dataset that categorizes various emotions like anger, anticipation, fear, joy, and sadness in Facebook posts across multiple languages?",
+    "gold_ids": [
+      "233364964"
+    ],
+    "gains": {
+      "233364964": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0268",
+    "query": "Have any research papers investigated human capacity to distinguish AI-generated text from human-authored text?",
+    "gold_ids": [
+      "235694265"
+    ],
+    "gains": {
+      "235694265": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0376",
+    "query": "Is there a paper that uses an app for a popular tabletop game to gather real transcripts of gameplay with concrete values for players' and monsters' health?",
+    "gold_ids": [
+      "258436686"
+    ],
+    "gains": {
+      "258436686": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0014",
+    "query": "Can you point to studies or tasks focused on detecting patronizing and condescending language, particularly in contexts involving vulnerable communities?",
+    "gold_ids": [
+      "250390607"
+    ],
+    "gains": {
+      "250390607": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0372",
+    "query": "Is there a paper that links exposure bias to distillation?",
+    "gold_ids": [
+      "258461336"
+    ],
+    "gains": {
+      "258461336": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0042",
+    "query": "I'm conducting research on computational humor and looking at various approaches to detect it within texts. What are some articles that explore features like repetition or use language models like GPT-2 for humor recognition?",
+    "gold_ids": [
+      "11128248",
+      "229349316"
+    ],
+    "gains": {
+      "11128248": 1.0,
+      "229349316": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0147",
+    "query": "Could you recommend research articles that explore the application of contrastive learning methods to improve sentence embedding efficacy in natural language processing?",
+    "gold_ids": [
+      "235187266"
+    ],
+    "gains": {
+      "235187266": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0107",
+    "query": "Can you give me a paper that does self-supervised contrastive learning of sentence embeddings by sampling in-batch negatives?",
+    "gold_ids": [
+      "233296292"
+    ],
+    "gains": {
+      "233296292": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0086",
+    "query": "Where can I find guidelines on standard practices for probing machine learning models to discern what information the models have captured without training them on a new task?",
+    "gold_ids": [
+      "233219699"
+    ],
+    "gains": {
+      "233219699": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0140",
+    "query": "Could you recommend a study that investigates representing entities in knowledge graphs with intricate geometric shapes, emphasizing probabilistic analysis and uncertainty modeling?",
+    "gold_ids": [
+      "233210621"
+    ],
+    "gains": {
+      "233210621": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0407",
+    "query": "Is there any paper that tries to investigate LLMs’ capabilities in solving elliptical constructions by using a test-dataset based on the psycolinguistic notion of Thematic Fit?",
+    "gold_ids": [
+      "259370867"
+    ],
+    "gains": {
+      "259370867": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0433",
+    "query": "Which is the first multimodal model combining text and speech transformers trained without labelled text-speech pairs?",
+    "gold_ids": [
+      "253523259"
+    ],
+    "gains": {
+      "253523259": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0138",
+    "query": "Could you recommend a study that investigates incorporating a fact memory component into neural networks to improve language modeling activities without requiring retraining or fine-tuning?",
+    "gold_ids": [
+      "235097242"
+    ],
+    "gains": {
+      "235097242": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0130",
+    "query": "Could you recommend a study that investigates employing prefix vectors for conditional natural language generation?",
+    "gold_ids": [
+      "247158838"
+    ],
+    "gains": {
+      "247158838": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0240",
+    "query": "Could you suggest research that investigates how many evidence sentences are needed for document-level RE?",
+    "gold_ids": [
+      "235313346"
+    ],
+    "gains": {
+      "235313346": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0326",
+    "query": "What research is available on hybrid approaches that combine extractive and abstractive methods for summarizing extensive texts?",
+    "gold_ids": [
+      "232075836"
+    ],
+    "gains": {
+      "232075836": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0304",
+    "query": "What literature is available on training semantic parsers with deep learning for knowledge base question answering systems, especially those employing tree-structured representations of queries?",
+    "gold_ids": [
+      "235303644"
+    ],
+    "gains": {
+      "235303644": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0461",
+    "query": "Which paper first published a real-world Chinese-English text image translation dataset?",
+    "gold_ids": [
+      "258960136"
+    ],
+    "gains": {
+      "258960136": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0346",
+    "query": "Which work shows that only emplying instance-level uncertainty metrics could results in sample redundancy in active learning?",
+    "gold_ids": [
+      "250390500"
+    ],
+    "gains": {
+      "250390500": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0442",
+    "query": "Which paper explored training a GPT-2 for automatic diagnosis, emphasizing efficient data augmentation for symptom prediction and disease identification?",
+    "gold_ids": [
+      "259370815"
+    ],
+    "gains": {
+      "259370815": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0424",
+    "query": "What is a large event-coverage general-domain event argument extraction dataset?",
+    "gold_ids": [
+      "258865260"
+    ],
+    "gains": {
+      "258865260": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0467",
+    "query": "Which paper found that mutual learning benefits multlingual models?",
+    "gold_ids": [
+      "258887491"
+    ],
+    "gains": {
+      "258887491": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0227",
+    "query": "Could you suggest research that explores the improvement of Recurrent Neural Network Transducers (RNN-T) through the integration of cross-attention mechanisms for use in simultaneous translation?",
+    "gold_ids": [
+      "243865395"
+    ],
+    "gains": {
+      "243865395": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0350",
+    "query": "ould you direct me to research that shows that the transfer of specialized knowledge between various ABSA tasks if trained under the same paradigm?",
+    "gold_ids": [
+      "238259938"
+    ],
+    "gains": {
+      "238259938": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0253",
+    "query": "Has any research tried to mitigate overfitting in weakly-supervised settings by introducing an adversarial framework where the influence of the labeling function is a hyperparameter for the feature representation?",
+    "gold_ids": [
+      "237532398"
+    ],
+    "gains": {
+      "237532398": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0051",
+    "query": "I'm looking into the distillation process of language models and would like to examine studies that specifically discuss the attention mechanism alignment in the teacher-student model architecture. Are there any papers you can suggest?",
+    "gold_ids": [
+      "229923069"
+    ],
+    "gains": {
+      "229923069": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0487",
+    "query": "Which paper shows assessment of training instabilities at different levels for language models?",
+    "gold_ids": [
+      "256868814"
+    ],
+    "gains": {
+      "256868814": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0460",
+    "query": "Which paper first proposed to only update some original weights of self-attention layers in parameter-efficient fine-tuning?",
+    "gold_ids": [
+      "258557131"
+    ],
+    "gains": {
+      "258557131": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0434",
+    "query": "Which knowledge graph completion method focuses on reducing memory usage by pruning features?",
+    "gold_ids": [
+      "251710245"
+    ],
+    "gains": {
+      "251710245": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0293",
+    "query": "Is there research that investigates embedding multi-bit data into watermarks to improve resilience to text corruption, particularly aimed at safeguarding keywords and syntactic elements from modification?",
+    "gold_ids": [
+      "259129912"
+    ],
+    "gains": {
+      "259129912": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0215",
+    "query": "Could you suggest research that examines how well language models work with creole languages, particularly in relation to their effectiveness with Nigerian Pidgin, given its close linguistic relationship with English?",
+    "gold_ids": [
+      "237490383"
+    ],
+    "gains": {
+      "237490383": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0235",
+    "query": "Could you suggest research that investigates enhancing zero-shot question answering with prompts from language models integrated with knowledge graph data?",
+    "gold_ids": [
+      "259095910",
+      "260063238"
+    ],
+    "gains": {
+      "259095910": 1.0,
+      "260063238": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0068",
+    "query": "What are some soft-constrained methods proposed in the literature for terminology translation in neural machine translation systems, and how do they differ from hard-constrained decoding methods that might degrade translation quality or increase complexity?",
+    "gold_ids": [
+      "174798321",
+      "245855898"
+    ],
+    "gains": {
+      "174798321": 1.0,
+      "245855898": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0555",
+    "query": "What paper mitigates language model sampling errors due to the softmax bottleneck?",
+    "gold_ids": [
+      "263608672"
+    ],
+    "gains": {
+      "263608672": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0258",
+    "query": "Have any papers tried to address the background-shift problem in named entity recognition by identifying non-entity type tokens belonging to old entity types through knowledge distillation from an old model?",
+    "gold_ids": [
+      "252780822"
+    ],
+    "gains": {
+      "252780822": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0553",
+    "query": "What paper investigated the effect of the relative position (closer or further away) of the most pertinent retrieved code snippets on repository-level code completion performance?",
+    "gold_ids": [
+      "259075246"
+    ],
+    "gains": {
+      "259075246": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0583",
+    "query": "Which paper first tried to fine-tune LLMs with chain-of-thoughts and program-of-thoughts for math reasoning?",
+    "gold_ids": [
+      "261696697"
+    ],
+    "gains": {
+      "261696697": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0572",
+    "query": "Which paper examined the scalability of instruction-tuning with respect to Mixture of Expert models?",
+    "gold_ids": [
+      "259342096"
+    ],
+    "gains": {
+      "259342096": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0105",
+    "query": "Are there studies examining how well question answering systems perform on queries that cannot be directly recalled from their training data?",
+    "gold_ids": [
+      "221005781"
+    ],
+    "gains": {
+      "221005781": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0045",
+    "query": "I'm exploring ways to enhance question answering systems through domain adaptation. Could you point me towards research that specifically focuses on synthetic data generation for this purpose?",
+    "gold_ids": [
+      "222310116"
+    ],
+    "gains": {
+      "222310116": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0187",
+    "query": "Could you suggest a dataset for question-answering frameworks utilizing temporal knowledge graphs with broad coverage?",
+    "gold_ids": [
+      "235313508"
+    ],
+    "gains": {
+      "235313508": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0060",
+    "query": "In the context of natural language processing, I am looking for research that explores the relationship between a model's prediction entropy and its tendencies to copy existing text versus generating novel content. Can you recommend a paper?",
+    "gold_ids": [
+      "222378161"
+    ],
+    "gains": {
+      "222378161": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0212",
+    "query": "Could you suggest research that examines how prompt tuning efficacy in language model training is affected by scaling?",
+    "gold_ids": [
+      "233296808"
+    ],
+    "gains": {
+      "233296808": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0385",
+    "query": "Is there any paper about style transfer for stories?",
+    "gold_ids": [
+      "251903643"
+    ],
+    "gains": {
+      "251903643": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0182",
+    "query": "Could you recommend studies that concentrate on analyzing and constructing models for discourse organization in conversations involving multiple turns and parties, aimed at separating dialogues?",
+    "gold_ids": [
+      "247451284"
+    ],
+    "gains": {
+      "247451284": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0090",
+    "query": "Where can I find research about automatic evaluation metrics in summarization tasks disagree with each other?",
+    "gold_ids": [
+      "226282456"
+    ],
+    "gains": {
+      "226282456": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0500",
+    "query": "Which vision-language model paper in 2023 developed techniques that reduce input tokens to improve model inference speed?",
+    "gold_ids": [
+      "258959382"
+    ],
+    "gains": {
+      "258959382": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0063",
+    "query": "What approaches have been used to address the limitations of the beam search method in neural machine translation systems in terms of considering the full target context?",
+    "gold_ids": [
+      "236460293",
+      "201058550"
+    ],
+    "gains": {
+      "236460293": 1.0,
+      "201058550": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0400",
+    "query": "Is there any paper that leverages graph neural network by integrating label information for multi-label low-resource intent classification?",
+    "gold_ids": [
+      "259370656"
+    ],
+    "gains": {
+      "259370656": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0446",
+    "query": "Which paper first attempts to take potential dependencies among same-level labels into account in Hierarchical Text Classification?",
+    "gold_ids": [
+      "259370602"
+    ],
+    "gains": {
+      "259370602": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0168",
+    "query": "Could you recommend research that investigates applying conventional data augmentation methods such as removing words and truncating sequences to contrastive learning in NLP applications?",
+    "gold_ids": [
+      "236460287"
+    ],
+    "gains": {
+      "236460287": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0324",
+    "query": "What research has been conducted on the impact of intervening at intermediate layers in pretrained language models to alter the resulting text?",
+    "gold_ids": [
+      "248693452"
+    ],
+    "gains": {
+      "248693452": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0436",
+    "query": "Which numerical reasoning paper first published a dataset that considers different types of size of numbers and their representations in arithmetic questions?",
+    "gold_ids": [
+      "258959201"
+    ],
+    "gains": {
+      "258959201": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0378",
+    "query": "Is there a paper that uses similarity scores to check knowledge in diffusion models",
+    "gold_ids": [
+      "259063887"
+    ],
+    "gains": {
+      "259063887": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0380",
+    "query": "Is there a paper that utilizes the characteristics of human evolutionary knowledge to guide language models in generating scientific ideas?",
+    "gold_ids": [
+      "259075344"
+    ],
+    "gains": {
+      "259075344": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0110",
+    "query": "Can you show me a paper that built a large structured knowledge base from wikipedia, that can then be used for entity linking and ranking tasks?",
+    "gold_ids": [
+      "221507798"
+    ],
+    "gains": {
+      "221507798": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0255",
+    "query": "Has there been any research that uses multiple models to learn the preferences of individual annotators, and then ensembles these models to obtain majority-vote preference scores while also having an uncertainty measure?",
+    "gold_ids": [
+      "238634750"
+    ],
+    "gains": {
+      "238634750": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0423",
+    "query": "What are some methods for solving the class-incremetal continual learning problems?",
+    "gold_ids": [
+      "259370817"
+    ],
+    "gains": {
+      "259370817": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0149",
+    "query": "Could you recommend research papers that investigate employing Transformer-based architectures for completing knowledge graphs?",
+    "gold_ids": [
+      "221703752"
+    ],
+    "gains": {
+      "221703752": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0237",
+    "query": "Could you suggest research that investigates graph-based methods for predicting connections in knowledge graphs, focusing on n-ary relational facts rather than just simple triple structures?",
+    "gold_ids": [
+      "234763248"
+    ],
+    "gains": {
+      "234763248": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0425",
+    "query": "What is the first paper to address the problem of predicting knowledge graphs whose nodes, links and attributes change with time?",
+    "gold_ids": [
+      "259370699"
+    ],
+    "gains": {
+      "259370699": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0501",
+    "query": "Which was the first paper to explore the online adaptation of neural MT metrics for use during the inference stage?",
+    "gold_ids": [
+      "259370785"
+    ],
+    "gains": {
+      "259370785": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0443",
+    "query": "Which paper first aggregates statements to represent political actors and learns the mapping from languages to representation via pre-training?",
+    "gold_ids": [
+      "259370636"
+    ],
+    "gains": {
+      "259370636": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0176",
+    "query": "Could you recommend research that investigates the impact of randomly removing words from sentences as a data augmentation strategy to mitigate overfitting in NLP models?",
+    "gold_ids": [
+      "248299679"
+    ],
+    "gains": {
+      "248299679": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0019",
+    "query": "Can you refer me to research that adapts the concept of Word Mover's Distance to sentences, addressing the limitations of bag-of-words approaches and considering the order of words for text similarity?",
+    "gold_ids": [
+      "192530110"
+    ],
+    "gains": {
+      "192530110": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0028",
+    "query": "Could you point me to research on binary classification systems that predict whether sentences within a context require clarification, particularly using the wikiHowToImprove dataset?",
+    "gold_ids": [
+      "236486314"
+    ],
+    "gains": {
+      "236486314": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0340",
+    "query": "Which paper introduced the task of creating extended, coherent dialogues from brief summaries?",
+    "gold_ids": [
+      "235359080"
+    ],
+    "gains": {
+      "235359080": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0143",
+    "query": "Could you recommend a study that investigates the improvement of knowledge representation learning by incorporating global context into graph attention networks?",
+    "gold_ids": [
+      "236477489"
+    ],
+    "gains": {
+      "236477489": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0307",
+    "query": "What papers explore replacing schema linking with human annotations to study the maximum potential benefit of schema linking for text-to-SQL tasks?",
+    "gold_ids": [
+      "236478283"
+    ],
+    "gains": {
+      "236478283": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0463",
+    "query": "Which paper first shows that large language models can be prompted to act like professional annotators to evaluate text generation quality?",
+    "gold_ids": [
+      "258461287"
+    ],
+    "gains": {
+      "258461287": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0546",
+    "query": "What paper first associate the modeling frequency with input human skeletons under the NeRF framework?",
+    "gold_ids": [
+      "261076339"
+    ],
+    "gains": {
+      "261076339": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0113",
+    "query": "Could you direct me to studies investigating the enhancement of bi-encoder text matching performance through the application of knowledge distillation methods?",
+    "gold_ids": [
+      "244954670",
+      "256461055"
+    ],
+    "gains": {
+      "244954670": 1.0,
+      "256461055": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0269",
+    "query": "Have any research papers investigated the creation of datasets through model-generated data for annotators to identify hallucinations in the results, specifically for developing diagnostic evaluation datasets?",
+    "gold_ids": [
+      "233289483"
+    ],
+    "gains": {
+      "233289483": 1.0
+    }
+  },
+  {
+    "query_id": "inline_nonacl:0279",
+    "query": "In multi-hop question answering, is there a paper that explores \"per-hop\" retrieval evaluation that treats each hop of retrieval independently?",
+    "gold_ids": [
+      "237592852"
+    ],
+    "gains": {
+      "237592852": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0571",
+    "query": "Which paper contains quantitative results demonstrating taking VQ tokens as inputs is inferior to pixel images for dense recognition tasks?",
+    "gold_ids": [
+      "259108646"
+    ],
+    "gains": {
+      "259108646": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0545",
+    "query": "What paper first adapted ControlNet to generate continuous videos in a training-free manner?",
+    "gold_ids": [
+      "258832670"
+    ],
+    "gains": {
+      "258832670": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0438",
+    "query": "Which paper combines the advantages of different frameworks for grammar error correction (GEC) and achieves good performance?",
+    "gold_ids": [
+      "259370799"
+    ],
+    "gains": {
+      "259370799": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0576",
+    "query": "Which paper first found that when transformers are trained to in-context learn function classes, they might exhibit generalization followed by memorization, in certain settings?",
+    "gold_ids": [
+      "259108565"
+    ],
+    "gains": {
+      "259108565": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0011",
+    "query": "Can you point me to studies discussing methods for evaluating text generation models on various dimensions? I'm particularly interested in models like T5 and FLAN-T5, and how to assess their performance on summary-level and turn-level tasks.",
+    "gold_ids": [
+      "252873117"
+    ],
+    "gains": {
+      "252873117": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0494",
+    "query": "Which paper was the first to propose combining human spoken language and sign language datasets with gloss annotations to enhance the performance of sign language translation?",
+    "gold_ids": [
+      "259370577"
+    ],
+    "gains": {
+      "259370577": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0431",
+    "query": "Which dataset supports narration generation and temporal localization tasks in Chinese movies?",
+    "gold_ids": [
+      "258832605"
+    ],
+    "gains": {
+      "258832605": 1.0
+    }
+  },
+  {
+    "query_id": "manual_iclr:0578",
+    "query": "Which paper first proposes a unified framework for black-box and white-box detection of AI-written text with explanations?",
+    "gold_ids": [
+      "258960101"
+    ],
+    "gains": {
+      "258960101": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0023",
+    "query": "Can you suggest literature on enhanced semantic parsing methods that focus on generating high-quality meaning representations and utilize knowledge-constrained decoding under specific grammar rules?",
+    "gold_ids": [
+      "16911296",
+      "1675452",
+      "12718048"
+    ],
+    "gains": {
+      "16911296": 1.0,
+      "1675452": 1.0,
+      "12718048": 1.0
+    }
+  },
+  {
+    "query_id": "inline_acl:0013",
+    "query": "Can you point me towards research on contrastive learning methods used for fine-tuning sentence representations, where in-batch negatives may sometimes unintentionally be similar to the positive examples?",
+    "gold_ids": [
+      "235187266",
+      "233296292"
+    ],
+    "gains": {
+      "235187266": 1.0,
+      "233296292": 1.0
+    }
+  },
+  {
+    "query_id": "manual_acl:0408",
+    "query": "Is there any paper that uses data collected from the Dark Web, specifically onion domains, to pretrain a language model?",
+    "gold_ids": [
+      "258685798"
+    ],
+    "gains": {
+      "258685798": 1.0
+    }
+  }
+]

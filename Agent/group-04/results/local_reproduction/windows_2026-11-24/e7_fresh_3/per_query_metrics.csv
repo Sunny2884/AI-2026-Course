@@ -1,0 +1,4 @@
+elapsed_seconds,excluded,fallback,hit@5,mrr@5,ndcg@5,query_id,recall@5,recall@50,retrieval_seconds
+39.26784770000571,False,False,1.0,1.0,1.0,manual_acl:0485,1.0,1.0,0.008018323963346041
+38.71308920004716,False,True,1.0,1.0,1.0,inline_nonacl:0186,1.0,1.0,0.007199724016549147
+39.02708750004725,False,False,1.0,1.0,1.0,manual_acl:0462,1.0,1.0,0.009867823960097588

@@ -1,0 +1,19 @@
+{
+  "recall@5": 1.0,
+  "hit@5": 1.0,
+  "mrr@5": 1.0,
+  "ndcg@5": 1.0,
+  "recall@50": 1.0,
+  "query_count": 3,
+  "valid_query_count": 3,
+  "excluded_empty_gold": 0,
+  "average_retrieval_seconds": 0.008361957313330925,
+  "average_ranking_seconds": 39.002674800033375,
+  "average_seconds": 39.01103675734671,
+  "failures": 1,
+  "failure_rate": 0.3333333333333333,
+  "supplement_trigger_rate": 0.6666666666666666,
+  "average_new_candidates": 10.666666666666666,
+  "decision_valid_rate": 0.6666666666666666,
+  "decision_fallback_rate": 0.3333333333333333
+}

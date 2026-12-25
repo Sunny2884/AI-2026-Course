@@ -1,0 +1,3 @@
+{"event": "main_agent_plan", "request": "神经网络解决组合优化问题", "parsed_task": {"original_request": "神经网络解决组合优化问题", "keywords": ["神经网络", "组合优化问题"], "expanded_queries": ["neural networks", "combinatorial optimization problems"], "focus_topics": ["artificial intelligence", "optimization techniques"], "filters": {}}}
+{"event": "mcp_connected", "tools": ["search_multi_source", "task_agent_rerank", "optimized_adaptive_search", "download_and_convert_papers"]}
+{"event": "tool_call", "tool": "optimized_adaptive_search", "arguments": {"research_task": "神经网络解决组合优化问题", "query": "neural networks", "top_k": 20}, "started_at": 1795534419.676793}

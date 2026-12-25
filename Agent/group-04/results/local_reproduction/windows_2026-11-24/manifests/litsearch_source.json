@@ -1,0 +1,19 @@
+{
+  "dataset": "princeton-nlp/LitSearch",
+  "revision": "9573fb284a1026c998df47024b888a163f0f0e25",
+  "columns": [
+    "corpusid",
+    "title",
+    "abstract"
+  ],
+  "parquet_sha256": {
+    "corpus_clean/full-00000-of-00006.parquet": "f0477a38be6f83a87ac76e76c5c6fa9dd590c7e388bd0c9cf3a602b909e52d86",
+    "corpus_clean/full-00001-of-00006.parquet": "a82e002f8423e4c150b2e07bc983bc25425baa90af4dd2b9877e54617ace5beb",
+    "corpus_clean/full-00002-of-00006.parquet": "30ee83c73f547e9dc841e74f9f88e3f132018599bd3c04c2e06ad69750a54cd0",
+    "corpus_clean/full-00003-of-00006.parquet": "bbc5b74d533e6d978a7621724864c24aa8a2e9c1ec7d1ace51f6c4ad7e62d9f6",
+    "corpus_clean/full-00004-of-00006.parquet": "c9c110a457efe2553f90ff1a4419c1f4a6a50a8b49bce47bf89ff01b7871d6ad",
+    "corpus_clean/full-00005-of-00006.parquet": "38d333622bd085d623c306c31a871b9d19c80230b28eeb9f0aaa555acc6e674a"
+  },
+  "rows": 64183,
+  "corpus_sha256": "2c2bbe44d24b2ded37bc8a3637979cd73b5615a8d19e0dc915cec71d775a901c"
+}

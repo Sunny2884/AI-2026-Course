@@ -1,0 +1,542 @@
+{
+  "source_counts": {
+    "arxiv": 0,
+    "semantic_scholar": 0,
+    "openalex": 0,
+    "crossref": 50
+  },
+  "source_errors": {
+    "semantic_scholar": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0&limit=50&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2Cyear%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+    "openalex": "Client error '429 Too Many Requests' for url 'https://api.openalex.org/works?search=%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0&per-page=50'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  },
+  "raw_total": 50,
+  "unique_count": 49,
+  "deduplicated_candidates": 20,
+  "papers": [
+    {
+      "paper_id": "doi:10.37155/2717-5170-0708-9",
+      "title": "强化学习与深度学习结合的多智能体系统研究",
+      "abstract": "",
+      "authors": [
+        "姚昊林"
+      ],
+      "year": 2025,
+      "doi": "10.37155/2717-5170-0708-9",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.37155/2717-5170-0708-9"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.37155/2717-5170-0708-9",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.32629/er.v2i3.1714",
+      "title": "浅论加强初中化学习题教学的措施",
+      "abstract": "习题教学是初中化学教学的重要方法,其不但可以帮助学生掌握和巩固所学的知识技能,培养学生解决问题的能力和创新意识,而且还是检查、了解和评价学生学习质量和水平,提供教学反馈信息的良好途径,并由此达到了解教师的教学效果的目的,因此为了保障初中化学习题教学的有效性,本文阐述了初中化学习题教学的必要性以及初中化学教学的主要内容,对加强初中化学习题教学的措施进行了论述分析。",
+      "authors": [
+        "佳丽 姜"
+      ],
+      "year": 2019,
+      "doi": "10.32629/er.v2i3.1714",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.32629/er.v2i3.1714"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.32629/er.v2i3.1714",
+      "pdf_url": "http://educ-res.com/index.php/er/article/viewFile/1714/1541",
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.62989/jes2025.2.3.70",
+      "title": "基于强化学习的智能物流配送路径规划研究",
+      "abstract": "",
+      "authors": [
+        "滕宁宁 滕宁宁",
+        "孙业伟 孙业伟"
+      ],
+      "year": 2025,
+      "doi": "10.62989/jes2025.2.3.70",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.62989/jes2025.2.3.70"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.62989/jes2025.2.3.70",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.70693/cjst.v2i2.1935",
+      "title": "强化学习的优化控制策略提升智慧建筑节能",
+      "abstract": "本文研究强化学习优化智能建筑低碳控制策略，运用深度Q网络（Deep Q-Network, DQN）模型，构建与建筑能耗仿真平台Energy Plus的交互接口，达成智能控制策略和建筑物理模型的融合。依靠界定状态空间、动作空间以及奖励函数，强化学习智能体可在持续训练进程中持续优化控制策略，实现对空调系统启停、温度设定等关键参数的动态优化调控，并在多种场景下开展对比分析，实验选取典型办公建筑，展开为期30天的动态模拟。模拟结果显示：与基线策略相比，Q-learning 达成11.6%的节能率，DQN是提升至14.1%，DQN控制器的PMV均值控制在0.34以内，波动系数降低32%，呈现出更为出色的舒适保持能力。在保证室内热舒适性的降低建筑运行能耗，强化学习控制策略具有良好的节能性与鲁棒性，能在高维状态空间中的表现突出，拥有更快的收敛速度与更优的长期回报能力。",
+      "authors": [
+        "林士飏",
+        "李栋"
+      ],
+      "year": 2026,
+      "doi": "10.70693/cjst.v2i2.1935",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.70693/cjst.v2i2.1935"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.70693/cjst.v2i2.1935",
+      "pdf_url": "https://ac.wisvora.com/index.php/cjst/article/download/1935/1740",
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.32629/jief.v2i8.2049",
+      "title": "加强高中化学教学提高学生自主学习能力探析",
+      "abstract": "对于任何时期的学生来说，自主学习能力是学生必须具备的能力之一，这对学生学习以及未来的生活发展都能够产生非常重要的作用。在高中时期的化学教育过程中，教师应该注重对学生自主学习能力的培养和提升，使得学生能够运用自主学习进行知识的探索和理解。本文便针对加强高中化学教学提高学生自主学习能力展开一些分析和探讨。",
+      "authors": [
+        "桂云 邱"
+      ],
+      "year": 2020,
+      "doi": "10.32629/jief.v2i8.2049",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.32629/jief.v2i8.2049"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.32629/jief.v2i8.2049",
+      "pdf_url": "https://cn.front-sci.com/index.php/jief/article/viewFile/2049/2269",
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.61369/etr.10315",
+      "title": "初中信息科技学科教学中的项目化学习应用研究",
+      "abstract": "随着信息技术的快速发展，初中信息科技学科教学面临着新的挑战与机遇。项目化学习作为全新的教学模式，能够激发学生的学习兴趣，提高他们的实践能力和创新思维，而且能够培养学生的团队合作精神和领导能力。同时，项目化学习可以为学生提供全面发展的平台，使他们能够在学习过程中获得宝贵的经验和技能。[1]所以，这种学习方式有助于学生更好地理解信息科技学科的内涵，并将理论知识与实际应用相结合，从而推动他们实现持续成长。对此，本文首先阐述初中信息科技学科教学中的项目化学习应用意义，进而提出行之有效的应用对策，以期为教育工作者提供了可借鉴的经验。",
+      "authors": [
+        "强 蔡"
+      ],
+      "year": 2024,
+      "doi": "10.61369/etr.10315",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.61369/etr.10315"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.61369/etr.10315",
+      "pdf_url": "https://admin.artdesignp.com/uploads/file/asp/2025041210090500eb73846.pdf",
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.12677/ces.2021.91031",
+      "title": "Enhancing Interactive Learning in the Teaching of Material Mechanics",
+      "abstract": "",
+      "authors": [
+        "闯 刘"
+      ],
+      "year": 2021,
+      "doi": "10.12677/ces.2021.91031",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.12677/ces.2021.91031"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.12677/ces.2021.91031",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.37155/2717-5197-0810-18",
+      "title": "人工智能强化学习算法优化及应用拓展",
+      "abstract": "",
+      "authors": [
+        "全 张",
+        "李子玉",
+        "越 车"
+      ],
+      "year": 2026,
+      "doi": "10.37155/2717-5197-0810-18",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.37155/2717-5197-0810-18"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.37155/2717-5197-0810-18",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.67328/bhj0015",
+      "title": "基于强化学习的智能决策模型设计与仿真分析",
+      "abstract": "",
+      "authors": [
+        "段建龙"
+      ],
+      "year": 2026,
+      "doi": "10.67328/bhj0015",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.67328/bhj0015"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.67328/bhj0015",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.69979/3060-8767.25.06.083",
+      "title": "基于强化学习的智能调度系统设计与实现",
+      "abstract": "",
+      "authors": [],
+      "year": 2025,
+      "doi": "10.69979/3060-8767.25.06.083",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.69979/3060-8767.25.06.083"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.69979/3060-8767.25.06.083",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.12677/csa.2023.134077",
+      "title": "Research on Lightweight Algorithms for Deep Reinforcement Learning",
+      "abstract": "",
+      "authors": [
+        "天一 安"
+      ],
+      "year": 2023,
+      "doi": "10.12677/csa.2023.134077",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.12677/csa.2023.134077"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.12677/csa.2023.134077",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.12677/csa.2024.147169",
+      "title": "Clustering Algorithm Based on Reinforcement Learning",
+      "abstract": "",
+      "authors": [
+        "佳辉 李"
+      ],
+      "year": 2024,
+      "doi": "10.12677/csa.2024.147169",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.12677/csa.2024.147169"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.12677/csa.2024.147169",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.12677/mos.2025.149581",
+      "title": "A Reinforcement Learning Approach for Traffic Signal Control Integrating Driving Style Recognition and Collaborative Learning",
+      "abstract": "",
+      "authors": [
+        "琦 李"
+      ],
+      "year": 2025,
+      "doi": "10.12677/mos.2025.149581",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.12677/mos.2025.149581"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.12677/mos.2025.149581",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.3788/aos230893",
+      "title": "基于深度强化学习的自由电子激光优化研究",
+      "abstract": "",
+      "authors": [
+        "吴嘉程 Wu Jiacheng",
+        "蔡萌 Cai Meng",
+        "陆宇杰 Lu Yujie",
+        "黄楠顺 Huang Nanshun",
+        "冯超 Feng Chao",
+        "赵振堂 Zhao Zhentang"
+      ],
+      "year": 2023,
+      "doi": "10.3788/aos230893",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.3788/aos230893"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.3788/aos230893",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.37155/2717-5170-0707-63",
+      "title": "基于强化学习的 TCU 换挡策略及实时控制算法实现",
+      "abstract": "",
+      "authors": [
+        "戴鹏清"
+      ],
+      "year": 2025,
+      "doi": "10.37155/2717-5170-0707-63",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.37155/2717-5170-0707-63"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.37155/2717-5170-0707-63",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.12677/sa.2025.148230",
+      "title": "Research on Portfolio Optimization Based on Deep Reinforcement Learning",
+      "abstract": "",
+      "authors": [
+        "红姗 肖"
+      ],
+      "year": 2025,
+      "doi": "10.12677/sa.2025.148230",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.12677/sa.2025.148230"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.12677/sa.2025.148230",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.64216/3080-1508.25.08.038",
+      "title": "基于多智能体强化学习的分布式电源集群协同控制与出力优化",
+      "abstract": "",
+      "authors": [],
+      "year": 2025,
+      "doi": "10.64216/3080-1508.25.08.038",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.64216/3080-1508.25.08.038"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.64216/3080-1508.25.08.038",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.26549/jxffcxysj.v3i4.3729",
+      "title": "增强学习意志力是提高学习幸福感的重要途径",
+      "abstract": "以广东省734名高中毕业生为调查对象，进行学习幸福感问卷调查研究，结果显示：(1)高中学习幸福感、学习满意度水平中等偏上，情绪正向、偏向积极。(2)学习幸福感、学习满意度和学习情绪体验两两呈显著正相关；(3)增强学习意志力是提高学习幸福感的重要途径。",
+      "authors": [
+        "珍珠 吴"
+      ],
+      "year": 2020,
+      "doi": "10.26549/jxffcxysj.v3i4.3729",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.26549/jxffcxysj.v3i4.3729"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.26549/jxffcxysj.v3i4.3729",
+      "pdf_url": "https://ojs.s-p.sg/index.php/jxffcxysj/article/viewFile/3729/pdf",
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.33142/sca.v8i4.15943",
+      "title": "深度强化学习在无人驾驶路径规划中的应用",
+      "abstract": "随着人工智能技术的快速发展，深度强化学习（Deep Reinforcement Learning, DRL）在无人驾驶技术中的应用日益广泛。路径规划作为无人驾驶系统的核心技术之一，直接影响车辆行驶的安全性与效率。文中系统综述了深度强化学习在无人驾驶路径规划中的关键技术、典型算法及其应用现状，分析当前存在的挑战与不足，并探讨未来的发展方向。通过对比传统路径规划方法与基于DRL的方法，验证其在复杂动态环境下的优越性，旨在为无人驾驶技术的进一步发展提供理论依据与技术支持。",
+      "authors": [
+        "江涛 陈"
+      ],
+      "year": 2025,
+      "doi": "10.33142/sca.v8i4.15943",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.33142/sca.v8i4.15943"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.33142/sca.v8i4.15943",
+      "pdf_url": "https://journals.viserdata.com/index.php/sca/article/viewFile/15943/16041",
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.69979/3041-0673.26.10.049",
+      "title": "基于深度强化学习的建筑废料分拣机器人决策模型",
+      "abstract": "",
+      "authors": [],
+      "year": 2026,
+      "doi": "10.69979/3041-0673.26.10.049",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.69979/3041-0673.26.10.049"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.69979/3041-0673.26.10.049",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    }
+  ],
+  "mode": "quick",
+  "word_matching": false
+}

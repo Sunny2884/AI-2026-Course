@@ -1,0 +1,3 @@
+See RANK_SYSTEM in src/literature_agent/agents.py. Frozen Baseline v1.0 prompt:
+Score every supplied paper 0-100 using direct relevance, topic coverage, domain/method fit,
+and keyword-overlap risk. Return each supplied ID exactly once in JSON.

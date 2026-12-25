@@ -1,0 +1,33 @@
+[
+  {
+    "paper": {
+      "paper_id": "arxiv:1910.04819v4",
+      "title": "Information Aware Max-Norm Dirichlet Networks for Predictive Uncertainty Estimation",
+      "abstract": "Precise estimation of uncertainty in predictions for AI systems is a critical factor in ensuring trust and safety. Deep neural networks trained with a conventional method are prone to over-confident predictions. In contrast to Bayesian neural networks that learn approximate distributions on weights to infer prediction confidence, we propose a novel method, Information Aware Dirichlet networks, that learn an explicit Dirichlet prior distribution on predictive distributions by minimizing a bound on the expected max norm of the prediction error and penalizing information associated with incorrect outcomes. Properties of the new cost function are derived to indicate how improved uncertainty estimation is achieved. Experiments using real datasets show that our technique outperforms, by a large margin, state-of-the-art neural networks for estimating within-distribution and out-of-distribution uncertainty, and detecting adversarial examples.",
+      "authors": [
+        "Theodoros Tsiligkaridis"
+      ],
+      "year": 2019,
+      "doi": null,
+      "arxiv_id": "1910.04819v4",
+      "source_ids": {
+        "arxiv": "1910.04819v4"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/1910.04819v4",
+      "pdf_url": "https://arxiv.org/pdf/1910.04819v4",
+      "initial_score": 0.07771099128693756,
+      "agent_score": 85.0,
+      "final_rank": 1,
+      "agent_reason": "Uncertainty estimation in neural networks, relevant to combinatorial optimization.",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    "basis": "full_text",
+    "evidence_path": "C:\\Users\\zdfwqc\\Desktop\\literature-agent-github(1)\\literature-agent\\reports\\runs\\web_20261125_021659_d7e70b62\\papers\\arxiv_1910.04819v4\\evidence.json",
+    "summary_path": "C:\\Users\\zdfwqc\\Desktop\\literature-agent-github(1)\\literature-agent\\reports\\runs\\web_20261125_021659_d7e70b62\\papers\\arxiv_1910.04819v4\\summary.md"
+  }
+]

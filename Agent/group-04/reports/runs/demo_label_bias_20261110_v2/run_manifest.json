@@ -1,0 +1,105 @@
+{
+  "run_id": "demo_label_bias_20261110_v2",
+  "request": "What methods reduce label order bias and control label cardinality in LLM-based multi-label text classification?",
+  "parsed_task": {
+    "original_request": "What methods reduce label order bias and control label cardinality in LLM-based multi-label text classification?",
+    "keywords": [
+      "label order bias",
+      "LLM-based multi-label text classification",
+      "label cardinality"
+    ],
+    "expanded_queries": [
+      "reducing label order bias in LLM-based multi-label text classification",
+      "controlling label cardinality in LLM-based multi-label text classification"
+    ],
+    "focus_topics": [
+      "natural language processing",
+      "machine learning",
+      "text classification"
+    ],
+    "filters": {}
+  },
+  "source_counts": {
+    "arxiv": 50,
+    "semantic_scholar": 0,
+    "openalex": 50
+  },
+  "source_errors": {
+    "semantic_scholar": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=reducing%20label%20order%20bias%20in%20LLM-based%20multi-label%20text%20classification&limit=50&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2Cyear%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  },
+  "raw_total": 100,
+  "deduplicated_candidates": 50,
+  "top_k": [
+    {
+      "paper_id": "arxiv:1909.03434v1",
+      "title": "Order-free Learning Alleviating Exposure Bias in Multi-label Classification",
+      "agent_score": 85.0
+    },
+    {
+      "paper_id": "arxiv:2106.03103v1",
+      "title": "Enhancing Label Correlation Feedback in Multi-Label Text Classification via Multi-Task Learning",
+      "agent_score": 85.0
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2026.findings-acl.1617",
+      "title": "OPINE: A Prior-calibrated Scoring Framework for LLM-based Multi-label Scientific Opinion Classification",
+      "agent_score": 85.0
+    },
+    {
+      "paper_id": "doi:10.1609/aaai.v38i17.29814",
+      "title": "Enhancing Multi-Label Classification via Dynamic Label-Order Learning",
+      "agent_score": 80.0
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2024.naacl-long.378",
+      "title": "Beyond Performance: Quantifying and Mitigating Label Bias in LLMs",
+      "agent_score": 80.0
+    }
+  ],
+  "download_statuses": [
+    {
+      "paper_id": "arxiv:1909.03434v1",
+      "status": "converted",
+      "markdown_path": "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v2/papers/arxiv_1909.03434v1/fulltext.md"
+    },
+    {
+      "paper_id": "arxiv:2106.03103v1",
+      "status": "converted",
+      "markdown_path": "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v2/papers/arxiv_2106.03103v1/fulltext.md"
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2026.findings-acl.1617",
+      "status": "converted",
+      "markdown_path": "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v2/papers/doi_10.18653_v1_2026.findings-acl.1617/fulltext.md"
+    },
+    {
+      "paper_id": "doi:10.1609/aaai.v38i17.29814",
+      "status": "converted",
+      "markdown_path": "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v2/papers/doi_10.1609_aaai.v38i17.29814/fulltext.md"
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2024.naacl-long.378",
+      "status": "converted",
+      "markdown_path": "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v2/papers/doi_10.18653_v1_2024.naacl-long.378/fulltext.md"
+    }
+  ],
+  "paper_summaries": [
+    "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v2/papers/arxiv_1909.03434v1/summary.md",
+    "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v2/papers/arxiv_2106.03103v1/summary.md",
+    "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v2/papers/doi_10.18653_v1_2026.findings-acl.1617/summary.md",
+    "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v2/papers/doi_10.1609_aaai.v38i17.29814/summary.md",
+    "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v2/papers/doi_10.18653_v1_2024.naacl-long.378/summary.md"
+  ],
+  "report_markdown": "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v2/综合研究报告.md",
+  "report_docx": "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v2/综合研究报告.docx",
+  "timings": {
+    "search_multi_source": 12.069640223868191,
+    "task_agent_rerank": 30.185884420992807,
+    "download_and_convert_papers": 132.57602214207873,
+    "synthesis_report": 114.3843565150164,
+    "paper_summaries": 687.5076472759247,
+    "total_wall_clock_approx": 1970.9347138404846
+  },
+  "mcp_tool_log": "/home/tuwanyu23/homework/取整/reports/runs/demo_label_bias_20261110_v2/tool_calls.jsonl",
+  "resumed_final_stage": true
+}

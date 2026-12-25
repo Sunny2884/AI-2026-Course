@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Literature Agent · 文献工作台</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <div><strong>Literature Agent</strong><span>文献工作台</span></div>
+    </div>
+    <button type="button" class="new-search" id="new-search"><span aria-hidden="true">＋</span> 新建检索</button>
+    <nav class="history" aria-label="运行记录">
+      <h2>运行记录</h2>
+      <div id="run-list"></div>
+    </nav>
+    <div class="local-note"><span></span> 本地工作区</div>
+  </aside>
+
+  <main>
+    <header class="page-top">
+      <div class="crumb">研究工作区 <span aria-hidden="true">/</span> 文献检索</div>
+      <span class="top-status" id="app-status" role="status">连接中</span>
+    </header>
+    <div class="content">
+      <section class="search-section" aria-labelledby="search-title">
+        <div class="search-title-row">
+          <h1 id="search-title">文献检索</h1>
+          <a class="link-button" href="/experiments">实验指标</a>
+        </div>
+        <p class="lede">搜索论文、浏览摘要，选出值得细读的文献。</p>
+        <form id="search-form" class="search-form">
+          <label class="sr-only" for="query">研究问题或关键词</label>
+          <textarea id="query" rows="2" maxlength="2000" required placeholder="输入研究问题或论文关键词"></textarea>
+          <div class="search-controls">
+            <label for="mode">检索模式</label>
+            <select id="mode" aria-describedby="mode-help">
+              <option value="quick">快速检索</option>
+              <option value="baseline">Baseline · Llama 重排</option>
+              <option value="optimized">Optimized · BGE 与补搜</option>
+            </select>
+            <label for="limit">返回上限</label>
+            <select id="limit">
+              <option value="10">10 篇</option>
+              <option value="20" selected>20 篇</option>
+              <option value="50">50 篇</option>
+            </select>
+            <button type="submit" class="primary" id="search-submit">搜索论文</button>
+          </div>
+        </form>
+        <div class="search-meta">
+          <span id="mode-help">检索参考耗时 5–20 秒。支持中英文，英文检索词通常更便于匹配英文论文。</span>
+          <button id="example" type="button" class="text-button">填入示例</button>
+        </div>
+        <div class="notice error" id="action-error" role="alert" hidden></div>
+      </section>
+
+      <section id="workspace" hidden>
+        <div id="run-state" role="status"></div>
+        <div class="task-progress" id="run-progress" hidden></div>
+        <div class="notice warning" id="source-warning" role="status" hidden></div>
+        <div class="workspace-bar">
+          <div>
+            <h2 id="result-title">检索结果</h2>
+            <p id="run-label"></p>
+          </div>
+          <button id="make-report" type="button" class="secondary" hidden>生成报告</button>
+        </div>
+        <details class="trace" id="trace">
+          <summary>检索与运行详情</summary>
+          <div id="trace-body"></div>
+        </details>
+        <div class="workspace-grid">
+          <section class="results-panel panel" aria-label="论文结果">
+            <div class="filters">
+              <label class="sr-only" for="filter-text">在结果中查找</label>
+              <input id="filter-text" type="search" placeholder="在标题、作者、摘要中查找">
+              <label class="sr-only" for="source-filter">按来源筛选</label>
+              <select id="source-filter"><option value="">全部来源</option></select>
+            </div>
+            <div class="results-meta"><span id="results-count"></span><span id="selection-count"></span></div>
+            <div id="paper-list"></div>
+          </section>
+          <section class="inspector panel" aria-label="论文和报告阅读区">
+            <div class="reader-tabs" id="reader-tabs" role="group" aria-label="查看内容">
+              <button type="button" data-view="paper" aria-pressed="true">论文详情</button>
+              <button type="button" data-view="report" aria-pressed="false" hidden>综合报告</button>
+            </div>
+            <div id="reader"></div>
+          </section>
+        </div>
+      </section>
+      <section id="welcome" class="welcome panel">
+        <h2>开始一次检索</h2>
+        <p>输入关键词搜索 arXiv、Semantic Scholar、OpenAlex 和 Crossref，或从运行记录打开已保存的论文和报告。</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,27 @@
+name: literature-agent
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10.14
+  - pip=24.2
+  - numpy=1.26.4
+  - pytorch=2.3.0
+  - pytorch-cuda=12.1
+  - pip:
+      - httpx==0.28.1
+      - PyYAML==6.0.2
+      - datasets==2.20.0
+      - PyMuPDF==1.24.10
+      - mcp==1.30.0
+      - pymupdf4llm==0.0.17
+      - python-docx==1.1.2
+      - transformers==4.42.4
+      - sentencepiece==0.2.0
+      - sentence-transformers==3.0.1
+      - fastapi==0.115.0
+      - uvicorn==0.30.6
+      - accelerate==0.33.0
+      - pytest==8.2.2
+      - -e .

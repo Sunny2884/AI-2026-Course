@@ -1,0 +1,276 @@
+{
+  "source_counts": {
+    "arxiv": 5,
+    "semantic_scholar": 0,
+    "openalex": 0,
+    "crossref": 5
+  },
+  "source_errors": {
+    "semantic_scholar": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=retrieval+augmented+generation+for+scientific+literature+review&limit=5&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2Cyear%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+    "openalex": "Client error '429 Too Many Requests' for url 'https://api.openalex.org/works?search=retrieval+augmented+generation+for+scientific+literature+review&per-page=5'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  },
+  "raw_total": 10,
+  "unique_count": 9,
+  "deduplicated_candidates": 9,
+  "papers": [
+    {
+      "paper_id": "doi:10.20944/preprints202604.0339.v1",
+      "title": "Retrieval-Augmented Large Language Model Agents for Automated Scientific Literature Review Generation",
+      "abstract": "This study investigates a method that integrates retrieval-augmented mechanisms into large language model agents for scientific literature review generation. The approach addresses the limitations of traditional review models that rely on parametric knowledge with insufficient timeliness and limited coverage. Incorporating external document retrieval and dynamic information fusion into the generation process enhances the accuracy and completeness of the output. The overall framework consists of query encoding, semantic retrieval, document filtering, knowledge fusion, language modeling, task planning, memory storage, and reinforcement optimization, forming a closed loop of retrieval, understanding, and generation. Relevant document fragments are first retrieved through semantic vector search to ensure comprehensive and reliable information sources. These external representations are then integrated with the internal embeddings of the language model through weighted fusion, which preserves fluency while maintaining factual grounding. The task planning module constrains logical flow and text structure, and reinforcement learning optimization further improves relevance and consistency. Comparative experiments on large-scale scientific literature datasets demonstrate that the method outperforms existing approaches on ROUGE, BLEU, METEOR, and diversity metrics, validating its effectiveness and practicality. The findings show that combining retrieval augmentation with agent architectures can significantly improve coverage, accuracy, and language quality in review generation, providing a feasible solution for knowledge organization in complex literature environments.",
+      "authors": [
+        "Ruotong Wang",
+        "Nyutian Long",
+        "Shunqi Liu",
+        "Yuxi Wang",
+        "Zhen Qi",
+        "Huajun Zhang"
+      ],
+      "year": 2026,
+      "doi": "10.20944/preprints202604.0339.v1",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.20944/preprints202604.0339.v1"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.20944/preprints202604.0339.v1",
+      "pdf_url": null,
+      "initial_score": 6.042102604668132,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.26434/chemrxiv-2024-qjx32",
+      "title": "Retrieval augmented generation for building datasets from scientific literature",
+      "abstract": "In this work, we show that employing Retrieval Augmented Generation (RAG) with a Large Language Model (LLM) enables one to extract accurate data from scientific literature and construct datasets. The pipeline developed is simple and transferable to other scientific domains and can automate accu- rate structured data extraction. Quantization enables us to run LLMs on consumer hardware. Both Llama3-8B and Gemma2-9B with RAG give structured output consistently and with high accuracy as compared to direct prompting. Using the newly developed protocol, a dataset of metal hydrides for solid-state hydrogen storage was created. The accuracy obtained was &gt; 93% in the cases tested. Thus, we demonstrate a pipeline to create datasets from scientific literature at minimal computational cost and high accuracy.",
+      "authors": [
+        "Piyush Ranjan Maharana",
+        "Kavita Joshi"
+      ],
+      "year": 2024,
+      "doi": "10.26434/chemrxiv-2024-qjx32",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.26434/chemrxiv-2024-qjx32-v2"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.26434/chemrxiv-2024-qjx32",
+      "pdf_url": null,
+      "initial_score": 5.436816622266804,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "arxiv:2411.18583v1",
+      "title": "Automated Literature Review Using NLP Techniques and LLM-Based Retrieval-Augmented Generation",
+      "abstract": "This research presents and compares multiple approaches to automate the generation of literature reviews using several Natural Language Processing (NLP) techniques and retrieval-augmented generation (RAG) with a Large Language Model (LLM). The ever-increasing number of research articles provides a huge challenge for manual literature review. It has resulted in an increased demand for automation. Developing a system capable of automatically generating the literature reviews from only the PDF files as input is the primary objective of this research work. The effectiveness of several Natural Language Processing (NLP) strategies, such as the frequency-based method (spaCy), the transformer model (Simple T5), and retrieval-augmented generation (RAG) with Large Language Model (GPT-3.5-turbo), is evaluated to meet the primary objective. The SciTLDR dataset is chosen for this research experiment and three distinct techniques are utilized to implement three different systems for auto-generating the literature reviews. The ROUGE scores are used for the evaluation of all three systems. Based on the evaluation, the Large Language Model GPT-3.5-turbo achieved the highest ROUGE-1 score, 0.364. The transformer model comes in second place and spaCy is at the last position. Finally, a graphical user interface is created for the best system based on the large language model.",
+      "authors": [
+        "Nurshat Fateh Ali",
+        "Md. Mahdi Mohtasim",
+        "Shakil Mosharrof",
+        "T. Gopi Krishna"
+      ],
+      "year": 2024,
+      "doi": null,
+      "arxiv_id": "2411.18583v1",
+      "source_ids": {
+        "arxiv": "2411.18583v1"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/2411.18583v1",
+      "pdf_url": "https://arxiv.org/pdf/2411.18583v1",
+      "initial_score": 3.7699050933900047,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "arxiv:2601.05264v1",
+      "title": "Engineering the RAG Stack: A Comprehensive Review of the Architecture and Trust Frameworks for Retrieval-Augmented Generation Systems",
+      "abstract": "This article provides a comprehensive systematic literature review of academic studies, industrial applications, and real-world deployments from 2018 to 2025, providing a practical guide and detailed overview of modern Retrieval-Augmented Generation (RAG) architectures. RAG offers a modular approach for integrating external knowledge without increasing the capacity of the model as LLM systems expand. Research and engineering practices have been fragmented as a result of the increasing diversity of RAG methodologies, which encompasses a variety of fusion mechanisms, retrieval strategies, and orchestration approaches. We provide quantitative assessment frameworks, analyze the implications for trust and alignment, and systematically consolidate existing RAG techniques into a unified taxonomy. This document is a practical framework for the deployment of resilient, secure, and domain-adaptable RAG systems, synthesizing insights from academic literature, industry reports, and technical implementation guides. It also functions as a technical reference.",
+      "authors": [
+        "Dean Wampler",
+        "Dave Nielson",
+        "Alireza Seddighi"
+      ],
+      "year": 2025,
+      "doi": null,
+      "arxiv_id": "2601.05264v1",
+      "source_ids": {
+        "arxiv": "2601.05264v1"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/2601.05264v1",
+      "pdf_url": "https://arxiv.org/pdf/2601.05264v1",
+      "initial_score": 3.573577814210359,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.21203/rs.3.rs-10368581/v1",
+      "title": "Improving Retrieval-Augmented Generation: A Systematic Literature Review of Retrieval-Enhancement Techniques",
+      "abstract": "Abstract Large language models are highly fluent and effective across a wide range of tasks but remain vulnerable to hallucination, knowledge staleness, and limited provenance of generated outputs. Retrieval-augmented generation addresses these limitations by grounding generation in externally retrieved evidence and has become a rapidly growing research area. However, advances are dispersed across pipeline stages, evaluated using heterogeneous metrics, and spread across multiple research communities, leaving the field without a comprehensive synthesis. This paper presents a systematic literature review of 173 studies on RAG retrieval enhancement published between 2024 and 2026, identified through searches across six major bibliographic databases. Studies are categorised by (i) their primary technical contribution, (ii) application domain, and (iii) the RAG pipeline stage they target, including pre-retrieval, retrieval, post-retrieval, generation-integrated approaches, and cross-stage modular or agentic architectures. Representative and highly cited methods are analysed in detail while ensuring coverage of all included studies. The review identifies four key findings: Uneven research effort across pipeline stages, fragmented evaluation practices, limited reporting of computational cost, and a strong focus on healthcare applications. Based on these findings, it proposes a structured research agenda to advance RAG systems toward more comparable, efficient, and generalisable methodologies.",
+      "authors": [
+        "Abdullah Karasan"
+      ],
+      "year": 2026,
+      "doi": "10.21203/rs.3.rs-10368581/v1",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.21203/rs.3.rs-10368581/v1"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.21203/rs.3.rs-10368581/v1",
+      "pdf_url": null,
+      "initial_score": 3.1566142019998353,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.32388/4l83f7",
+      "title": "Review of: \"GeAR: Generation Augmented Retrieval\"",
+      "abstract": "",
+      "authors": [
+        "Yan Zhang"
+      ],
+      "year": 2025,
+      "doi": "10.32388/4l83f7",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.32388/4l83f7"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.32388/4l83f7",
+      "pdf_url": "https://www.qeios.com/read/4L83F7/pdf",
+      "initial_score": 2.579608789525318,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "arxiv:2506.06962v3",
+      "title": "AR-RAG: Autoregressive Retrieval Augmentation for Image Generation",
+      "abstract": "We introduce Autoregressive Retrieval Augmentation (AR-RAG), a novel paradigm that enhances image generation by autoregressively incorporating knearest neighbor retrievals at the patch level. Unlike prior methods that perform a single, static retrieval before generation and condition the entire generation on fixed reference images, AR-RAG performs context-aware retrievals at each generation step, using prior-generated patches as queries to retrieve and incorporate the most relevant patch-level visual references, enabling the model to respond to evolving generation needs while avoiding limitations (e.g., over-copying, stylistic bias, etc.) prevalent in existing methods. To realize AR-RAG, we propose two parallel frameworks: (1) Distribution-Augmentation in Decoding (DAiD), a training-free plug-and-use decoding strategy that directly merges the distribution of model-predicted patches with the distribution of retrieved patches, and (2) Feature-Augmentation in Decoding (FAiD), a parameter-efficient fine-tuning method that progressively smooths the features of retrieved patches via multi-scale convolution operations and leverages them to augment the image generation process. We validate the effectiveness of AR-RAG on widely adopted benchmarks, including Midjourney-30K, GenEval and DPG-Bench, demonstrating significant performance gains over state-of-the-art image generation models.",
+      "authors": [
+        "Jingyuan Qi",
+        "Zhiyang Xu",
+        "Qifan Wang",
+        "Lifu Huang"
+      ],
+      "year": 2025,
+      "doi": null,
+      "arxiv_id": "2506.06962v3",
+      "source_ids": {
+        "arxiv": "2506.06962v3"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/2506.06962v3",
+      "pdf_url": "https://arxiv.org/pdf/2506.06962v3",
+      "initial_score": 1.3011359690225273,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "arxiv:2504.17204v1",
+      "title": "Factually: Exploring Wearable Fact-Checking for Augmented Truth Discernment",
+      "abstract": "Wearable devices are transforming human capabilities by seamlessly augmenting cognitive functions. In this position paper, we propose a voice-based, interactive learning companion designed to amplify and extend cognitive abilities through informal learning. Our vision is threefold: (1) to enable users to discover new knowledge on-the-go through contextual interactive quizzes, fostering critical thinking and mindfulness, (2) to proactively detect misinformation, empowering users to critically assess information in real time, and (3) to provide spoken language correction and prompting hints for second language learning and effective communication. As an initial step toward this vision, we present Factually - a proactive, wearable fact-checking system integrated into devices like smartwatches or rings. Factually discreetly alerts users to potential falsehoods via vibrotactile feedback, helping them assess information critically. We demonstrate its utility through three illustrative scenarios, highlighting its potential to extend cognitive abilities for real-time misinformation detection. Early qualitative feedback suggests that Factually can enhance users' fact-checking capabilities, offering both practical and experiential benefits.",
+      "authors": [
+        "Chitralekha Gupta",
+        "Hanjun Wu",
+        "Praveen Sasikumar",
+        "Shreyas Sridhar",
+        "Priambudi Bagaskara",
+        "Suranga Nanayakkara"
+      ],
+      "year": 2025,
+      "doi": null,
+      "arxiv_id": "2504.17204v1",
+      "source_ids": {
+        "arxiv": "2504.17204v1"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/2504.17204v1",
+      "pdf_url": "https://arxiv.org/pdf/2504.17204v1",
+      "initial_score": 0.7559468290522187,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "arxiv:2504.13684v1",
+      "title": "Intelligent Interaction Strategies for Context-Aware Cognitive Augmentation",
+      "abstract": "Human cognition is constrained by processing limitations, leading to cognitive overload and inefficiencies in knowledge synthesis and decision-making. Large Language Models (LLMs) present an opportunity for cognitive augmentation, but their current reactive nature limits their real-world applicability. This position paper explores the potential of context-aware cognitive augmentation, where LLMs dynamically adapt to users' cognitive states and task environments to provide appropriate support. Through a think-aloud study in an exhibition setting, we examine how individuals interact with multi-modal information and identify key cognitive challenges in structuring, retrieving, and applying knowledge. Our findings highlight the need for AI-driven cognitive support systems that integrate real-time contextual awareness, personalized reasoning assistance, and socially adaptive interactions. We propose a framework for AI augmentation that seamlessly transitions between real-time cognitive support and post-experience knowledge organization, contributing to the design of more effective human-centered AI systems.",
+      "authors": [
+        " Xiangrong",
+        " Zhu",
+        "Yuan Xu",
+        "Tianjian Liu",
+        "Jingwei Sun",
+        "Yu Zhang",
+        "Xin Tong"
+      ],
+      "year": 2025,
+      "doi": null,
+      "arxiv_id": "2504.13684v1",
+      "source_ids": {
+        "arxiv": "2504.13684v1"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/2504.13684v1",
+      "pdf_url": "https://arxiv.org/pdf/2504.13684v1",
+      "initial_score": 0.5285767594776675,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    }
+  ]
+}

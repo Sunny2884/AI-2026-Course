@@ -1,0 +1,17 @@
+mode: optimized
+online_pipeline: hybrid_bge_adaptive
+offline_experiment: E8
+max_supplementary_searches: 1
+final_bge_query: original
+supplement_per_source_limit: 10
+max_new_candidates: 20
+max_final_candidates: 70
+supplement_min_terms: 2
+supplement_min_novel_terms: 1
+supplement_max_original_overlap: 0.85
+agent_bypass_on_exact_title: true
+agent_gate_min_query_terms: 3
+agent_gate_title_coverage: 0.9
+agent_gate_top_n: 3
+reuse_embedding_models: true
+top_k: 5

@@ -1,0 +1,7 @@
+{"event": "progress", "stage": "search_sources", "timestamp": 1795629310.284947, "phase": "initial", "completed": 0, "total": 4}
+{"event": "source_error", "source": "openalex", "phase": "initial", "error": "Client error '429 Too Many Requests' for url 'https://api.openalex.org/works?search=retrieval+augmented+generation+for+scientific+literature+review&per-page=5'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"}
+{"event": "progress", "stage": "search_sources", "timestamp": 1795629311.2488458, "phase": "initial", "completed": 1, "total": 4}
+{"event": "progress", "stage": "search_sources", "timestamp": 1795629312.183696, "phase": "initial", "completed": 2, "total": 4}
+{"event": "progress", "stage": "search_sources", "timestamp": 1795629313.1170206, "phase": "initial", "completed": 3, "total": 4}
+{"event": "source_error", "source": "semantic_scholar", "phase": "initial", "error": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=retrieval+augmented+generation+for+scientific+literature+review&limit=5&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2Cyear%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"}
+{"event": "progress", "stage": "search_sources", "timestamp": 1795629318.0114067, "phase": "initial", "completed": 4, "total": 4}

@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "kind": "search",
+  "query": "TSP问题作业车间调度",
+  "mode": "optimized",
+  "limit": 20,
+  "error": "RuntimeError: local LLM failed after retries: Expecting ',' delimiter: line 5 column 35 (char 312)"
+}

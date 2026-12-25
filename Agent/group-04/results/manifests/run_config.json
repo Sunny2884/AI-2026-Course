@@ -1,0 +1,31 @@
+{
+  "git_commit": null,
+  "python": "3.10.16",
+  "platform": "Linux-5.15.0-187-generic-x86_64-with-glibc2.35",
+  "config": {
+    "offline": {
+      "dataset_name": "princeton-nlp/LitSearch",
+      "query_config": "query",
+      "corpus_config": "corpus_clean",
+      "split": "full",
+      "seed": 42,
+      "test_size": 200,
+      "candidate_k": 50,
+      "output_k": 5,
+      "bm25_k1": 1.5,
+      "bm25_b": 0.75,
+      "checkpoint_every": 1
+    },
+    "model": {
+      "base_url": "http://127.0.0.1:8080/v1",
+      "model": "llama-3.1-8b-instruct-q4",
+      "api_key": "local",
+      "temperature": 0.0,
+      "max_tokens": 1200,
+      "timeout_seconds": 120,
+      "context_tokens": 4096,
+      "batch_size": 5,
+      "retries": 2
+    }
+  }
+}

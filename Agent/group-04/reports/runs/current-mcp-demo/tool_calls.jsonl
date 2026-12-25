@@ -1,0 +1,14 @@
+{"event": "progress", "stage": "search_sources", "timestamp": 1795629782.453838, "phase": "initial", "completed": 0, "total": 4}
+{"event": "source_cache_hit", "source": "arxiv", "phase": "initial", "count": 5}
+{"event": "progress", "stage": "search_sources", "timestamp": 1795629782.464471, "phase": "initial", "completed": 1, "total": 4}
+{"event": "source_cache_hit", "source": "crossref", "phase": "initial", "count": 5}
+{"event": "progress", "stage": "search_sources", "timestamp": 1795629782.4746118, "phase": "initial", "completed": 2, "total": 4}
+{"event": "source_error", "source": "openalex", "phase": "initial", "error": "Client error '429 Too Many Requests' for url 'https://api.openalex.org/works?search=retrieval+augmented+generation+for+scientific+literature+review&per-page=5'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"}
+{"event": "progress", "stage": "search_sources", "timestamp": 1795629783.319568, "phase": "initial", "completed": 3, "total": 4}
+{"event": "source_error", "source": "semantic_scholar", "phase": "initial", "error": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=retrieval+augmented+generation+for+scientific+literature+review&limit=5&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2Cyear%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"}
+{"event": "progress", "stage": "search_sources", "timestamp": 1795629976.1018143, "phase": "initial", "completed": 4, "total": 4}
+{"event": "progress", "stage": "search_merge", "timestamp": 1795629976.1048627}
+{"event": "progress", "stage": "report_pdfs", "timestamp": 1795630047.420102, "completed": 0, "total": 1}
+{"event": "progress", "stage": "report_pdfs", "timestamp": 1795630047.4241774, "completed": 0, "total": 1, "step": "pdf_download"}
+{"event": "progress", "stage": "report_pdfs", "timestamp": 1795630049.318715, "completed": 0, "total": 1, "step": "pdf_convert"}
+{"event": "progress", "stage": "report_pdfs", "timestamp": 1795630051.39346, "completed": 1, "total": 1}

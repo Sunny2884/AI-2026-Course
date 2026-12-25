@@ -1,0 +1,12 @@
+{
+  "queries": 24,
+  "identical_dense_scores_and_top50": 24,
+  "corpus_rows": 64183,
+  "dimensions": 768,
+  "cached_memory_mib": 188.0361328125,
+  "original_average_ms": 87.10437083209399,
+  "cached_average_ms": 6.64661249902565,
+  "cache_setup_ms": 108.4246999816969,
+  "original_total_seconds": 2.090504899970256,
+  "cached_total_with_setup_seconds": 0.2679433999583125
+}

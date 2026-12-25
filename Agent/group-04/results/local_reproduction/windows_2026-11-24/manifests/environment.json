@@ -1,0 +1,80 @@
+{
+  "experiment_date": "2026-11-24",
+  "environment_checked_date": "2026-11-25",
+  "timezone": "Asia/Shanghai",
+  "hardware": {
+    "os": "Windows 10 Home",
+    "os_release": "22H2",
+    "os_build": "19045.6466",
+    "cpu": "Intel Core i7-14700KF",
+    "logical_processors": 28,
+    "physical_memory_gib": 63.76194381713867,
+    "gpu_reported_name": "NVIDIA GeForce RTX 4090",
+    "gpu_memory_mib": 49140,
+    "gpu_compute_capability": "8.9",
+    "nvidia_driver": "595.97"
+  },
+  "runtime": {
+    "python": "3.10.20",
+    "conda_prefix": "%USERPROFILE%\\.conda\\envs\\torch10",
+    "python_executable": "%LOCALAPPDATA%\\LiteratureAgent\\runtime\\Scripts\\python.exe",
+    "pytorch_cuda": "12.4",
+    "cuda_available": true,
+    "installed_packages": {
+      "torch": "2.5.0+cu124",
+      "transformers": "4.42.4",
+      "sentence-transformers": "3.0.1",
+      "numpy": "1.26.4",
+      "pyarrow": "16.1.0",
+      "huggingface-hub": "0.36.0",
+      "httpx": "0.28.1",
+      "pytest": "8.2.2"
+    }
+  },
+  "models": {
+    "llama": {
+      "id": "Meta-Llama-3-8B-Instruct",
+      "format": "safetensors",
+      "inference_dtype": "float16",
+      "device": "cuda",
+      "base_url": "http://127.0.0.1:8080/v1"
+    },
+    "dense": {
+      "id": "BAAI/bge-base-en-v1.5",
+      "cached_revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+      "device": "cuda",
+      "batch_size": 64,
+      "max_length": 512,
+      "index_dtype": "float16"
+    },
+    "reranker": {
+      "id": "BAAI/bge-reranker-v2-m3",
+      "cached_revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+      "inference_dtype": "float16",
+      "device": "cuda",
+      "batch_size": 8,
+      "max_length": 512
+    }
+  },
+  "data": {
+    "test_path": "data/splits/test_200.json",
+    "test_sha256": "e8b4a953eb09487b2b70e716f1df4462995260c5bc5fd1dfeb4d2191e4d873ba",
+    "test_queries": 200,
+    "dev_path": "data/splits/dev.json",
+    "dev_sha256": "fe6cbfbbf2b4bab09d82fbce5067b92ceccc3962a8a939f1dcdf5b921bc89a01",
+    "dev_sample": "first 30 queries",
+    "llama_sample": "first 3 test queries",
+    "corpus_rows": 64183,
+    "corpus_lf_sha256": "ebc90b57cf3eebd9493ff3cc4d68c9ec1bd6342b53947caebbd7b3f7e35c104a"
+  },
+  "local_paths": {
+    "root": "%LOCALAPPDATA%\\LiteratureAgent",
+    "llama_weights": "models/Meta-Llama-3-8B-Instruct",
+    "hf_home": "huggingface",
+    "litsearch_parquet": "offline/litsearch-parquet",
+    "litsearch_corpus": "offline/corpus.json",
+    "indexes": "offline/reproduction/indexes",
+    "execution_artifacts": "offline/reproduction",
+    "web_launcher": "start-web.cmd"
+  }
+}

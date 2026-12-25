@@ -1,0 +1,23 @@
+{
+  "queries": 200,
+  "dev_queries": 30,
+  "corpus_sha256_lf": "ebc90b57cf3eebd9493ff3cc4d68c9ec1bd6342b53947caebbd7b3f7e35c104a",
+  "exact_top5_matches": 200,
+  "exact_top50_matches": 200,
+  "elapsed_wall_seconds": 75.62991770007648,
+  "metrics": {
+    "recall@5": 0.427,
+    "hit@5": 0.435,
+    "mrr@5": 0.34625,
+    "ndcg@5": 0.3640799881611454,
+    "recall@50": 0.6471666666666667,
+    "query_count": 200,
+    "valid_query_count": 200,
+    "excluded_empty_gold": 0,
+    "average_retrieval_seconds": 0.2966690430033486,
+    "average_ranking_seconds": 8.089002803899348e-06,
+    "average_seconds": 0.29667713200615253,
+    "failures": 0,
+    "failure_rate": 0.0
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "dev_query_count": 30,
+  "minimum_dev_bypasses": 5,
+  "minimum_dev_hit_at_5": 0.9,
+  "dev_query_ids": [
+    "inline_nonacl:0125",
+    "inline_nonacl:0308",
+    "manual_iclr:0514",
+    "inline_nonacl:0162",
+    "manual_iclr:0531",
+    "inline_acl:0052",
+    "inline_acl:0087",
+    "inline_nonacl:0183",
+    "inline_acl:0053",
+    "inline_nonacl:0154",
+    "manual_iclr:0515",
+    "inline_acl:0069",
+    "inline_acl:0039",
+    "manual_acl:0456",
+    "inline_nonacl:0190",
+    "inline_nonacl:0339",
+    "inline_nonacl:0280",
+    "inline_nonacl:0245",
+    "manual_acl:0504",
+    "inline_acl:0026",
+    "manual_acl:0364",
+    "inline_acl:0076",
+    "inline_nonacl:0141",
+    "inline_nonacl:0209",
+    "inline_nonacl:0170",
+    "inline_nonacl:0254",
+    "inline_nonacl:0261",
+    "manual_iclr:0529",
+    "manual_iclr:0533",
+    "inline_nonacl:0156"
+  ],
+  "candidates": [
+    {
+      "threshold": 0.0,
+      "dev_bypasses": 26,
+      "dev_hit_at_5": 0.6538461538461539
+    },
+    {
+      "threshold": 2.0,
+      "dev_bypasses": 11,
+      "dev_hit_at_5": 0.7272727272727273
+    },
+    {
+      "threshold": 4.0,
+      "dev_bypasses": 2,
+      "dev_hit_at_5": 1.0
+    },
+    {
+      "threshold": 6.0,
+      "dev_bypasses": 0,
+      "dev_hit_at_5": null
+    },
+    {
+      "threshold": 8.0,
+      "dev_bypasses": 0,
+      "dev_hit_at_5": null
+    }
+  ],
+  "selected": null,
+  "test_labels_used_to_choose_threshold": false
+}

@@ -1,0 +1,11 @@
+dataset_name: princeton-nlp/LitSearch
+query_config: query
+corpus_config: corpus_clean
+split: full
+seed: 42
+test_size: 200
+candidate_k: 50
+output_k: 5
+bm25_k1: 1.5
+bm25_b: 0.75
+checkpoint_every: 1

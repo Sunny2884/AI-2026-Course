@@ -1,0 +1,141 @@
+{
+  "source": "full_text",
+  "chunks": [
+    {
+      "chunk_id": "C1",
+      "heading": "Information Aware Max-Norm Dirichlet Networks for Predictive Uncertainty Estimation",
+      "note": {
+        "research_problem": "Precise estimation of uncertainty in predictions for AI systems",
+        "methods": "Information Aware Dirichlet networks, learning an explicit Dirichlet prior distribution on predictive distributions",
+        "experiments_results": "Outperforms state-of-the-art neural networks for estimating within-distribution and out-of-distribution uncertainty, and detecting adversarial examples",
+        "contributions": "Proposes a novel method for estimating predictive uncertainty, improves upon existing methods",
+        "limitations": "Not stated in this chunk",
+        "relevance": "Uncertainty modeling in deep learning is crucial for ensuring trust and safety in AI systems",
+        "evidence": [
+          "Precise estimation of uncertainty in predictions for AI systems is a critical factor in ensuring trust and safety.",
+          "Conventional neural networks are overconfident in their predictions and provide inaccurate predictive uncertainty.",
+          "Our method improves upon the mean-square error loss used in [27] because the L2 norm is sensitive to outlier scores while the L∞ norm minimizes the maximum error."
+        ]
+      }
+    },
+    {
+      "chunk_id": "C2",
+      "heading": "Information Aware Max-Norm Dirichlet Networks for Predictive Uncertainty Estimation",
+      "note": {
+        "research_problem": "Predictive uncertainty estimation in neural networks",
+        "methods": "Information Aware Max-Norm Dirichlet Networks, Dirichlet prior networks, closed-form approximation to the loss function",
+        "experiments_results": "Improved uncertainty quantification for within-distribution, out-of-distribution, and adversarial examples",
+        "contributions": "Proposed a new training loss, regularization loss, and analysis of the new loss function",
+        "limitations": "Not stated in this chunk",
+        "relevance": "The proposed method improves uncertainty estimation in neural networks, which is important for many applications",
+        "evidence": [
+          "Our contributions include the following:",
+          "The proposed loss does not enforce the hard constraint that all examples yield sharp Dirichlet priors and do not rely on OOD data at training time.",
+          "The additional level of distributional uncertainty is incorporated to control the information spread over the simplex by learning f(p|x∗, θ) in a robust manner during the training procedure."
+        ]
+      }
+    },
+    {
+      "chunk_id": "C3",
+      "heading": "Information Aware Max-Norm Dirichlet Networks for Predictive Uncertainty Estimation",
+      "note": {
+        "research_problem": "Predictive uncertainty estimation in neural networks",
+        "methods": "Information Aware Max-Norm Dirichlet Networks",
+        "experiments_results": "The loss function Fi has the correct behavior as the information flow increases towards the correct class, and the information regularization loss R(α) is increasing in αj for j ≠ c.",
+        "contributions": "The proposed method encourages the learned distribution of probability vectors to concentrate towards the correct class, and avoids assigning high concentration parameters to incorrect classes.",
+        "limitations": "Not stated in this chunk",
+        "relevance": "The proposed method is relevant to predictive uncertainty estimation in neural networks, and can be used to improve the accuracy and robustness of neural network models.",
+        "evidence": [
+          "The loss function Fi is strictly convex and decreases as αc increases (and increases when αc decreases).",
+          "The loss function Fi is increasing in αj for any j ≠ c as αj grows.",
+          "The information regularization loss R(α) is increasing in αj for j ≠ c."
+        ]
+      }
+    },
+    {
+      "chunk_id": "C4",
+      "heading": "Information Aware Max-Norm Dirichlet Networks for Predictive Uncertainty Estimation",
+      "note": {
+        "research_problem": "Predictive uncertainty estimation in neural networks",
+        "methods": "Information Aware Max-Norm Dirichlet Networks",
+        "experiments_results": "Competitive results on Fashion-MNIST dataset, outperforming other methods in uncertainty estimation",
+        "contributions": "Proposed a new method for predictive uncertainty estimation in neural networks",
+        "limitations": "Not stated in this chunk",
+        "relevance": "The proposed method can be used for uncertainty estimation in various applications",
+        "evidence": [
+          "The total loss to be minimized is: (θ) = [1] _L_ _N_ _N_ _Fi(θ) + λRi(θ)_ (5)",
+          "The gradual annealing allows the network to learn discriminative features for classification first before introducing the information penalty.",
+          "IAD offers a drastic improvement over all methods with 63% of the misclassified samples falling within 95% of the max-entropy (log 10 2.3)"
+        ]
+      }
+    },
+    {
+      "chunk_id": "C5",
+      "heading": "Information Aware Max-Norm Dirichlet Networks for Predictive Uncertainty Estimation",
+      "note": {
+        "research_problem": "Predictive uncertainty estimation in neural networks",
+        "methods": "Information Aware Max-Norm Dirichlet Networks (IAD), EDL, PN, L2 NN, RKLPN",
+        "experiments_results": "Results on Fashion-MNIST, CIFAR-10, SUN, SVHN datasets",
+        "contributions": "IAD achieves higher predictive uncertainty on out-of-distribution and adversarial examples, and improves upon competing methods",
+        "limitations": "not stated in this chunk",
+        "relevance": "not stated in this chunk",
+        "evidence": [
+          "IAD achieves higher predictive uncertainty on adversarial examples as ϵ increases than other methods while achieving lower uncertainty for ϵ = 0 due to the higher confidence of correct predictions.",
+          "IAD offers an improvement over all methods as the tail of the distribution of predictive entropies associated with misclassified examples is more heavily concentrated on higher values, while maintaining an improved correct prediction confidence over other Dirichlet neural networks.",
+          "IAD starts at low predictive entropy/mutual information and quickly increases its uncertainty as more adversarial noise is added."
+        ]
+      }
+    },
+    {
+      "chunk_id": "C6",
+      "heading": "Information Aware Max-Norm Dirichlet Networks for Predictive Uncertainty Estimation",
+      "note": {
+        "research_problem": "Predictive uncertainty estimation in neural networks",
+        "methods": "Information Aware Max-Norm Dirichlet Networks",
+        "experiments_results": "Improvements in predictive uncertainty estimation for within-distribution, out-of-distribution, and adversarial queries",
+        "contributions": "Proposed a new method for training Dirichlet neural networks that are aware of the uncertainty associated with predictions",
+        "limitations": "Not stated in this chunk",
+        "relevance": "The proposed method can be used for predictive uncertainty estimation in various applications",
+        "evidence": [
+          "Our proposed loss function aims to approximate the maximum prediction error Epi∼f (·;αi)[maxk |yik − _pik|] using an Lp norm relaxation (2).",
+          "Our max-norm objective minimizes the cost of the highest prediction error among the classes, while the L2 norm minimizes the aggregate sum-of-squares, which is more prone to being affected by outlier scores.",
+          "Experiments in Section 4 show improvements in predictive uncertainty estimation for failure cases associated with within distribution queries, and anomalous queries including out-of-distribution and adversarial examples."
+        ]
+      }
+    },
+    {
+      "chunk_id": "C7",
+      "heading": "Information Aware Max-Norm Dirichlet Networks for Predictive Uncertainty Estimation",
+      "note": {
+        "research_problem": "not stated in this chunk",
+        "methods": "not stated in this chunk",
+        "experiments_results": "not stated in this chunk",
+        "contributions": "not stated in this chunk",
+        "limitations": "not stated in this chunk",
+        "relevance": "not stated in this chunk",
+        "evidence": [
+          "This material is based upon work supported by the Under Secretary of Defense",
+          "Any opinions, findings, conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the Under Secretary of Defense for Research and Engineering.",
+          "Deep Learning, Nature 521 (7533) (2015) 436–444."
+        ]
+      }
+    },
+    {
+      "chunk_id": "C8",
+      "heading": "Information Aware Max-Norm Dirichlet Networks for Predictive Uncertainty Estimation",
+      "note": {
+        "research_problem": "not stated in this chunk",
+        "methods": "not stated in this chunk",
+        "experiments_results": "not stated in this chunk",
+        "contributions": "not stated in this chunk",
+        "limitations": "not stated in this chunk",
+        "relevance": "not stated in this chunk",
+        "evidence": [
+          "Uncertainty and Adversarial Robustness, in: Conference on Neural Information Processing Systems (NeurIPS), 2019.",
+          "On measures of entropy and information, in: Fourth Berkeley Symposium on Mathematical Statistics and Probability, Volume 1: Contributions to the Theory of Statistics, 1961, pp. 547–561.",
+          "Tensorflow: A system for large-scale machine learning, in: Proceedings of the 12th USENIX Conference on Operating Systems Design and Implementation, OSDI’16, USENIX Association, Berkeley, CA, USA, 2016, pp. 265–283."
+        ]
+      }
+    }
+  ]
+}

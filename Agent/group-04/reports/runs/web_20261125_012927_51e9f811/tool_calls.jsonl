@@ -1,0 +1,2 @@
+{"event": "tool_call", "tool": "direct_source_search"}
+{"event": "tool_result", "tool": "direct_source_search", "summary": {"source_counts": {"arxiv": 0, "semantic_scholar": 0, "openalex": 0, "crossref": 50}}}

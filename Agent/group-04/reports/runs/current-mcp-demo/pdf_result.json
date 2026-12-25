@@ -1,0 +1,40 @@
+{
+  "papers": [
+    {
+      "paper": {
+        "paper_id": "arxiv:2411.18583v1",
+        "title": "Automated Literature Review Using NLP Techniques and LLM-Based Retrieval-Augmented Generation",
+        "abstract": "This research presents and compares multiple approaches to automate the generation of literature reviews using several Natural Language Processing (NLP) techniques and retrieval-augmented generation (RAG) with a Large Language Model (LLM). The ever-increasing number of research articles provides a huge challenge for manual literature review. It has resulted in an increased demand for automation. Developing a system capable of automatically generating the literature reviews from only the PDF files as input is the primary objective of this research work. The effectiveness of several Natural Language Processing (NLP) strategies, such as the frequency-based method (spaCy), the transformer model (Simple T5), and retrieval-augmented generation (RAG) with Large Language Model (GPT-3.5-turbo), is evaluated to meet the primary objective. The SciTLDR dataset is chosen for this research experiment and three distinct techniques are utilized to implement three different systems for auto-generating the literature reviews. The ROUGE scores are used for the evaluation of all three systems. Based on the evaluation, the Large Language Model GPT-3.5-turbo achieved the highest ROUGE-1 score, 0.364. The transformer model comes in second place and spaCy is at the last position. Finally, a graphical user interface is created for the best system based on the large language model.",
+        "authors": [
+          "Nurshat Fateh Ali",
+          "Md. Mahdi Mohtasim",
+          "Shakil Mosharrof",
+          "T. Gopi Krishna"
+        ],
+        "year": 2024,
+        "doi": null,
+        "arxiv_id": "2411.18583v1",
+        "source_ids": {
+          "arxiv": "2411.18583v1"
+        },
+        "source_names": [
+          "arxiv"
+        ],
+        "url": "http://arxiv.org/abs/2411.18583v1",
+        "pdf_url": "https://arxiv.org/pdf/2411.18583v1",
+        "initial_score": 3.7699050933900047,
+        "agent_score": null,
+        "final_rank": null,
+        "agent_reason": "",
+        "pdf_status": "not_attempted",
+        "full_text": "",
+        "content_summary": ""
+      },
+      "status": "converted",
+      "error": null,
+      "pdf_path": "C:\\Users\\Admin\\Desktop\\literature-agent-githubV1.1\\literature-agent-github(1)\\literature-agent\\reports\\runs\\current-mcp-demo\\papers\\arxiv_2411.18583v1\\paper.pdf",
+      "markdown_path": "C:\\Users\\Admin\\Desktop\\literature-agent-githubV1.1\\literature-agent-github(1)\\literature-agent\\reports\\runs\\current-mcp-demo\\papers\\arxiv_2411.18583v1\\fulltext.md",
+      "converter": "pymupdf4llm"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{"query_id": "inline_nonacl:0125", "strategy": "enhanced", "strategy_reason": "Agent selected: enhanced", "valid": true, "top5": ["237485334", "258486916", "243865566", "248780212", "11645684"]}
+{"query_id": "inline_nonacl:0308", "strategy": "enhanced", "strategy_reason": "Agent selected: enhanced", "valid": true, "top5": ["226283912", "232380086", "51880415", "189762556", "235253995"]}
+{"query_id": "manual_iclr:0514", "strategy": "enhanced", "strategy_reason": "Agent selected: enhanced", "valid": true, "top5": ["258461287", "260899983", "259108266", "263834884", "258841681"]}
+{"query_id": "inline_nonacl:0162", "strategy": "enhanced", "strategy_reason": "Agent selected: enhanced", "valid": true, "top5": ["202888950", "250607486", "237532321", "252816059", "248780145"]}
+{"query_id": "manual_iclr:0531", "strategy": "enhanced", "strategy_reason": "Agent selected: enhanced", "valid": true, "top5": ["244714159", "226048947", "250627507", "264825357", "68221207"]}
+{"query_id": "inline_acl:0052", "strategy": "enhanced", "strategy_reason": "Agent selected: enhanced", "valid": true, "top5": ["202781656", "7165973", "3384895", "32202776", "1391765"]}
+{"query_id": "inline_acl:0087", "strategy": "enhanced", "strategy_reason": "Agent selected: enhanced", "valid": true, "top5": ["246996668", "231709547", "253202023", "222140735", "235390935"]}
+{"query_id": "inline_nonacl:0183", "strategy": "enhanced", "strategy_reason": "Agent selected: enhanced", "valid": true, "top5": ["222377768", "1791805", "258079331", "226237047", "237416585"]}
+{"query_id": "inline_acl:0053", "strategy": "enhanced", "strategy_reason": "Agent selected: enhanced", "valid": true, "top5": ["16141969", "11771220", "212756", "11744937", "49669303"]}
+{"query_id": "inline_nonacl:0154", "strategy": "enhanced", "strategy_reason": "Agent selected: enhanced", "valid": true, "top5": ["263830786", "204009154", "221761597", "257985178", "254685796"]}

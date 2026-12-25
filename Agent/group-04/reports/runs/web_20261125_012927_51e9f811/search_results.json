@@ -1,0 +1,532 @@
+{
+  "source_counts": {
+    "arxiv": 0,
+    "semantic_scholar": 0,
+    "openalex": 0,
+    "crossref": 50
+  },
+  "source_errors": {
+    "arxiv": "The read operation timed out",
+    "semantic_scholar": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=TSP%E9%97%AE%E9%A2%98&limit=50&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2Cyear%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+    "openalex": "Client error '429 Too Many Requests' for url 'https://api.openalex.org/works?search=TSP%E9%97%AE%E9%A2%98&per-page=50'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  },
+  "raw_total": 50,
+  "unique_count": 50,
+  "deduplicated_candidates": 20,
+  "papers": [
+    {
+      "paper_id": "doi:10.12677/csa.2021.114103",
+      "title": "An ABC Solution of TSP with Cluster Feature",
+      "abstract": "",
+      "authors": [
+        "建兵 林"
+      ],
+      "year": 2021,
+      "doi": "10.12677/csa.2021.114103",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.12677/csa.2021.114103"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.12677/csa.2021.114103",
+      "pdf_url": null,
+      "initial_score": 0.9886999674918592,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.12677/orf.2025.155250",
+      "title": "Simulation of TSP Problem Based on Ant Colony Algorithm Improved by Variable Neighborhood",
+      "abstract": "",
+      "authors": [
+        "霖 王"
+      ],
+      "year": 2025,
+      "doi": "10.12677/orf.2025.155250",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.12677/orf.2025.155250"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.12677/orf.2025.155250",
+      "pdf_url": null,
+      "initial_score": 0.6537745042493595,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1142/9789814285025",
+      "title": "当代中国哲学论:问题篇",
+      "abstract": "",
+      "authors": [
+        "述先 刘"
+      ],
+      "year": 1997,
+      "doi": "10.1142/9789814285025",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1142/9789814285025"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1142/9789814285025",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1142/9789814583886",
+      "title": "中国的经济与社会问题",
+      "abstract": "",
+      "authors": [
+        "至庄 邹"
+      ],
+      "year": 2014,
+      "doi": "10.1142/9789814583886",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1142/9789814583886"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1142/9789814583886",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1142/g309",
+      "title": "中国的经济与社会问题",
+      "abstract": "",
+      "authors": [
+        "至庄 邹"
+      ],
+      "year": 2014,
+      "doi": "10.1142/g309",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1142/g309"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1142/g309",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.12677/pm.2018.86087",
+      "title": "The United Solution for Positive and Inverse Problems of One-Dimensional Boussinesq Equation",
+      "abstract": "",
+      "authors": [
+        "裕红 金"
+      ],
+      "year": 2018,
+      "doi": "10.12677/pm.2018.86087",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.12677/pm.2018.86087"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.12677/pm.2018.86087",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.12677/pm.2026.164107",
+      "title": "Problem Solving and Proposition Formation—Taking the Generalization of a Trigonometric Function Extremum Problem as an Example",
+      "abstract": "",
+      "authors": [
+        "伟静 郝"
+      ],
+      "year": 2026,
+      "doi": "10.12677/pm.2026.164107",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.12677/pm.2026.164107"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.12677/pm.2026.164107",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1360/csb1977-22-3-138",
+      "title": "我国禾谷类病毒病害的病原问题 Ⅱ.小麦丛矮病的病原问题",
+      "abstract": "",
+      "authors": [],
+      "year": 1977,
+      "doi": "10.1360/csb1977-22-3-138",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1360/csb1977-22-3-138"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1360/csb1977-22-3-138",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1360/csb1977-22-3-140",
+      "title": "我国禾谷类病毒病害的病原问题 Ⅲ.小麦丛矮病的病原问题",
+      "abstract": "",
+      "authors": [],
+      "year": 1977,
+      "doi": "10.1360/csb1977-22-3-140",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1360/csb1977-22-3-140"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1360/csb1977-22-3-140",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1360/csb1982-27-6-324",
+      "title": "一类高阶多维非线性Schrodinger方程组的初值问题和周期初值问题",
+      "abstract": "",
+      "authors": [
+        "柏灵 郭"
+      ],
+      "year": 1982,
+      "doi": "10.1360/csb1982-27-6-324",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1360/csb1982-27-6-324"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1360/csb1982-27-6-324",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1360/csb1984-29-7-446",
+      "title": "时变人口系统偏微分方程混合问题转化成边值问题解的等价变换",
+      "abstract": "",
+      "authors": [
+        "浣尘 王"
+      ],
+      "year": 1984,
+      "doi": "10.1360/csb1984-29-7-446",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1360/csb1984-29-7-446"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1360/csb1984-29-7-446",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1360/csb1986-31-13-961",
+      "title": "一类高阶退化双曲抛物型耦合方程组的周期边界问题和初值问题",
+      "abstract": "",
+      "authors": [
+        "国旺 陈"
+      ],
+      "year": 1986,
+      "doi": "10.1360/csb1986-31-13-961",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1360/csb1986-31-13-961"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1360/csb1986-31-13-961",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1360/csb1990-35-3-181",
+      "title": "弹性力学空间问题向平面问题蜕化的积分",
+      "abstract": "",
+      "authors": [
+        "林生 王"
+      ],
+      "year": 1990,
+      "doi": "10.1360/csb1990-35-3-181",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1360/csb1990-35-3-181"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1360/csb1990-35-3-181",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1360/csb1994-39-5-394",
+      "title": "双障碍问题的等价线性互补问题",
+      "abstract": "",
+      "authors": [
+        "金平 曾"
+      ],
+      "year": 1994,
+      "doi": "10.1360/csb1994-39-5-394",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1360/csb1994-39-5-394"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1360/csb1994-39-5-394",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1360/za1983-13-3-195",
+      "title": "关于Kthe问题及幂零性问题",
+      "abstract": "",
+      "authors": [
+        "永华 许"
+      ],
+      "year": 1983,
+      "doi": "10.1360/za1983-13-3-195",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1360/za1983-13-3-195"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1360/za1983-13-3-195",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1360/za1983-13-8-677",
+      "title": "一个广义样条类上的极值问题和有关的宽度问题",
+      "abstract": "",
+      "authors": [
+        "永生 孙"
+      ],
+      "year": 1983,
+      "doi": "10.1360/za1983-13-8-677",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1360/za1983-13-8-677"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1360/za1983-13-8-677",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1360/za1991-21-2-124",
+      "title": "关于Glauberman猜想、Mazurov问题及Peng问题",
+      "abstract": "",
+      "authors": [
+        "文俊 肖"
+      ],
+      "year": 1991,
+      "doi": "10.1360/za1991-21-2-124",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1360/za1991-21-2-124"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1360/za1991-21-2-124",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.18356/119d7854-zh",
+      "title": "广角: 气候变化：哲学问题和伦理问题",
+      "abstract": "",
+      "authors": [
+        "Bernard Feltz"
+      ],
+      "year": 2020,
+      "doi": "10.18356/119d7854-zh",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.18356/119d7854-zh"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.18356/119d7854-zh",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.18356/2f53bb2c-zh",
+      "title": "毒品问题和有组织犯罪，非法资金流动，腐败和恐怖主义",
+      "abstract": "",
+      "authors": [],
+      "year": 2017,
+      "doi": "10.18356/2f53bb2c-zh",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.18356/2f53bb2c-zh"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.18356/2f53bb2c-zh",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.18356/6a18233c-zh",
+      "title": "新兴问题、跨领域问题和其他问题",
+      "abstract": "",
+      "authors": [],
+      "year": 2020,
+      "doi": "10.18356/6a18233c-zh",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.18356/6a18233c-zh"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.18356/6a18233c-zh",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    }
+  ],
+  "mode": "quick",
+  "word_matching": true
+}

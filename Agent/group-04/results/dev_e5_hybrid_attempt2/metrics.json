@@ -1,0 +1,15 @@
+{
+  "recall@5": 0.45,
+  "hit@5": 0.5,
+  "mrr@5": 0.31666666666666665,
+  "ndcg@5": 0.32440769463369157,
+  "recall@50": 0.65,
+  "query_count": 10,
+  "valid_query_count": 10,
+  "excluded_empty_gold": 0,
+  "average_retrieval_seconds": 0.9674621765036135,
+  "average_ranking_seconds": 0.5276092384941876,
+  "average_seconds": 1.4950714149978013,
+  "failures": 0,
+  "failure_rate": 0.0
+}

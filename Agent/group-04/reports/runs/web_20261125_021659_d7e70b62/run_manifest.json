@@ -1,0 +1,43 @@
+{
+  "run_id": "web_20261125_021659_d7e70b62",
+  "mode": "baseline",
+  "request": "神经网络解决组合优化问题",
+  "source_counts": {
+    "arxiv": 50,
+    "semantic_scholar": 0,
+    "openalex": 0,
+    "crossref": 50
+  },
+  "source_errors": {
+    "semantic_scholar": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=neural+networks&limit=50&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2Cyear%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+    "openalex": "Client error '429 Too Many Requests' for url 'https://api.openalex.org/works?search=neural+networks&per-page=50'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  },
+  "raw_total": 100,
+  "deduplicated_candidates": 1,
+  "top_k": [
+    {
+      "paper_id": "arxiv:1910.04819v4",
+      "title": "Information Aware Max-Norm Dirichlet Networks for Predictive Uncertainty Estimation",
+      "agent_score": 85.0
+    }
+  ],
+  "download_statuses": [
+    {
+      "paper_id": "arxiv:1910.04819v4",
+      "status": "converted",
+      "markdown_path": "C:\\Users\\zdfwqc\\Desktop\\literature-agent-github(1)\\literature-agent\\reports\\runs\\web_20261125_021659_d7e70b62\\papers\\arxiv_1910.04819v4\\fulltext.md"
+    }
+  ],
+  "paper_summaries": [
+    "C:\\Users\\zdfwqc\\Desktop\\literature-agent-github(1)\\literature-agent\\reports\\runs\\web_20261125_021659_d7e70b62\\papers\\arxiv_1910.04819v4\\summary.md"
+  ],
+  "report_markdown": "C:\\Users\\zdfwqc\\Desktop\\literature-agent-github(1)\\literature-agent\\reports\\runs\\web_20261125_021659_d7e70b62\\综合研究报告.md",
+  "report_docx": "C:\\Users\\zdfwqc\\Desktop\\literature-agent-github(1)\\literature-agent\\reports\\runs\\web_20261125_021659_d7e70b62\\综合研究报告.docx",
+  "timings": {
+    "pdf_download_convert": 5.441138900001533,
+    "paper_summaries": 109.64426830003504,
+    "synthesis_report": 57.962078700074926,
+    "total": 178.72498830000404
+  },
+  "mcp_tool_log": "C:\\Users\\zdfwqc\\Desktop\\literature-agent-github(1)\\literature-agent\\reports\\runs\\web_20261125_021659_d7e70b62\\tool_calls.jsonl"
+}

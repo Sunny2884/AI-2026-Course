@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>实验指标 · Literature Agent</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/experiments.js" defer></script>
+</head>
+<body class="experiments-page">
+  <header class="experiment-header">
+    <a class="link-button" href="/">返回文献工作台</a>
+    <span>Literature Agent</span>
+  </header>
+  <main class="content experiment-content">
+    <h1>实验指标</h1>
+    <p class="lede" id="experiment-context">LitSearch 离线评测</p>
+    <p class="notice" id="experiment-status" role="status">正在读取已保存的实验结果…</p>
+
+    <section id="experiment-overview" aria-labelledby="overview-title" hidden>
+      <h2 id="overview-title">Baseline E1 与 Optimized E7</h2>
+      <div id="comparison-cards" class="metric-grid"></div>
+    </section>
+
+    <section class="panel experiment-panel" id="experiment-chart" aria-labelledby="chart-title" hidden>
+      <div class="experiment-panel-head">
+        <h2 id="chart-title">指标对比</h2>
+        <div class="chart-controls">
+          <label class="sr-only" for="chart-metric">选择指标</label>
+          <select id="chart-metric"></select>
+          <label class="sr-only" for="chart-group">选择实验范围</label>
+          <select id="chart-group">
+            <option value="comparison">E1、E4、E7</option>
+            <option value="all">全部实验</option>
+          </select>
+        </div>
+      </div>
+      <p class="chart-caption" id="chart-caption"></p>
+      <div id="chart-bars" class="chart-bars"></div>
+    </section>
+
+    <section class="panel experiment-panel" id="experiment-table" aria-labelledby="table-title" hidden>
+      <div class="experiment-panel-head"><h2 id="table-title">实验明细</h2></div>
+      <div class="experiment-table-wrap" tabindex="0" aria-label="实验指标表，可横向滚动">
+        <table>
+          <thead id="experiment-columns"></thead>
+          <tbody id="experiment-rows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

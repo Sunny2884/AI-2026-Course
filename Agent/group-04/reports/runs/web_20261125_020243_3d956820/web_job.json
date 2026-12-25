@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "kind": "report",
+  "query": "神经网络解决组合优化问题",
+  "mode": "baseline",
+  "limit": null,
+  "error": "httpx.ReadTimeout: timed out"
+}

@@ -1,0 +1,17 @@
+{
+  "recall@5": 0.5476666666666666,
+  "hit@5": 0.565,
+  "mrr@5": 0.4141666666666667,
+  "ndcg@5": 0.4435170254615878,
+  "recall@50": 0.6471666666666667,
+  "query_count": 200,
+  "valid_query_count": 200,
+  "excluded_empty_gold": 0,
+  "average_retrieval_seconds": 1.091754531415645,
+  "average_ranking_seconds": 9.483717764790635,
+  "average_seconds": 10.57547229620628,
+  "failures": 15,
+  "failure_rate": 0.075,
+  "bge_top15_gold_coverage_of_top50": 0.95,
+  "gold_lost_by_top15_total": 7
+}

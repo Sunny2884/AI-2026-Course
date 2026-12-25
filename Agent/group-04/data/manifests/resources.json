@@ -1,0 +1,38 @@
+{
+  "test_split": {
+    "path": "data/splits/test_200.json",
+    "exists": true,
+    "bytes": 58670,
+    "sha256": "e8b4a953eb09487b2b70e716f1df4462995260c5bc5fd1dfeb4d2191e4d873ba"
+  },
+  "corpus": {
+    "path": "data/litsearch/corpus.json",
+    "exists": true,
+    "bytes": 63284191,
+    "sha256": "ebc90b57cf3eebd9493ff3cc4d68c9ec1bd6342b53947caebbd7b3f7e35c104a"
+  },
+  "bm25_top50": {
+    "path": "data/indexes/top50.jsonl",
+    "exists": true,
+    "bytes": 787119,
+    "sha256": "636b715fe1a0fe55eed0882ce597cc7760cc6bb22cb68e50e2065d240effe94c"
+  },
+  "hybrid_top50": {
+    "path": "data/indexes/hybrid_top50.jsonl",
+    "exists": true,
+    "bytes": 3329032,
+    "sha256": "018c9268698efc3d82d65704020391d763b8227347463230aacfcbccd638d9fb"
+  },
+  "dense_vectors": {
+    "path": "data/indexes/dense/bge_base_en_v1_5.fp16.npy",
+    "exists": true,
+    "bytes": 98585216,
+    "sha256": "983236ef06aa1ca66e8e4772e790d4c65c76e1c2a583c43207276b77baceb7e7"
+  },
+  "dense_ids": {
+    "path": "data/indexes/dense/bge_base_en_v1_5.ids.json",
+    "exists": true,
+    "bytes": 906321,
+    "sha256": "bff403d64c9f0dfb3505e6bba85df4a358d9f2075ba59edde6bc2d14a54e0761"
+  }
+}

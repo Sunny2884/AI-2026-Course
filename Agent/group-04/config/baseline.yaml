@@ -1,0 +1,4 @@
+mode: baseline
+online_pipeline: bm25_llama
+offline_experiment: E1
+top_k: 5

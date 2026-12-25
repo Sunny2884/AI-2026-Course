@@ -1,0 +1,191 @@
+{
+  "selection_rule": "Among zero-failure strategies, maximize mean nDCG@5 minus its run-to-run standard deviation; break ties by minimum nDCG@5.",
+  "selected_experiment": "E4",
+  "selected_strategy": "original_query_bge",
+  "strategies": {
+    "E4": {
+      "strategy": "original_query_bge",
+      "run_count": 7,
+      "query_count_per_run": 10,
+      "ndcg@5_mean": 0.34306765580733933,
+      "ndcg@5_min": 0.34306765580733933,
+      "ndcg@5_std": 0.0,
+      "failure_rate_mean": 0.0,
+      "failure_rate_max": 0.0,
+      "runs": [
+        {
+          "run": "dev_e4_hybrid",
+          "ndcg@5": 0.34306765580733933,
+          "mrr@5": 0.325,
+          "recall@5": 0.4,
+          "failure_rate": 0.0
+        },
+        {
+          "run": "dev_e4_hybrid_attempt1",
+          "ndcg@5": 0.34306765580733933,
+          "mrr@5": 0.325,
+          "recall@5": 0.4,
+          "failure_rate": 0.0
+        },
+        {
+          "run": "dev_e4_hybrid_attempt2",
+          "ndcg@5": 0.34306765580733933,
+          "mrr@5": 0.325,
+          "recall@5": 0.4,
+          "failure_rate": 0.0
+        },
+        {
+          "run": "dev_e4_hybrid_attempt3",
+          "ndcg@5": 0.34306765580733933,
+          "mrr@5": 0.325,
+          "recall@5": 0.4,
+          "failure_rate": 0.0
+        },
+        {
+          "run": "dev_e4_hybrid_attempt4",
+          "ndcg@5": 0.34306765580733933,
+          "mrr@5": 0.325,
+          "recall@5": 0.4,
+          "failure_rate": 0.0
+        },
+        {
+          "run": "dev_e4_hybrid_attempt5",
+          "ndcg@5": 0.34306765580733933,
+          "mrr@5": 0.325,
+          "recall@5": 0.4,
+          "failure_rate": 0.0
+        },
+        {
+          "run": "dev_e4_hybrid_attempt6",
+          "ndcg@5": 0.34306765580733933,
+          "mrr@5": 0.325,
+          "recall@5": 0.4,
+          "failure_rate": 0.0
+        }
+      ]
+    },
+    "E5": {
+      "strategy": "enhanced_query_bge",
+      "run_count": 7,
+      "query_count_per_run": 10,
+      "ndcg@5_mean": 0.3271913741454816,
+      "ndcg@5_min": 0.30616063116448505,
+      "ndcg@5_std": 0.015311912546845222,
+      "failure_rate_mean": 0.0,
+      "failure_rate_max": 0.0,
+      "runs": [
+        {
+          "run": "dev_e5_hybrid",
+          "ndcg@5": 0.32482059233813276,
+          "mrr@5": 0.3,
+          "recall@5": 0.45,
+          "failure_rate": 0.0
+        },
+        {
+          "run": "dev_e5_hybrid_attempt1",
+          "ndcg@5": 0.30616063116448505,
+          "mrr@5": 0.295,
+          "recall@5": 0.45,
+          "failure_rate": 0.0
+        },
+        {
+          "run": "dev_e5_hybrid_attempt2",
+          "ndcg@5": 0.32440769463369157,
+          "mrr@5": 0.31666666666666665,
+          "recall@5": 0.45,
+          "failure_rate": 0.0
+        },
+        {
+          "run": "dev_e5_hybrid_attempt3",
+          "ndcg@5": 0.32440769463369157,
+          "mrr@5": 0.31666666666666665,
+          "recall@5": 0.45,
+          "failure_rate": 0.0
+        },
+        {
+          "run": "dev_e5_hybrid_attempt4",
+          "ndcg@5": 0.32440769463369157,
+          "mrr@5": 0.31666666666666665,
+          "recall@5": 0.45,
+          "failure_rate": 0.0
+        },
+        {
+          "run": "dev_e5_hybrid_attempt5",
+          "ndcg@5": 0.36131471927654585,
+          "mrr@5": 0.36666666666666664,
+          "recall@5": 0.45,
+          "failure_rate": 0.0
+        },
+        {
+          "run": "dev_e5_hybrid_attempt6",
+          "ndcg@5": 0.32482059233813276,
+          "mrr@5": 0.3,
+          "recall@5": 0.45,
+          "failure_rate": 0.0
+        }
+      ]
+    },
+    "E6": {
+      "strategy": "agent_strategy_selection",
+      "run_count": 7,
+      "query_count_per_run": 10,
+      "ndcg@5_mean": 0.3645474865678728,
+      "ndcg@5_min": 0.32482059233813276,
+      "ndcg@5_std": 0.02129029785627439,
+      "failure_rate_mean": 0.18571428571428572,
+      "failure_rate_max": 0.3,
+      "runs": [
+        {
+          "run": "dev_e6_hybrid",
+          "ndcg@5": 0.32482059233813276,
+          "mrr@5": 0.3,
+          "recall@5": 0.45,
+          "failure_rate": 0.0
+        },
+        {
+          "run": "dev_e6_hybrid_attempt1",
+          "ndcg@5": 0.4,
+          "mrr@5": 0.42,
+          "recall@5": 0.45,
+          "failure_rate": 0.3
+        },
+        {
+          "run": "dev_e6_hybrid_attempt2",
+          "ndcg@5": 0.36131471927654585,
+          "mrr@5": 0.36666666666666664,
+          "recall@5": 0.45,
+          "failure_rate": 0.3
+        },
+        {
+          "run": "dev_e6_hybrid_attempt3",
+          "ndcg@5": 0.36131471927654585,
+          "mrr@5": 0.36666666666666664,
+          "recall@5": 0.45,
+          "failure_rate": 0.3
+        },
+        {
+          "run": "dev_e6_hybrid_attempt4",
+          "ndcg@5": 0.36131471927654585,
+          "mrr@5": 0.36666666666666664,
+          "recall@5": 0.45,
+          "failure_rate": 0.3
+        },
+        {
+          "run": "dev_e6_hybrid_attempt5",
+          "ndcg@5": 0.36131471927654585,
+          "mrr@5": 0.36666666666666664,
+          "recall@5": 0.45,
+          "failure_rate": 0.0
+        },
+        {
+          "run": "dev_e6_hybrid_attempt6",
+          "ndcg@5": 0.38175293653079345,
+          "mrr@5": 0.375,
+          "recall@5": 0.45,
+          "failure_rate": 0.1
+        }
+      ]
+    }
+  },
+  "caveat": "These archived runs reuse the same 10-query development smoke set; attempts are stability repeats, not independent samples."
+}

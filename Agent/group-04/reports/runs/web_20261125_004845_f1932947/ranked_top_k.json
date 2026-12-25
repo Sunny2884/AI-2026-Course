@@ -1,0 +1,1840 @@
+{
+  "top_k": [
+    {
+      "paper_id": "arxiv:1910.04819v4",
+      "title": "Information Aware Max-Norm Dirichlet Networks for Predictive Uncertainty Estimation",
+      "abstract": "Precise estimation of uncertainty in predictions for AI systems is a critical factor in ensuring trust and safety. Deep neural networks trained with a conventional method are prone to over-confident predictions. In contrast to Bayesian neural networks that learn approximate distributions on weights to infer prediction confidence, we propose a novel method, Information Aware Dirichlet networks, that learn an explicit Dirichlet prior distribution on predictive distributions by minimizing a bound on the expected max norm of the prediction error and penalizing information associated with incorrect outcomes. Properties of the new cost function are derived to indicate how improved uncertainty estimation is achieved. Experiments using real datasets show that our technique outperforms, by a large margin, state-of-the-art neural networks for estimating within-distribution and out-of-distribution uncertainty, and detecting adversarial examples.",
+      "authors": [
+        "Theodoros Tsiligkaridis"
+      ],
+      "year": 2019,
+      "doi": null,
+      "arxiv_id": "1910.04819v4",
+      "source_ids": {
+        "arxiv": "1910.04819v4"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/1910.04819v4",
+      "pdf_url": "https://arxiv.org/pdf/1910.04819v4",
+      "initial_score": 0.07771099128693756,
+      "agent_score": 85.0,
+      "final_rank": 1,
+      "agent_reason": "Uncertainty estimation in neural networks, relevant to combinatorial optimization.",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "arxiv:1902.04760v3",
+      "title": "Scaling Limits of Wide Neural Networks with Weight Sharing: Gaussian Process Behavior, Gradient Independence, and Neural Tangent Kernel Derivation",
+      "abstract": "Several recent trends in machine learning theory and practice, from the design of state-of-the-art Gaussian Process to the convergence analysis of deep neural nets (DNNs) under stochastic gradient descent (SGD), have found it fruitful to study wide random neural networks. Central to these approaches are certain scaling limits of such networks. We unify these results by introducing a notion of a straightline \\emph{tensor program} that can express most neural network computations, and we characterize its scaling limit when its tensors are large and randomized. From our framework follows (1) the convergence of random neural networks to Gaussian processes for architectures such as recurrent neural networks, convolutional neural networks, residual networks, attention, and any combination thereof, with or without batch normalization; (2) conditions under which the \\emph{gradient independence assumption} -- that weights in backpropagation can be assumed to be independent from weights in the forward pass -- leads to correct computation of gradient dynamics, and corrections when it does not; (3) the convergence of the Neural Tangent Kernel, a recently proposed kernel used to predict training dynamics of neural networks under gradient descent, at initialization for all architectures in (1) without batch normalization. Mathematically, our framework is general enough to rederive classical random matrix results such as the semicircle and the Marchenko-Pastur laws, as well as recent results in neural network Jacobian singular values. We hope our work opens a way toward design of even stronger Gaussian Processes, initialization schemes to avoid gradient explosion/vanishing, and deeper understanding of SGD dynamics in modern architectures.",
+      "authors": [
+        "Greg Yang"
+      ],
+      "year": 2019,
+      "doi": null,
+      "arxiv_id": "1902.04760v3",
+      "source_ids": {
+        "arxiv": "1902.04760v3"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/1902.04760v3",
+      "pdf_url": "https://arxiv.org/pdf/1902.04760v3",
+      "initial_score": 0.07837450274861141,
+      "agent_score": 80.0,
+      "final_rank": 2,
+      "agent_reason": "Relevant to neural networks, but not specifically combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90158-x",
+      "title": "Global combinatorial optimization by neural networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90158-x",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90158-x"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90158-x",
+      "pdf_url": null,
+      "initial_score": 0.07605156349613695,
+      "agent_score": 80.0,
+      "final_rank": 3,
+      "agent_reason": "Directly addresses neural networks and combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "arxiv:1003.3081v1",
+      "title": "Optimal hierarchical modular topologies for producing limited sustained activation of neural networks",
+      "abstract": "An essential requirement for the representation of functional patterns in complex neural networks, such as the mammalian cerebral cortex, is the existence of stable regimes of network activation, typically arising from a limited parameter range. In this range of limited sustained activity (LSA), the activity of neural populations in the network persists between the extremes of either quickly dying out or activating the whole network. Hierarchical modular networks were previously found to show a wider parameter range for LSA than random or small-world networks not possessing hierarchical organization or multiple modules. Here we explored how variation in the number of hierarchical levels and modules per level influenced network dynamics and occurrence of LSA. We tested hierarchical configurations of different network sizes, approximating the large-scale networks linking cortical columns in one hemisphere of the rat, cat, or macaque monkey brain. Scaling of the network size affected the number of hierarchical levels and modules in the optimal networks, also depending on whether global edge density or the numbers of connections per node were kept constant. For constant edge density, only few network configurations, possessing an intermediate number of levels and a large number of modules, led to a large range of LSA independent of brain size. For a constant number of node connections, there was a trend for optimal configurations in larger-size networks to possess a larger number of hierarchical levels or more modules. These results may help to explain the trend to greater network complexity apparent in larger brains and may indicate that this complexity is required for maintaining stable levels of neural activation.",
+      "authors": [
+        "Marcus Kaiser",
+        "Claus C. Hilgetag"
+      ],
+      "year": 2010,
+      "doi": null,
+      "arxiv_id": "1003.3081v1",
+      "source_ids": {
+        "arxiv": "1003.3081v1"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/1003.3081v1",
+      "pdf_url": "https://arxiv.org/pdf/1003.3081v1",
+      "initial_score": 0.07252835379793922,
+      "agent_score": 80.0,
+      "final_rank": 4,
+      "agent_reason": "Neural networks and optimization, but not directly related to combinatorial optimization problems",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "arxiv:2603.13478v2",
+      "title": "Equivalence of approximation by networks of single- and multi-spike neurons",
+      "abstract": "In a spiking neural network, is it enough for each neuron to spike at most once? In recent work, approximation bounds for spiking neural networks have been derived, quantifying how well they can fit target functions. However, these results are only valid for neurons that spike at most once, which is commonly thought to be a strong limitation. Here, we show that the opposite is true for a large class of spiking neuron models, including the commonly used leaky integrate-and-fire model with subtractive reset: for every approximation bound that is valid for a set of multi-spike neural networks, there is an equivalent set of single-spike neural networks with only linearly more (or less) neurons, in the maximum number of spikes, for which the bound holds. The same is true for the reverse direction too, showing that regarding their approximation capabilities in general machine learning tasks, single-spike and multi-spike neural networks are equivalent. Consequently, many approximation results in the literature for single-spike neural networks also hold for the multi-spike case.",
+      "authors": [
+        "Dominik Dold",
+        "Philipp Christian Petersen"
+      ],
+      "year": 2026,
+      "doi": null,
+      "arxiv_id": "2603.13478v2",
+      "source_ids": {
+        "arxiv": "2603.13478v2"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/2603.13478v2",
+      "pdf_url": "https://arxiv.org/pdf/2603.13478v2",
+      "initial_score": 0.07853887098444168,
+      "agent_score": 60.0,
+      "final_rank": 5,
+      "agent_reason": "Partial relevance to neural networks, but not combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "arxiv:2205.13273v1",
+      "title": "Acute Lymphoblastic Leukemia Detection Using Hypercomplex-Valued Convolutional Neural Networks",
+      "abstract": "This paper features convolutional neural networks defined on hypercomplex algebras applied to classify lymphocytes in blood smear digital microscopic images. Such classification is helpful for the diagnosis of acute lymphoblast leukemia (ALL), a type of blood cancer. We perform the classification task using eight hypercomplex-valued convolutional neural networks (HvCNNs) along with real-valued convolutional networks. Our results show that HvCNNs perform better than the real-valued model, showcasing higher accuracy with a much smaller number of parameters. Moreover, we found that HvCNNs based on Clifford algebras processing HSV-encoded images attained the highest observed accuracies. Precisely, our HvCNN yielded an average accuracy rate of 96.6% using the ALL-IDB2 dataset with a 50% train-test split, a value extremely close to the state-of-the-art models but using a much simpler architecture with significantly fewer parameters.",
+      "authors": [
+        "Guilherme Vieira",
+        "Marcos Eduardo Valle"
+      ],
+      "year": 2022,
+      "doi": null,
+      "arxiv_id": "2205.13273v1",
+      "source_ids": {
+        "arxiv": "2205.13273v1"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/2205.13273v1",
+      "pdf_url": "https://arxiv.org/pdf/2205.13273v1",
+      "initial_score": 0.07270125943742622,
+      "agent_score": 60.0,
+      "final_rank": 6,
+      "agent_reason": "Neural networks applied to classification problem, but not combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90578-3",
+      "title": "Parallel processing neural networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90578-3",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90578-3"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90578-3",
+      "pdf_url": null,
+      "initial_score": 0.077182563632186,
+      "agent_score": 40.0,
+      "final_rank": 7,
+      "agent_reason": "Parallel processing neural networks is somewhat related to neural networks, but not directly to combinatorial optimization.",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/s0893-6080(11)00292-9",
+      "title": "Neural networks referees in 2011",
+      "abstract": "",
+      "authors": [],
+      "year": 2012,
+      "doi": "10.1016/s0893-6080(11)00292-9",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/s0893-6080(11)00292-9"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/s0893-6080(11)00292-9",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 40.0,
+      "final_rank": 8,
+      "agent_reason": "Title mentions neural networks, but no clear connection to combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90269-9",
+      "title": "Hierarchical neural networks with exponential storage",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90269-9",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90269-9"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90269-9",
+      "pdf_url": null,
+      "initial_score": 0.07605156349613695,
+      "agent_score": 40.0,
+      "final_rank": 9,
+      "agent_reason": "Indirectly related to neural networks, but not combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "arxiv:1906.11052v1",
+      "title": "Further advantages of data augmentation on convolutional neural networks",
+      "abstract": "Data augmentation is a popular technique largely used to enhance the training of convolutional neural networks. Although many of its benefits are well known by deep learning researchers and practitioners, its implicit regularization effects, as compared to popular explicit regularization techniques, such as weight decay and dropout, remain largely unstudied. As a matter of fact, convolutional neural networks for image object classification are typically trained with both data augmentation and explicit regularization, assuming the benefits of all techniques are complementary. In this paper, we systematically analyze these techniques through ablation studies of different network architectures trained with different amounts of training data. Our results unveil a largely ignored advantage of data augmentation: networks trained with just data augmentation more easily adapt to different architectures and amount of training data, as opposed to weight decay and dropout, which require specific fine-tuning of their hyperparameters.",
+      "authors": [
+        "Alex Hernández-García",
+        "Peter König"
+      ],
+      "year": 2019,
+      "doi": null,
+      "arxiv_id": "1906.11052v1",
+      "source_ids": {
+        "arxiv": "1906.11052v1"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/1906.11052v1",
+      "pdf_url": "https://arxiv.org/pdf/1906.11052v1",
+      "initial_score": 0.0721779006513229,
+      "agent_score": 40.0,
+      "final_rank": 10,
+      "agent_reason": "Data augmentation in neural networks, but not directly related to combinatorial optimization problems",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90368-1",
+      "title": "A robot control strategy using neural networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90368-1",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90368-1"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90368-1",
+      "pdf_url": null,
+      "initial_score": 0.07549840291201917,
+      "agent_score": 30.0,
+      "final_rank": 11,
+      "agent_reason": "Robot control strategy using neural networks, some relevance to optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/s0893-6080(05)80111-x",
+      "title": "Averaged neural networks",
+      "abstract": "",
+      "authors": [
+        "T.A. Burton"
+      ],
+      "year": 1993,
+      "doi": "10.1016/s0893-6080(05)80111-x",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/s0893-6080(05)80111-x"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/s0893-6080(05)80111-x",
+      "pdf_url": null,
+      "initial_score": 0.07776077294662286,
+      "agent_score": 20.0,
+      "final_rank": 12,
+      "agent_reason": "Averaged neural networks, not directly related to combinatorial optimization.",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90413-3",
+      "title": "Random code neural networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90413-3",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90413-3"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90413-3",
+      "pdf_url": null,
+      "initial_score": 0.077182563632186,
+      "agent_score": 20.0,
+      "final_rank": 13,
+      "agent_reason": "Random code neural networks is not directly related to combinatorial optimization.",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90073-1",
+      "title": "Structural matching using neural networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90073-1",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90073-1"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90073-1",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 20.0,
+      "final_rank": 14,
+      "agent_reason": "Lacks relevance to combinatorial optimization problems",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/j.neunet.2010.11.005",
+      "title": "Neural networks referees in 2010",
+      "abstract": "",
+      "authors": [],
+      "year": 2011,
+      "doi": "10.1016/j.neunet.2010.11.005",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/j.neunet.2010.11.005"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/j.neunet.2010.11.005",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 20.0,
+      "final_rank": 15,
+      "agent_reason": "No relevance to combinatorial optimization problems",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90208-0",
+      "title": "Using neural networks for generalization problems",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90208-0",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90208-0"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90208-0",
+      "pdf_url": null,
+      "initial_score": 0.07605156349613695,
+      "agent_score": 20.0,
+      "final_rank": 16,
+      "agent_reason": "Not directly related to combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90324-3",
+      "title": "Noun compound understanding using neural networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90324-3",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90324-3"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90324-3",
+      "pdf_url": null,
+      "initial_score": 0.07605156349613695,
+      "agent_score": 20.0,
+      "final_rank": 17,
+      "agent_reason": "No relevance to combinatorial optimization problems",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90465-0",
+      "title": "Application of neural networks to sorting problems",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90465-0",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90465-0"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90465-0",
+      "pdf_url": null,
+      "initial_score": 0.07549840291201917,
+      "agent_score": 20.0,
+      "final_rank": 18,
+      "agent_reason": "No relevance to neural networks and combinatorial optimization problems",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/j.neunet.2019.04.019",
+      "title": "Subrecursive neural networks",
+      "abstract": "",
+      "authors": [
+        "Jiří Šíma"
+      ],
+      "year": 2019,
+      "doi": "10.1016/j.neunet.2019.04.019",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/j.neunet.2019.04.019"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/j.neunet.2019.04.019",
+      "pdf_url": null,
+      "initial_score": 0.07776077294662286,
+      "agent_score": 10.0,
+      "final_rank": 19,
+      "agent_reason": "Subrecursive neural networks, not relevant to combinatorial optimization.",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90297-3",
+      "title": "Sub-neural learning networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90297-3",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90297-3"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90297-3",
+      "pdf_url": null,
+      "initial_score": 0.077182563632186,
+      "agent_score": 10.0,
+      "final_rank": 20,
+      "agent_reason": "Sub-neural learning networks, not directly related to combinatorial optimization.",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    }
+  ],
+  "ranked_candidates": [
+    {
+      "paper_id": "arxiv:1910.04819v4",
+      "title": "Information Aware Max-Norm Dirichlet Networks for Predictive Uncertainty Estimation",
+      "abstract": "Precise estimation of uncertainty in predictions for AI systems is a critical factor in ensuring trust and safety. Deep neural networks trained with a conventional method are prone to over-confident predictions. In contrast to Bayesian neural networks that learn approximate distributions on weights to infer prediction confidence, we propose a novel method, Information Aware Dirichlet networks, that learn an explicit Dirichlet prior distribution on predictive distributions by minimizing a bound on the expected max norm of the prediction error and penalizing information associated with incorrect outcomes. Properties of the new cost function are derived to indicate how improved uncertainty estimation is achieved. Experiments using real datasets show that our technique outperforms, by a large margin, state-of-the-art neural networks for estimating within-distribution and out-of-distribution uncertainty, and detecting adversarial examples.",
+      "authors": [
+        "Theodoros Tsiligkaridis"
+      ],
+      "year": 2019,
+      "doi": null,
+      "arxiv_id": "1910.04819v4",
+      "source_ids": {
+        "arxiv": "1910.04819v4"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/1910.04819v4",
+      "pdf_url": "https://arxiv.org/pdf/1910.04819v4",
+      "initial_score": 0.07771099128693756,
+      "agent_score": 85.0,
+      "final_rank": 1,
+      "agent_reason": "Uncertainty estimation in neural networks, relevant to combinatorial optimization.",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "arxiv:1902.04760v3",
+      "title": "Scaling Limits of Wide Neural Networks with Weight Sharing: Gaussian Process Behavior, Gradient Independence, and Neural Tangent Kernel Derivation",
+      "abstract": "Several recent trends in machine learning theory and practice, from the design of state-of-the-art Gaussian Process to the convergence analysis of deep neural nets (DNNs) under stochastic gradient descent (SGD), have found it fruitful to study wide random neural networks. Central to these approaches are certain scaling limits of such networks. We unify these results by introducing a notion of a straightline \\emph{tensor program} that can express most neural network computations, and we characterize its scaling limit when its tensors are large and randomized. From our framework follows (1) the convergence of random neural networks to Gaussian processes for architectures such as recurrent neural networks, convolutional neural networks, residual networks, attention, and any combination thereof, with or without batch normalization; (2) conditions under which the \\emph{gradient independence assumption} -- that weights in backpropagation can be assumed to be independent from weights in the forward pass -- leads to correct computation of gradient dynamics, and corrections when it does not; (3) the convergence of the Neural Tangent Kernel, a recently proposed kernel used to predict training dynamics of neural networks under gradient descent, at initialization for all architectures in (1) without batch normalization. Mathematically, our framework is general enough to rederive classical random matrix results such as the semicircle and the Marchenko-Pastur laws, as well as recent results in neural network Jacobian singular values. We hope our work opens a way toward design of even stronger Gaussian Processes, initialization schemes to avoid gradient explosion/vanishing, and deeper understanding of SGD dynamics in modern architectures.",
+      "authors": [
+        "Greg Yang"
+      ],
+      "year": 2019,
+      "doi": null,
+      "arxiv_id": "1902.04760v3",
+      "source_ids": {
+        "arxiv": "1902.04760v3"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/1902.04760v3",
+      "pdf_url": "https://arxiv.org/pdf/1902.04760v3",
+      "initial_score": 0.07837450274861141,
+      "agent_score": 80.0,
+      "final_rank": 2,
+      "agent_reason": "Relevant to neural networks, but not specifically combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90158-x",
+      "title": "Global combinatorial optimization by neural networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90158-x",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90158-x"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90158-x",
+      "pdf_url": null,
+      "initial_score": 0.07605156349613695,
+      "agent_score": 80.0,
+      "final_rank": 3,
+      "agent_reason": "Directly addresses neural networks and combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "arxiv:1003.3081v1",
+      "title": "Optimal hierarchical modular topologies for producing limited sustained activation of neural networks",
+      "abstract": "An essential requirement for the representation of functional patterns in complex neural networks, such as the mammalian cerebral cortex, is the existence of stable regimes of network activation, typically arising from a limited parameter range. In this range of limited sustained activity (LSA), the activity of neural populations in the network persists between the extremes of either quickly dying out or activating the whole network. Hierarchical modular networks were previously found to show a wider parameter range for LSA than random or small-world networks not possessing hierarchical organization or multiple modules. Here we explored how variation in the number of hierarchical levels and modules per level influenced network dynamics and occurrence of LSA. We tested hierarchical configurations of different network sizes, approximating the large-scale networks linking cortical columns in one hemisphere of the rat, cat, or macaque monkey brain. Scaling of the network size affected the number of hierarchical levels and modules in the optimal networks, also depending on whether global edge density or the numbers of connections per node were kept constant. For constant edge density, only few network configurations, possessing an intermediate number of levels and a large number of modules, led to a large range of LSA independent of brain size. For a constant number of node connections, there was a trend for optimal configurations in larger-size networks to possess a larger number of hierarchical levels or more modules. These results may help to explain the trend to greater network complexity apparent in larger brains and may indicate that this complexity is required for maintaining stable levels of neural activation.",
+      "authors": [
+        "Marcus Kaiser",
+        "Claus C. Hilgetag"
+      ],
+      "year": 2010,
+      "doi": null,
+      "arxiv_id": "1003.3081v1",
+      "source_ids": {
+        "arxiv": "1003.3081v1"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/1003.3081v1",
+      "pdf_url": "https://arxiv.org/pdf/1003.3081v1",
+      "initial_score": 0.07252835379793922,
+      "agent_score": 80.0,
+      "final_rank": 4,
+      "agent_reason": "Neural networks and optimization, but not directly related to combinatorial optimization problems",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "arxiv:2603.13478v2",
+      "title": "Equivalence of approximation by networks of single- and multi-spike neurons",
+      "abstract": "In a spiking neural network, is it enough for each neuron to spike at most once? In recent work, approximation bounds for spiking neural networks have been derived, quantifying how well they can fit target functions. However, these results are only valid for neurons that spike at most once, which is commonly thought to be a strong limitation. Here, we show that the opposite is true for a large class of spiking neuron models, including the commonly used leaky integrate-and-fire model with subtractive reset: for every approximation bound that is valid for a set of multi-spike neural networks, there is an equivalent set of single-spike neural networks with only linearly more (or less) neurons, in the maximum number of spikes, for which the bound holds. The same is true for the reverse direction too, showing that regarding their approximation capabilities in general machine learning tasks, single-spike and multi-spike neural networks are equivalent. Consequently, many approximation results in the literature for single-spike neural networks also hold for the multi-spike case.",
+      "authors": [
+        "Dominik Dold",
+        "Philipp Christian Petersen"
+      ],
+      "year": 2026,
+      "doi": null,
+      "arxiv_id": "2603.13478v2",
+      "source_ids": {
+        "arxiv": "2603.13478v2"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/2603.13478v2",
+      "pdf_url": "https://arxiv.org/pdf/2603.13478v2",
+      "initial_score": 0.07853887098444168,
+      "agent_score": 60.0,
+      "final_rank": 5,
+      "agent_reason": "Partial relevance to neural networks, but not combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "arxiv:2205.13273v1",
+      "title": "Acute Lymphoblastic Leukemia Detection Using Hypercomplex-Valued Convolutional Neural Networks",
+      "abstract": "This paper features convolutional neural networks defined on hypercomplex algebras applied to classify lymphocytes in blood smear digital microscopic images. Such classification is helpful for the diagnosis of acute lymphoblast leukemia (ALL), a type of blood cancer. We perform the classification task using eight hypercomplex-valued convolutional neural networks (HvCNNs) along with real-valued convolutional networks. Our results show that HvCNNs perform better than the real-valued model, showcasing higher accuracy with a much smaller number of parameters. Moreover, we found that HvCNNs based on Clifford algebras processing HSV-encoded images attained the highest observed accuracies. Precisely, our HvCNN yielded an average accuracy rate of 96.6% using the ALL-IDB2 dataset with a 50% train-test split, a value extremely close to the state-of-the-art models but using a much simpler architecture with significantly fewer parameters.",
+      "authors": [
+        "Guilherme Vieira",
+        "Marcos Eduardo Valle"
+      ],
+      "year": 2022,
+      "doi": null,
+      "arxiv_id": "2205.13273v1",
+      "source_ids": {
+        "arxiv": "2205.13273v1"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/2205.13273v1",
+      "pdf_url": "https://arxiv.org/pdf/2205.13273v1",
+      "initial_score": 0.07270125943742622,
+      "agent_score": 60.0,
+      "final_rank": 6,
+      "agent_reason": "Neural networks applied to classification problem, but not combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90578-3",
+      "title": "Parallel processing neural networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90578-3",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90578-3"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90578-3",
+      "pdf_url": null,
+      "initial_score": 0.077182563632186,
+      "agent_score": 40.0,
+      "final_rank": 7,
+      "agent_reason": "Parallel processing neural networks is somewhat related to neural networks, but not directly to combinatorial optimization.",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/s0893-6080(11)00292-9",
+      "title": "Neural networks referees in 2011",
+      "abstract": "",
+      "authors": [],
+      "year": 2012,
+      "doi": "10.1016/s0893-6080(11)00292-9",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/s0893-6080(11)00292-9"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/s0893-6080(11)00292-9",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 40.0,
+      "final_rank": 8,
+      "agent_reason": "Title mentions neural networks, but no clear connection to combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90269-9",
+      "title": "Hierarchical neural networks with exponential storage",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90269-9",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90269-9"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90269-9",
+      "pdf_url": null,
+      "initial_score": 0.07605156349613695,
+      "agent_score": 40.0,
+      "final_rank": 9,
+      "agent_reason": "Indirectly related to neural networks, but not combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "arxiv:1906.11052v1",
+      "title": "Further advantages of data augmentation on convolutional neural networks",
+      "abstract": "Data augmentation is a popular technique largely used to enhance the training of convolutional neural networks. Although many of its benefits are well known by deep learning researchers and practitioners, its implicit regularization effects, as compared to popular explicit regularization techniques, such as weight decay and dropout, remain largely unstudied. As a matter of fact, convolutional neural networks for image object classification are typically trained with both data augmentation and explicit regularization, assuming the benefits of all techniques are complementary. In this paper, we systematically analyze these techniques through ablation studies of different network architectures trained with different amounts of training data. Our results unveil a largely ignored advantage of data augmentation: networks trained with just data augmentation more easily adapt to different architectures and amount of training data, as opposed to weight decay and dropout, which require specific fine-tuning of their hyperparameters.",
+      "authors": [
+        "Alex Hernández-García",
+        "Peter König"
+      ],
+      "year": 2019,
+      "doi": null,
+      "arxiv_id": "1906.11052v1",
+      "source_ids": {
+        "arxiv": "1906.11052v1"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/1906.11052v1",
+      "pdf_url": "https://arxiv.org/pdf/1906.11052v1",
+      "initial_score": 0.0721779006513229,
+      "agent_score": 40.0,
+      "final_rank": 10,
+      "agent_reason": "Data augmentation in neural networks, but not directly related to combinatorial optimization problems",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90368-1",
+      "title": "A robot control strategy using neural networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90368-1",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90368-1"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90368-1",
+      "pdf_url": null,
+      "initial_score": 0.07549840291201917,
+      "agent_score": 30.0,
+      "final_rank": 11,
+      "agent_reason": "Robot control strategy using neural networks, some relevance to optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/s0893-6080(05)80111-x",
+      "title": "Averaged neural networks",
+      "abstract": "",
+      "authors": [
+        "T.A. Burton"
+      ],
+      "year": 1993,
+      "doi": "10.1016/s0893-6080(05)80111-x",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/s0893-6080(05)80111-x"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/s0893-6080(05)80111-x",
+      "pdf_url": null,
+      "initial_score": 0.07776077294662286,
+      "agent_score": 20.0,
+      "final_rank": 12,
+      "agent_reason": "Averaged neural networks, not directly related to combinatorial optimization.",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90413-3",
+      "title": "Random code neural networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90413-3",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90413-3"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90413-3",
+      "pdf_url": null,
+      "initial_score": 0.077182563632186,
+      "agent_score": 20.0,
+      "final_rank": 13,
+      "agent_reason": "Random code neural networks is not directly related to combinatorial optimization.",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90073-1",
+      "title": "Structural matching using neural networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90073-1",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90073-1"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90073-1",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 20.0,
+      "final_rank": 14,
+      "agent_reason": "Lacks relevance to combinatorial optimization problems",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/j.neunet.2010.11.005",
+      "title": "Neural networks referees in 2010",
+      "abstract": "",
+      "authors": [],
+      "year": 2011,
+      "doi": "10.1016/j.neunet.2010.11.005",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/j.neunet.2010.11.005"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/j.neunet.2010.11.005",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 20.0,
+      "final_rank": 15,
+      "agent_reason": "No relevance to combinatorial optimization problems",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90208-0",
+      "title": "Using neural networks for generalization problems",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90208-0",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90208-0"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90208-0",
+      "pdf_url": null,
+      "initial_score": 0.07605156349613695,
+      "agent_score": 20.0,
+      "final_rank": 16,
+      "agent_reason": "Not directly related to combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90324-3",
+      "title": "Noun compound understanding using neural networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90324-3",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90324-3"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90324-3",
+      "pdf_url": null,
+      "initial_score": 0.07605156349613695,
+      "agent_score": 20.0,
+      "final_rank": 17,
+      "agent_reason": "No relevance to combinatorial optimization problems",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90465-0",
+      "title": "Application of neural networks to sorting problems",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90465-0",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90465-0"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90465-0",
+      "pdf_url": null,
+      "initial_score": 0.07549840291201917,
+      "agent_score": 20.0,
+      "final_rank": 18,
+      "agent_reason": "No relevance to neural networks and combinatorial optimization problems",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/j.neunet.2019.04.019",
+      "title": "Subrecursive neural networks",
+      "abstract": "",
+      "authors": [
+        "Jiří Šíma"
+      ],
+      "year": 2019,
+      "doi": "10.1016/j.neunet.2019.04.019",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/j.neunet.2019.04.019"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/j.neunet.2019.04.019",
+      "pdf_url": null,
+      "initial_score": 0.07776077294662286,
+      "agent_score": 10.0,
+      "final_rank": 19,
+      "agent_reason": "Subrecursive neural networks, not relevant to combinatorial optimization.",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90297-3",
+      "title": "Sub-neural learning networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90297-3",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90297-3"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90297-3",
+      "pdf_url": null,
+      "initial_score": 0.077182563632186,
+      "agent_score": 10.0,
+      "final_rank": 20,
+      "agent_reason": "Sub-neural learning networks, not directly related to combinatorial optimization.",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90454-6",
+      "title": "Neural networks for image databases",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90454-6",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90454-6"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90454-6",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 10.0,
+      "final_rank": 21,
+      "agent_reason": "Relevant to neural networks, but not combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90557-6",
+      "title": "A connectionist architecture for neural networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90557-6",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90557-6"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90557-6",
+      "pdf_url": null,
+      "initial_score": 0.07605156349613695,
+      "agent_score": 10.0,
+      "final_rank": 22,
+      "agent_reason": "No direct relevance to combinatorial optimization problems",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "arxiv:1802.06432v2",
+      "title": "Music Genre Classification using Masked Conditional Neural Networks",
+      "abstract": "The ConditionaL Neural Networks (CLNN) and the Masked ConditionaL Neural Networks (MCLNN) exploit the nature of multi-dimensional temporal signals. The CLNN captures the conditional temporal influence between the frames in a window and the mask in the MCLNN enforces a systematic sparseness that follows a filterbank-like pattern over the network links. The mask induces the network to learn about time-frequency representations in bands, allowing the network to sustain frequency shifts. Additionally, the mask in the MCLNN automates the exploration of a range of feature combinations, usually done through an exhaustive manual search. We have evaluated the MCLNN performance using the Ballroom and Homburg datasets of music genres. MCLNN has achieved accuracies that are competitive to state-of-the-art handcrafted attempts in addition to models based on Convolutional Neural Networks.",
+      "authors": [
+        "Fady Medhat",
+        "David Chesmore",
+        "John Robinson"
+      ],
+      "year": 2018,
+      "doi": null,
+      "arxiv_id": "1802.06432v2",
+      "source_ids": {
+        "arxiv": "1802.06432v2"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/1802.06432v2",
+      "pdf_url": "https://arxiv.org/pdf/1802.06432v2",
+      "initial_score": 0.07465147673444632,
+      "agent_score": 10.0,
+      "final_rank": 23,
+      "agent_reason": "No connection to combinatorial optimization problems",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "arxiv:1002.1164v1",
+      "title": "Existence and Global Logarithmic Stability of Impulsive Neural Networks with Time Delay",
+      "abstract": "The stability and convergence of the neural networks are the fundamental characteristics in the Hopfield type networks. Since time delay is ubiquitous in most physical and biological systems, more attention is being made for the delayed neural networks. The inclusion of time delay into a neural model is natural due to the finite transmission time of the interactions. The stability analysis of the neural networks depends on the Lyapunov function and hence it must be constructed for the given system. In this paper we have made an attempt to establish the logarithmic stability of the impulsive delayed neural networks by constructing suitable Lyapunov function.",
+      "authors": [
+        "A. K. Ojha",
+        "Dushmanta Mallick",
+        "C. Mallick"
+      ],
+      "year": 2010,
+      "doi": null,
+      "arxiv_id": "1002.1164v1",
+      "source_ids": {
+        "arxiv": "1002.1164v1"
+      },
+      "source_names": [
+        "arxiv"
+      ],
+      "url": "http://arxiv.org/abs/1002.1164v1",
+      "pdf_url": "https://arxiv.org/pdf/1002.1164v1",
+      "initial_score": 0.08638210151965865,
+      "agent_score": 0.0,
+      "final_rank": 24,
+      "agent_reason": "No relevance to neural networks and combinatorial optimization problems",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/s0893-6080(12)00303-6",
+      "title": "Neural networks",
+      "abstract": "",
+      "authors": [],
+      "year": 2013,
+      "doi": "10.1016/s0893-6080(12)00303-6",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/j.neunet.2005.10.002"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/s0893-6080(12)00303-6",
+      "pdf_url": null,
+      "initial_score": 0.07834771090355738,
+      "agent_score": 0.0,
+      "final_rank": 25,
+      "agent_reason": "No abstract available, cannot assess relevance",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90047-0",
+      "title": "Hybrid neural networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90047-0",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90047-0"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90047-0",
+      "pdf_url": null,
+      "initial_score": 0.07776077294662286,
+      "agent_score": 0.0,
+      "final_rank": 26,
+      "agent_reason": "No abstract available, cannot assess relevance",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/j.neunet.2026.109869",
+      "title": "Hill neural networks",
+      "abstract": "",
+      "authors": [
+        "Bilge Karaçalı"
+      ],
+      "year": 2027,
+      "doi": "10.1016/j.neunet.2026.109869",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/j.neunet.2026.109869"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/j.neunet.2026.109869",
+      "pdf_url": null,
+      "initial_score": 0.07776077294662286,
+      "agent_score": 0.0,
+      "final_rank": 27,
+      "agent_reason": "Hill neural networks, not found in the abstract.",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90452-2",
+      "title": "On neural-logic networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90452-2",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90452-2"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90452-2",
+      "pdf_url": null,
+      "initial_score": 0.077182563632186,
+      "agent_score": 0.0,
+      "final_rank": 28,
+      "agent_reason": "On neural-logic networks is not relevant to neural networks and combinatorial optimization.",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90558-8",
+      "title": "Perspectives on neural networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90558-8",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90558-8"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90558-8",
+      "pdf_url": null,
+      "initial_score": 0.077182563632186,
+      "agent_score": 0.0,
+      "final_rank": 29,
+      "agent_reason": "Perspectives on neural networks is not focused on combinatorial optimization.",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90031-7",
+      "title": "Neural networks go to market",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90031-7",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90031-7"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90031-7",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 0.0,
+      "final_rank": 30,
+      "agent_reason": "Neural networks go to market is not relevant to combinatorial optimization.",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90193-1",
+      "title": "Terminal attractors in neural networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90193-1",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90193-1"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90193-1",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 0.0,
+      "final_rank": 31,
+      "agent_reason": "No relevance to neural networks or combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(95)90004-7",
+      "title": "Neural networks referees in 1994",
+      "abstract": "",
+      "authors": [],
+      "year": 1995,
+      "doi": "10.1016/0893-6080(95)90004-7",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(95)90004-7"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(95)90004-7",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 0.0,
+      "final_rank": 32,
+      "agent_reason": "No relevance to combinatorial optimization problems",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/j.neunet.2006.11.001",
+      "title": "Neural Networks Referees in 2006",
+      "abstract": "",
+      "authors": [],
+      "year": 2007,
+      "doi": "10.1016/j.neunet.2006.11.001",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/j.neunet.2006.11.001"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/j.neunet.2006.11.001",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 0.0,
+      "final_rank": 33,
+      "agent_reason": "No relevance to combinatorial optimization problems",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/j.neunet.2024.107048",
+      "title": "Neural Networks Referees in 2024",
+      "abstract": "",
+      "authors": [],
+      "year": 2025,
+      "doi": "10.1016/j.neunet.2024.107048",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/j.neunet.2024.107048"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/j.neunet.2024.107048",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 0.0,
+      "final_rank": 34,
+      "agent_reason": "No publication date in 2024, and no abstract provided",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/s0893-6080(12)00304-8",
+      "title": "Neural networks referees in 2012",
+      "abstract": "",
+      "authors": [],
+      "year": 2013,
+      "doi": "10.1016/s0893-6080(12)00304-8",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/s0893-6080(12)00304-8"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/s0893-6080(12)00304-8",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 0.0,
+      "final_rank": 35,
+      "agent_reason": "No relevance to combinatorial optimization problems",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/s0893-6080(13)00288-8",
+      "title": "Neural Networks Referees in 2013",
+      "abstract": "",
+      "authors": [],
+      "year": 2014,
+      "doi": "10.1016/s0893-6080(13)00288-8",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/s0893-6080(13)00288-8"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/s0893-6080(13)00288-8",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 0.0,
+      "final_rank": 36,
+      "agent_reason": "No relevance to combinatorial optimization problems",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/s0893-6080(14)00259-7",
+      "title": "Neural Networks Referees in 2014",
+      "abstract": "",
+      "authors": [],
+      "year": 2015,
+      "doi": "10.1016/s0893-6080(14)00259-7",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/s0893-6080(14)00259-7"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/s0893-6080(14)00259-7",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 0.0,
+      "final_rank": 37,
+      "agent_reason": "No relevance to neural networks or combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/s0893-6080(15)00247-6",
+      "title": "Neural Networks Referees in 2015",
+      "abstract": "",
+      "authors": [],
+      "year": 2016,
+      "doi": "10.1016/s0893-6080(15)00247-6",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/s0893-6080(15)00247-6"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/s0893-6080(15)00247-6",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 0.0,
+      "final_rank": 38,
+      "agent_reason": "No relevance to neural networks or combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/s0893-6080(16)30178-2",
+      "title": "Neural Networks Referees in 2016",
+      "abstract": "",
+      "authors": [],
+      "year": 2017,
+      "doi": "10.1016/s0893-6080(16)30178-2",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/s0893-6080(16)30178-2"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/s0893-6080(16)30178-2",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 0.0,
+      "final_rank": 39,
+      "agent_reason": "No relevance to neural networks or combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/s0893-6080(18)30022-4",
+      "title": "Neural Networks Referees in 2017",
+      "abstract": "",
+      "authors": [],
+      "year": 2018,
+      "doi": "10.1016/s0893-6080(18)30022-4",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/s0893-6080(18)30022-4"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/s0893-6080(18)30022-4",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 0.0,
+      "final_rank": 40,
+      "agent_reason": "No relevance to neural networks or combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/s0893-6080(19)30380-6",
+      "title": "Neural Networks Referees in 2019",
+      "abstract": "",
+      "authors": [],
+      "year": 2020,
+      "doi": "10.1016/s0893-6080(19)30380-6",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/s0893-6080(19)30380-6"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/s0893-6080(19)30380-6",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 0.0,
+      "final_rank": 41,
+      "agent_reason": "No relevance to neural networks or combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/s0893-6080(20)30404-4",
+      "title": "Neural Networks Referees in 2020",
+      "abstract": "",
+      "authors": [],
+      "year": 2021,
+      "doi": "10.1016/s0893-6080(20)30404-4",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/s0893-6080(20)30404-4"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/s0893-6080(20)30404-4",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 0.0,
+      "final_rank": 42,
+      "agent_reason": "No relevance to neural networks or combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/s0893-6080(21)00462-7",
+      "title": "Neural Networks Referees in 2021",
+      "abstract": "",
+      "authors": [],
+      "year": 2022,
+      "doi": "10.1016/s0893-6080(21)00462-7",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/s0893-6080(21)00462-7"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/s0893-6080(21)00462-7",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 0.0,
+      "final_rank": 43,
+      "agent_reason": "No relevance to neural networks or combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/s0893-6080(22)00489-0",
+      "title": "Neural Networks Referees in 2022",
+      "abstract": "",
+      "authors": [],
+      "year": 2023,
+      "doi": "10.1016/s0893-6080(22)00489-0",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/s0893-6080(22)00489-0"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/s0893-6080(22)00489-0",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 0.0,
+      "final_rank": 44,
+      "agent_reason": "No relevance to neural networks or combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/s0893-6080(23)00713-x",
+      "title": "Neural Networks Referees in 2023",
+      "abstract": "",
+      "authors": [],
+      "year": 2024,
+      "doi": "10.1016/s0893-6080(23)00713-x",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/s0893-6080(23)00713-x"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/s0893-6080(23)00713-x",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 0.0,
+      "final_rank": 45,
+      "agent_reason": "No relevance to neural networks or combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/s0893-6080(25)01316-4",
+      "title": "Neural Networks Referees in 2025",
+      "abstract": "",
+      "authors": [],
+      "year": 2026,
+      "doi": "10.1016/s0893-6080(25)01316-4",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/s0893-6080(25)01316-4"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/s0893-6080(25)01316-4",
+      "pdf_url": null,
+      "initial_score": 0.07661288968549712,
+      "agent_score": 0.0,
+      "final_rank": 46,
+      "agent_reason": "No relevance to neural networks or combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90222-5",
+      "title": "Neural networks as theories of mind",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90222-5",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90222-5"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90222-5",
+      "pdf_url": null,
+      "initial_score": 0.07605156349613695,
+      "agent_score": 0.0,
+      "final_rank": 47,
+      "agent_reason": "Not related to neural networks or combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90270-5",
+      "title": "Implementing default knowledge in neural networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90270-5",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90270-5"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90270-5",
+      "pdf_url": null,
+      "initial_score": 0.07605156349613695,
+      "agent_score": 0.0,
+      "final_rank": 48,
+      "agent_reason": "Not related to neural networks or combinatorial optimization",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(88)90560-6",
+      "title": "PFANNs: Pulse-frequency activated neural networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1988,
+      "doi": "10.1016/0893-6080(88)90560-6",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(88)90560-6"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(88)90560-6",
+      "pdf_url": null,
+      "initial_score": 0.07605156349613695,
+      "agent_score": 0.0,
+      "final_rank": 49,
+      "agent_reason": "No relevance to combinatorial optimization problems",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1016/0893-6080(90)90065-s",
+      "title": "International Conference on Artificial Neural Networks",
+      "abstract": "",
+      "authors": [],
+      "year": 1990,
+      "doi": "10.1016/0893-6080(90)90065-s",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1016/0893-6080(90)90065-s"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1016/0893-6080(90)90065-s",
+      "pdf_url": null,
+      "initial_score": 0.07605156349613695,
+      "agent_score": 0.0,
+      "final_rank": 50,
+      "agent_reason": "Conference proceedings, no relevance to combinatorial optimization problems",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    }
+  ],
+  "ranked_count": 50,
+  "agent_batches": [
+    {
+      "paper_ids": [
+        "arxiv:1002.1164v1",
+        "arxiv:2603.13478v2",
+        "arxiv:1902.04760v3",
+        "doi:10.1016/s0893-6080(12)00303-6",
+        "doi:10.1016/0893-6080(88)90047-0"
+      ],
+      "fallback": false
+    },
+    {
+      "paper_ids": [
+        "doi:10.1016/j.neunet.2019.04.019",
+        "doi:10.1016/j.neunet.2026.109869",
+        "doi:10.1016/s0893-6080(05)80111-x",
+        "arxiv:1910.04819v4",
+        "doi:10.1016/0893-6080(88)90297-3"
+      ],
+      "fallback": false
+    },
+    {
+      "paper_ids": [
+        "doi:10.1016/0893-6080(88)90413-3",
+        "doi:10.1016/0893-6080(88)90452-2",
+        "doi:10.1016/0893-6080(88)90558-8",
+        "doi:10.1016/0893-6080(88)90578-3",
+        "doi:10.1016/0893-6080(88)90031-7"
+      ],
+      "fallback": false
+    },
+    {
+      "paper_ids": [
+        "doi:10.1016/0893-6080(88)90073-1",
+        "doi:10.1016/0893-6080(88)90193-1",
+        "doi:10.1016/0893-6080(88)90454-6",
+        "doi:10.1016/0893-6080(95)90004-7",
+        "doi:10.1016/j.neunet.2006.11.001"
+      ],
+      "fallback": false
+    },
+    {
+      "paper_ids": [
+        "doi:10.1016/j.neunet.2010.11.005",
+        "doi:10.1016/j.neunet.2024.107048",
+        "doi:10.1016/s0893-6080(11)00292-9",
+        "doi:10.1016/s0893-6080(12)00304-8",
+        "doi:10.1016/s0893-6080(13)00288-8"
+      ],
+      "fallback": false
+    },
+    {
+      "paper_ids": [
+        "doi:10.1016/s0893-6080(14)00259-7",
+        "doi:10.1016/s0893-6080(15)00247-6",
+        "doi:10.1016/s0893-6080(16)30178-2",
+        "doi:10.1016/s0893-6080(18)30022-4",
+        "doi:10.1016/s0893-6080(19)30380-6"
+      ],
+      "fallback": false
+    },
+    {
+      "paper_ids": [
+        "doi:10.1016/s0893-6080(20)30404-4",
+        "doi:10.1016/s0893-6080(21)00462-7",
+        "doi:10.1016/s0893-6080(22)00489-0",
+        "doi:10.1016/s0893-6080(23)00713-x",
+        "doi:10.1016/s0893-6080(25)01316-4"
+      ],
+      "fallback": false
+    },
+    {
+      "paper_ids": [
+        "doi:10.1016/0893-6080(88)90158-x",
+        "doi:10.1016/0893-6080(88)90208-0",
+        "doi:10.1016/0893-6080(88)90222-5",
+        "doi:10.1016/0893-6080(88)90269-9",
+        "doi:10.1016/0893-6080(88)90270-5"
+      ],
+      "fallback": false
+    },
+    {
+      "paper_ids": [
+        "doi:10.1016/0893-6080(88)90324-3",
+        "doi:10.1016/0893-6080(88)90557-6",
+        "doi:10.1016/0893-6080(88)90560-6",
+        "doi:10.1016/0893-6080(90)90065-s",
+        "doi:10.1016/0893-6080(88)90368-1"
+      ],
+      "fallback": false
+    },
+    {
+      "paper_ids": [
+        "doi:10.1016/0893-6080(88)90465-0",
+        "arxiv:1802.06432v2",
+        "arxiv:2205.13273v1",
+        "arxiv:1003.3081v1",
+        "arxiv:1906.11052v1"
+      ],
+      "fallback": false
+    }
+  ],
+  "fallback_batches": 0
+}

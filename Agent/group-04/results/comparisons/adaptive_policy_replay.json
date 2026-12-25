@@ -1,0 +1,105 @@
+{
+  "decision_count": 200,
+  "supplement_before": 197,
+  "supplement_after_policy": 133,
+  "blocked_supplements": 64,
+  "trigger_rate_before": 0.985,
+  "trigger_rate_after_policy": 0.665,
+  "blocked_reason_counts": {
+    "supplemental query adds no targeted term": 38,
+    "supplemental query mostly repeats the original query": 64
+  },
+  "examples": [
+    {
+      "query_id": "manual_acl:0462",
+      "query": "Which paper first shows that it is possible to maintain high LLM reasoning performance with in-context examples that are absurdly wrong?",
+      "supplemental_query": "LLM reasoning performance with absurdly wrong in-context examples",
+      "blocked_reasons": [
+        "supplemental query adds no targeted term",
+        "supplemental query mostly repeats the original query"
+      ]
+    },
+    {
+      "query_id": "manual_acl:0451",
+      "query": "Which paper first constructed a structured knowledge base to interconnect different human social roles and attributes?",
+      "supplemental_query": "constructing a knowledge base to interconnect social roles and attributes",
+      "blocked_reasons": [
+        "supplemental query mostly repeats the original query"
+      ]
+    },
+    {
+      "query_id": "inline_nonacl:0319",
+      "query": "What research has been conducted on determining the ideal segment length for unsupervised keyphrase extraction?",
+      "supplemental_query": "unsupervised keyphrase extraction segment length",
+      "blocked_reasons": [
+        "supplemental query adds no targeted term",
+        "supplemental query mostly repeats the original query"
+      ]
+    },
+    {
+      "query_id": "inline_nonacl:0201",
+      "query": "Could you suggest a thorough comparative analysis or review of the performance of different pretrained transformer architectures, such as BERT, in text ranking applications?",
+      "supplemental_query": "comparative analysis of transformer architectures for text ranking in text ranking applications",
+      "blocked_reasons": [
+        "supplemental query adds no targeted term",
+        "supplemental query mostly repeats the original query"
+      ]
+    },
+    {
+      "query_id": "manual_iclr:0542",
+      "query": "What open-source dataset combined knowledge retrieval with constraint satisfaction queries?",
+      "supplemental_query": "open-source dataset combining knowledge retrieval with constraint satisfaction queries",
+      "blocked_reasons": [
+        "supplemental query mostly repeats the original query"
+      ]
+    },
+    {
+      "query_id": "inline_nonacl:0132",
+      "query": "Could you recommend a study that investigates enhancing token alignment in speech processing by employing inverse document frequency (idf)?",
+      "supplemental_query": "token alignment in speech processing using inverse document frequency (idf)",
+      "blocked_reasons": [
+        "supplemental query adds no targeted term",
+        "supplemental query mostly repeats the original query"
+      ]
+    },
+    {
+      "query_id": "inline_nonacl:0193",
+      "query": "Could you suggest a study that explores a compression method that merges product quantization with integer quantization for token-level retrieval?",
+      "supplemental_query": "integer quantization for token-level retrieval in compression methods",
+      "blocked_reasons": [
+        "supplemental query mostly repeats the original query"
+      ]
+    },
+    {
+      "query_id": "inline_nonacl:0178",
+      "query": "Could you recommend research that investigates using autoencoder architectures to generate e-commerce product descriptions by integrating product titles, features, and supplementary descriptions crafted by marketers?",
+      "supplemental_query": "research on autoencoder architectures for generating e-commerce product descriptions by integrating product titles, features, and supplementary descriptions crafted by marketers",
+      "blocked_reasons": [
+        "supplemental query mostly repeats the original query"
+      ]
+    },
+    {
+      "query_id": "manual_iclr:0561",
+      "query": "What work first uses LLM to code robotic simulation tasks and show sim-to-real benefits with policy pre-training in simulation?",
+      "supplemental_query": "policy pre-training in robotic simulation tasks",
+      "blocked_reasons": [
+        "supplemental query adds no targeted term",
+        "supplemental query mostly repeats the original query"
+      ]
+    },
+    {
+      "query_id": "inline_nonacl:0218",
+      "query": "Could you suggest research that examines the application of specialized architecture in pre-trained language models to enhance text-to-SQL tasks?",
+      "supplemental_query": "pre-training language models for text-to-SQL tasks with specialized architecture",
+      "blocked_reasons": [
+        "supplemental query mostly repeats the original query"
+      ]
+    }
+  ],
+  "candidate_limits": {
+    "per_source": 10,
+    "max_new": 20,
+    "max_final": 70
+  },
+  "interpretation": "Decision-only replay. Retrieval/ranking metrics require the missing corpus, indexes and E4 score artifacts."
+}

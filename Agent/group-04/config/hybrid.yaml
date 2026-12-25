@@ -1,0 +1,18 @@
+dense_model: BAAI/bge-base-en-v1.5
+dense_device: cuda
+dense_batch_size: 64
+dense_max_length: 512
+dense_query_prefix: "Represent this sentence for searching relevant passages: "
+dense_top_k: 50
+bm25_top_k: 50
+hybrid_top_k: 50
+supplement_candidate_limit: 20
+rrf_k: 60
+reranker_model: BAAI/bge-reranker-v2-m3
+reranker_device: cuda
+reranker_fp16: true
+reranker_batch_size: 8
+reranker_max_length: 512
+decision_parallel_prompts: 10
+dev_smoke_queries: 10
+

@@ -1,0 +1,9 @@
+model: BAAI/bge-reranker-v2-m3
+device: cuda
+use_fp16: true
+batch_size: 8
+max_length: 512
+bge_top_n: 15
+llama_batch_size: 5
+llama_query_batch: 3
+

@@ -1,0 +1,553 @@
+{
+  "source_counts": {
+    "arxiv": 0,
+    "semantic_scholar": 0,
+    "openalex": 0,
+    "crossref": 50
+  },
+  "source_errors": {
+    "arxiv": "The read operation timed out",
+    "semantic_scholar": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=%E4%BD%9C%E4%B8%9A%E8%BD%A6%E9%97%B4%E8%B0%83%E5%BA%A6&limit=50&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2Cyear%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+    "openalex": "Client error '429 Too Many Requests' for url 'https://api.openalex.org/works?search=%E4%BD%9C%E4%B8%9A%E8%BD%A6%E9%97%B4%E8%B0%83%E5%BA%A6&per-page=50'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  },
+  "raw_total": 50,
+  "unique_count": 49,
+  "deduplicated_candidates": 20,
+  "papers": [
+    {
+      "paper_id": "doi:10.1360/ze2011-41-3-347",
+      "title": "加工时间离散可控作业车间调度问题分解方法",
+      "abstract": "",
+      "authors": [
+        "树栋 孙",
+        "Pascal Lafon",
+        "刚刚 牛",
+        "宏安 杨"
+      ],
+      "year": 2011,
+      "doi": "10.1360/ze2011-41-3-347",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1360/ze2011-41-3-347"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1360/ze2011-41-3-347",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.32629/ems.v8i5.20214",
+      "title": "基于事件驱动的柔性作业车间订单扰动重调度机制研究",
+      "abstract": "柔性作业车间作为现代制造业实现多品种、小批量生产的核心载体，其生产调度的稳定性与高效性直接决定企业生产效益与市场竞争力。在实际生产过程中，订单扰动（如订单插入、订单变更、订单取消等）频繁发生，极易打破原有调度方案的平衡，导致生产混乱、交货期延误、生产成本增加等问题。事件驱动机制能够精准捕捉生产过程中的订单扰动事件，触发动态重调度，为解决柔性作业车间订单扰动问题提供了有效思路。本文基于柔性作业车间生产特点与订单扰动类型，系统分析订单扰动对生产调度的影响，构建基于事件驱动的柔性作业车间订单扰动重调度机制，明确事件识别、扰动评估、重调度决策、方案执行与反馈的全流程逻辑，提出针对性的重调度策略与优化方法，旨在提升柔性作业车间应对订单扰动的能力，保障生产调度的稳定性与高效性，为现代制造业柔性生产调度优化提供理论与实践参考。",
+      "authors": [
+        "一笑 姜"
+      ],
+      "year": 2026,
+      "doi": "10.32629/ems.v8i5.20214",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.32629/ems.v8i5.20214"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.32629/ems.v8i5.20214",
+      "pdf_url": "https://cn.front-sci.com/index.php/ems/article/viewFile/20214/19327",
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.12677/sea.2025.142040",
+      "title": "Multi-Objective Flexible Job Shop Scheduling with Stochastic Processing Times Based on NSGAII",
+      "abstract": "",
+      "authors": [
+        "淑月 李"
+      ],
+      "year": 2025,
+      "doi": "10.12677/sea.2025.142040",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.12677/sea.2025.142040"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.12677/sea.2025.142040",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.26549/gcjsygl.v4i4.3987",
+      "title": "铁路中间站调车作业安全探讨",
+      "abstract": "调车作业是铁路行车工作中风险系数最大的一项工作，安全风险系数高，多次出现人身伤亡及车辆脱轨、相撞等事故，各铁路局越来越重视铁路中间站调车作业安全管控工作。为了进一步提升铁路中心站调车作业安全管理技术，必须要根据现阶段的发展实际情况寻找其中的管理水平差异，改善铁路中间站与技术站之间的设计标准。因此，论文主要针对朔黄铁路中间站调车作业安全进行简要分析，并提出合理化建议。",
+      "authors": [
+        "立国 王"
+      ],
+      "year": 2020,
+      "doi": "10.26549/gcjsygl.v4i4.3987",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.26549/gcjsygl.v4i4.3987"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.26549/gcjsygl.v4i4.3987",
+      "pdf_url": "https://ojs.s-p.sg/index.php/gcjsygl/article/viewFile/3987/pdf",
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.12677/mos.2023.126534",
+      "title": "Improved Genetic Algorithm for Solving Multiple Flexible Job Shop Scheduling Problems",
+      "abstract": "",
+      "authors": [
+        "金生 魏"
+      ],
+      "year": 2023,
+      "doi": "10.12677/mos.2023.126534",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.12677/mos.2023.126534"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.12677/mos.2023.126534",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.12677/mos.2023.123171",
+      "title": "Multi-Objective Jaya Algorithm for Solving Energy-Saving Flexible Job Shop Scheduling Problem",
+      "abstract": "",
+      "authors": [
+        "德尚 张"
+      ],
+      "year": 2023,
+      "doi": "10.12677/mos.2023.123171",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.12677/mos.2023.123171"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.12677/mos.2023.123171",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.12677/mos.2023.126530",
+      "title": "Application of Improved Teaching-Learning-Based Optimization Algorithm in Flexible Job-Shop Scheduling Problem",
+      "abstract": "",
+      "authors": [
+        "其炜 陈"
+      ],
+      "year": 2023,
+      "doi": "10.12677/mos.2023.126530",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.12677/mos.2023.126530"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.12677/mos.2023.126530",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.62989/jetm.2025.2.4.22",
+      "title": "工业互联网平台下机械制造车间的智能生产调度系统开发与应用",
+      "abstract": "",
+      "authors": [
+        "梁晓东 梁晓东",
+        "陈良 陈良",
+        "陆检英 陆检英"
+      ],
+      "year": 2025,
+      "doi": "10.62989/jetm.2025.2.4.22",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.62989/jetm.2025.2.4.22"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.62989/jetm.2025.2.4.22",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.1007/s12204-025-2863-z",
+      "title": "Graph-Based Knowledge Reinforcement Learning for Flexible Job-Shop Scheduling",
+      "abstract": "",
+      "authors": [
+        "Guolin Li",
+        "Linli Zhang",
+        "Debin Yin",
+        "Dewei Li"
+      ],
+      "year": 2025,
+      "doi": "10.1007/s12204-025-2863-z",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.1007/s12204-025-2863-z"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.1007/s12204-025-2863-z",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s12204-025-2863-z.pdf",
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.12677/orf.2025.152121",
+      "title": "Research on Flexible Job Shop Scheduling Problem Based on Decomposition Multi Objective Evolutionary Algorithm",
+      "abstract": "",
+      "authors": [
+        "辉 师"
+      ],
+      "year": 2025,
+      "doi": "10.12677/orf.2025.152121",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.12677/orf.2025.152121"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.12677/orf.2025.152121",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.37155/2811-0633-0406-27",
+      "title": "站内调车作业对万吨列车运行效率的影响分析",
+      "abstract": "",
+      "authors": [
+        "罗　昊"
+      ],
+      "year": 2025,
+      "doi": "10.37155/2811-0633-0406-27",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.37155/2811-0633-0406-27"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.37155/2811-0633-0406-27",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.37155/2811-0633-0508-28",
+      "title": "铁路行车调车指挥作业常见隐患成因及规范管控措施",
+      "abstract": "",
+      "authors": [
+        "李威震"
+      ],
+      "year": 2026,
+      "doi": "10.37155/2811-0633-0508-28",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.37155/2811-0633-0508-28"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.37155/2811-0633-0508-28",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.33142/sca.v9i9.20355",
+      "title": "调车作业推进土挡防撞项目研究报告",
+      "abstract": "文章针对铁路平面调车作业中风险较高的尽头线推进作业开展研究，重点分析缺少主动预警和自动制动手段所导致的撞土挡风险。传统防护主要依靠人工瞭望和手信号控制，易受天气、设备故障及人为因素影响，存在信号误判、迟报等问题，严重时可能造成车辆、轨道设施损坏甚至人员伤亡。针对上述问题，文章提出一种基于雷达测距与STP系统深度融合的防撞预警与自动控制装置。在尽头线车挡前安装工业级激光雷达，实时检测车列与车挡间距离，并通过无线通信将数据传输至STP系统，经逻辑运算生成动态限速指令，由STP终端与LKJ设备协同执行，实现距离实时显示、分级限速和超速自动制动。系统进一步融合联锁状态、机车实时位置等信息，仅在作业机车进入指定股道时启动防护，有效避免误防护。试验结果表明，系统探测距离可达100m以上，测距精度≤±1m，车载终端响应时间≤2.5s，防撞动作准确率达到100%，且不受车型、作业方式及运行状态影响，具有良好的稳定性和抗干扰能力。该成果为铁路尽头线调车主动防护提供了新的技术方案，对提升铁路运输安全水平具有重要的应用价值和推广前景。",
+      "authors": [
+        "裕 陶"
+      ],
+      "year": 2026,
+      "doi": "10.33142/sca.v9i9.20355",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.33142/sca.v9i9.20355"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.33142/sca.v9i9.20355",
+      "pdf_url": "https://journals.viserdata.com/index.php/sca/article/viewFile/20355/20612",
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.37155/2811-0617-0412-35",
+      "title": "协作型农业机器人集群作业调度模型构建与仿真分析",
+      "abstract": "",
+      "authors": [
+        "刘晓明",
+        "苏　伟",
+        "徐　阁",
+        "贺　强",
+        "刘　奥"
+      ],
+      "year": 2025,
+      "doi": "10.37155/2811-0617-0412-35",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.37155/2811-0617-0412-35"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.37155/2811-0617-0412-35",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.37155/2717-5316-0302-52",
+      "title": "铁路调车作业安全风险控制问题对策",
+      "abstract": "",
+      "authors": [
+        "董永刚"
+      ],
+      "year": 2022,
+      "doi": "10.37155/2717-5316-0302-52",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.37155/2717-5316-0302-52"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.37155/2717-5316-0302-52",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.33142/ec.v7i11.14261",
+      "title": "高空作业车回转中心可调及控制技术分析",
+      "abstract": "为了实现在保证高空作业车的高度和长度符合相关法规前提下，对高空作业车上装的回转中心布置方式及控制系统进行研究，提出一种低成本、可实现的回转中心可调的结构及控制方案，并对具体实现方式及原理进行阐述，为高空作业车整体布局设计提供参考。",
+      "authors": [
+        "超 邓",
+        "峰 银"
+      ],
+      "year": 2024,
+      "doi": "10.33142/ec.v7i11.14261",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.33142/ec.v7i11.14261"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.33142/ec.v7i11.14261",
+      "pdf_url": "https://journals.viserdata.com/index.php/ec/article/viewFile/14261/14297",
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.12677/orf.2023.136747",
+      "title": "Scheduling Optimization of Handling Equipments under Travel Straight Mode in Rail-Water Intermodal Container Terminal",
+      "abstract": "",
+      "authors": [
+        "凯霞 张"
+      ],
+      "year": 2023,
+      "doi": "10.12677/orf.2023.136747",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.12677/orf.2023.136747"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.12677/orf.2023.136747",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.37155/2811-0633-0507-80",
+      "title": "铁路机务调车作业安全风险及防控措施",
+      "abstract": "",
+      "authors": [
+        "李文亮"
+      ],
+      "year": 2026,
+      "doi": "10.37155/2811-0633-0507-80",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.37155/2811-0633-0507-80"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.37155/2811-0633-0507-80",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.62836/gse.v2i10.905",
+      "title": "机械加工车间金属零件库存模糊调度方法研究",
+      "abstract": "舒浩宇 四川航天燎原无线电厂，四川成都 摘要：库存调度对机械加工车间平稳运营至关重要。它保障生产连续性，优化资源配置、降低成本；也能及时响应客户需求，提升企业竞争力。然而当下，库存调度问题频出。需求预测偏差大、库存信息失真，传统调度方法难以灵活应对复杂生产环境。为此，本文提出构建模糊需求预测模型，借助物联网与数据处理技术，实现库存信息实时感知。基于模糊逻辑设计柔性调度算法，优化库存分类布局。搭建供应商库存信息共享平台，制定模糊补货策略。该方法有望解决现有问题，大幅提升机械加工车间库存管理水平。",
+      "authors": [
+        "舒浩宇"
+      ],
+      "year": 2025,
+      "doi": "10.62836/gse.v2i10.905",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.62836/gse.v2i10.905"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.62836/gse.v2i10.905",
+      "pdf_url": "https://cn.sgsci.org/gse/article/download/905/718",
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    },
+    {
+      "paper_id": "doi:10.37155/2811-0633-0420-15",
+      "title": "地铁行车调度应急处置工作探讨",
+      "abstract": "",
+      "authors": [
+        "罗松林"
+      ],
+      "year": 2025,
+      "doi": "10.37155/2811-0633-0420-15",
+      "arxiv_id": null,
+      "source_ids": {
+        "crossref": "10.37155/2811-0633-0420-15"
+      },
+      "source_names": [
+        "crossref"
+      ],
+      "url": "https://doi.org/10.37155/2811-0633-0420-15",
+      "pdf_url": null,
+      "initial_score": 0.0,
+      "agent_score": null,
+      "final_rank": null,
+      "agent_reason": "",
+      "pdf_status": "not_attempted",
+      "full_text": "",
+      "content_summary": ""
+    }
+  ],
+  "mode": "quick",
+  "word_matching": false
+}

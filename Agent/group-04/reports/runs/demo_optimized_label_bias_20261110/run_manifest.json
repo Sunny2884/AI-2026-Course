@@ -1,0 +1,89 @@
+{
+  "run_id": "demo_optimized_label_bias_20261110",
+  "mode": "optimized",
+  "request": "研究大语言模型多标签分类中的标签顺序偏差",
+  "source_counts": {
+    "arxiv": 0,
+    "semantic_scholar": 0,
+    "openalex": 50,
+    "crossref": 50
+  },
+  "source_errors": {
+    "arxiv": "Client error '429 Unknown Error' for url 'https://export.arxiv.org/api/query?search_query=all%3Alabel%20bias%20in%20multi-label%20classification%20of%20large%20language%20models&start=0&max_results=50'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+    "semantic_scholar": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=label%20bias%20in%20multi-label%20classification%20of%20large%20language%20models&limit=50&fields=paperId%2Ctitle%2Cabstract%2Cauthors%2Cyear%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  },
+  "raw_total": 100,
+  "deduplicated_candidates": 95,
+  "top_k": [
+    {
+      "paper_id": "openalex:W7223432838",
+      "title": "Interactive Explainer for Overlapping Labels in Multi-Label SDG Classification",
+      "agent_score": null
+    },
+    {
+      "paper_id": "doi:10.1109/cvpr42600.2020.01345",
+      "title": "Orderless Recurrent Models for Multi-Label Classification",
+      "agent_score": null
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2024.findings-emnlp.944",
+      "title": "Multi-label Sequential Sentence Classification via Large Language Model",
+      "agent_score": null
+    },
+    {
+      "paper_id": "doi:10.1007/s11042-026-21971-7",
+      "title": "MFLRA: leveraging multi-order feature–label relevance and ambiguity with label interaction for feature selection in multi-label text classification",
+      "agent_score": null
+    },
+    {
+      "paper_id": "doi:10.1088/1361-6579/ae85b6",
+      "title": "Inter-patient multi-label ECG classification via low-rank adaptation fine-tuned large language models with dynamic graph convolutional network",
+      "agent_score": null
+    }
+  ],
+  "download_statuses": [
+    {
+      "paper_id": "openalex:W7223432838",
+      "status": "converted",
+      "markdown_path": "/home/tuwanyu23/homework/取整/reports/runs/demo_optimized_label_bias_20261110/papers/openalex_W7223432838/fulltext.md"
+    },
+    {
+      "paper_id": "doi:10.1109/cvpr42600.2020.01345",
+      "status": "converted",
+      "markdown_path": "/home/tuwanyu23/homework/取整/reports/runs/demo_optimized_label_bias_20261110/papers/doi_10.1109_cvpr42600.2020.01345/fulltext.md"
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2024.findings-emnlp.944",
+      "status": "converted",
+      "markdown_path": "/home/tuwanyu23/homework/取整/reports/runs/demo_optimized_label_bias_20261110/papers/doi_10.18653_v1_2024.findings-emnlp.944/fulltext.md"
+    },
+    {
+      "paper_id": "doi:10.1007/s11042-026-21971-7",
+      "status": "converted",
+      "markdown_path": "/home/tuwanyu23/homework/取整/reports/runs/demo_optimized_label_bias_20261110/papers/doi_10.1007_s11042-026-21971-7/fulltext.md"
+    },
+    {
+      "paper_id": "doi:10.1088/1361-6579/ae85b6",
+      "status": "failed",
+      "markdown_path": null
+    }
+  ],
+  "paper_summaries": [
+    "/home/tuwanyu23/homework/取整/reports/runs/demo_optimized_label_bias_20261110/papers/openalex_W7223432838/summary.md",
+    "/home/tuwanyu23/homework/取整/reports/runs/demo_optimized_label_bias_20261110/papers/doi_10.1109_cvpr42600.2020.01345/summary.md",
+    "/home/tuwanyu23/homework/取整/reports/runs/demo_optimized_label_bias_20261110/papers/doi_10.18653_v1_2024.findings-emnlp.944/summary.md",
+    "/home/tuwanyu23/homework/取整/reports/runs/demo_optimized_label_bias_20261110/papers/doi_10.1007_s11042-026-21971-7/summary.md",
+    "/home/tuwanyu23/homework/取整/reports/runs/demo_optimized_label_bias_20261110/papers/doi_10.1088_1361-6579_ae85b6/summary.md"
+  ],
+  "report_markdown": "/home/tuwanyu23/homework/取整/reports/runs/demo_optimized_label_bias_20261110/综合研究报告.md",
+  "report_docx": "/home/tuwanyu23/homework/取整/reports/runs/demo_optimized_label_bias_20261110/综合研究报告.docx",
+  "timings": {
+    "main_agent_parse": 5.778525968082249,
+    "mcp_hybrid_bge_adaptive": 985.674404569203,
+    "pdf_download_convert": 238.79881096701138,
+    "paper_summaries": 725.6711102451663,
+    "synthesis_report": 85.11132424906828,
+    "total": 2044.9950141140725
+  },
+  "mcp_tool_log": "/home/tuwanyu23/homework/取整/reports/runs/demo_optimized_label_bias_20261110/tool_calls.jsonl"
+}

@@ -1,0 +1,3 @@
+See TASK_SYSTEM in src/literature_agent/agents.py. Frozen Baseline v1.0 prompt:
+Parse literature-search requests into JSON keys keywords, expanded_queries, focus_topics,
+and filters. Preserve only explicit filters and never invent restrictions.
