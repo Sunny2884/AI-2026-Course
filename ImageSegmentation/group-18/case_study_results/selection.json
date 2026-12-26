@@ -1,0 +1,1026 @@
+[
+  {
+    "image_id": 201960004,
+    "scene_id": "0201960",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0201960.json.gz",
+    "view": 3,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 201962004,
+    "scene_id": "0201962",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0201962.json.gz",
+    "view": 3,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 201963006,
+    "scene_id": "0201963",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0201963.json.gz",
+    "view": 5,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 201964002,
+    "scene_id": "0201964",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0201964.json.gz",
+    "view": 1,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 201968002,
+    "scene_id": "0201968",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0201968.json.gz",
+    "view": 1,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 201970007,
+    "scene_id": "0201970",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0201970.json.gz",
+    "view": 6,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 201974004,
+    "scene_id": "0201974",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0201974.json.gz",
+    "view": 3,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 201975007,
+    "scene_id": "0201975",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0201975.json.gz",
+    "view": 6,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 201976002,
+    "scene_id": "0201976",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0201976.json.gz",
+    "view": 1,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 201978004,
+    "scene_id": "0201978",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0201978.json.gz",
+    "view": 3,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 201980003,
+    "scene_id": "0201980",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0201980.json.gz",
+    "view": 2,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 201981002,
+    "scene_id": "0201981",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0201981.json.gz",
+    "view": 1,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 201985008,
+    "scene_id": "0201985",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0201985.json.gz",
+    "view": 7,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 201986004,
+    "scene_id": "0201986",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0201986.json.gz",
+    "view": 3,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 201993003,
+    "scene_id": "0201993",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0201993.json.gz",
+    "view": 2,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 201995007,
+    "scene_id": "0201995",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0201995.json.gz",
+    "view": 6,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 201996001,
+    "scene_id": "0201996",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0201996.json.gz",
+    "view": 0,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 201997003,
+    "scene_id": "0201997",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0201997.json.gz",
+    "view": 2,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 201999007,
+    "scene_id": "0201999",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0201999.json.gz",
+    "view": 6,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202001001,
+    "scene_id": "0202001",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202001.json.gz",
+    "view": 0,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202002004,
+    "scene_id": "0202002",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202002.json.gz",
+    "view": 3,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202003001,
+    "scene_id": "0202003",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202003.json.gz",
+    "view": 0,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202005006,
+    "scene_id": "0202005",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202005.json.gz",
+    "view": 5,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202006002,
+    "scene_id": "0202006",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202006.json.gz",
+    "view": 1,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202007006,
+    "scene_id": "0202007",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202007.json.gz",
+    "view": 5,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202009006,
+    "scene_id": "0202009",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202009.json.gz",
+    "view": 5,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202018008,
+    "scene_id": "0202018",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202018.json.gz",
+    "view": 7,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202019007,
+    "scene_id": "0202019",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202019.json.gz",
+    "view": 6,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202020007,
+    "scene_id": "0202020",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202020.json.gz",
+    "view": 6,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202027003,
+    "scene_id": "0202027",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202027.json.gz",
+    "view": 2,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202029007,
+    "scene_id": "0202029",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202029.json.gz",
+    "view": 6,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202030005,
+    "scene_id": "0202030",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202030.json.gz",
+    "view": 4,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202031002,
+    "scene_id": "0202031",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202031.json.gz",
+    "view": 1,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202033004,
+    "scene_id": "0202033",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202033.json.gz",
+    "view": 3,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202034008,
+    "scene_id": "0202034",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202034.json.gz",
+    "view": 7,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202038004,
+    "scene_id": "0202038",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202038.json.gz",
+    "view": 3,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202042005,
+    "scene_id": "0202042",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202042.json.gz",
+    "view": 4,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202043001,
+    "scene_id": "0202043",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202043.json.gz",
+    "view": 0,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202044001,
+    "scene_id": "0202044",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202044.json.gz",
+    "view": 0,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202049005,
+    "scene_id": "0202049",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202049.json.gz",
+    "view": 4,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202052003,
+    "scene_id": "0202052",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202052.json.gz",
+    "view": 2,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202054005,
+    "scene_id": "0202054",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202054.json.gz",
+    "view": 4,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202058006,
+    "scene_id": "0202058",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202058.json.gz",
+    "view": 5,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202060005,
+    "scene_id": "0202060",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202060.json.gz",
+    "view": 4,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202062004,
+    "scene_id": "0202062",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202062.json.gz",
+    "view": 3,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202063002,
+    "scene_id": "0202063",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202063.json.gz",
+    "view": 1,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202065007,
+    "scene_id": "0202065",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202065.json.gz",
+    "view": 6,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202070008,
+    "scene_id": "0202070",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202070.json.gz",
+    "view": 7,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202071008,
+    "scene_id": "0202071",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202071.json.gz",
+    "view": 7,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202072002,
+    "scene_id": "0202072",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202072.json.gz",
+    "view": 1,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202074007,
+    "scene_id": "0202074",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202074.json.gz",
+    "view": 6,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202077005,
+    "scene_id": "0202077",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202077.json.gz",
+    "view": 4,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202078008,
+    "scene_id": "0202078",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202078.json.gz",
+    "view": 7,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202079002,
+    "scene_id": "0202079",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202079.json.gz",
+    "view": 1,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202080001,
+    "scene_id": "0202080",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202080.json.gz",
+    "view": 0,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202083001,
+    "scene_id": "0202083",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202083.json.gz",
+    "view": 0,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202087008,
+    "scene_id": "0202087",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202087.json.gz",
+    "view": 7,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202093007,
+    "scene_id": "0202093",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202093.json.gz",
+    "view": 6,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202095004,
+    "scene_id": "0202095",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202095.json.gz",
+    "view": 3,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202099006,
+    "scene_id": "0202099",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202099.json.gz",
+    "view": 5,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202102001,
+    "scene_id": "0202102",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202102.json.gz",
+    "view": 0,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202103007,
+    "scene_id": "0202103",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202103.json.gz",
+    "view": 6,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202104007,
+    "scene_id": "0202104",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202104.json.gz",
+    "view": 6,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202106003,
+    "scene_id": "0202106",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202106.json.gz",
+    "view": 2,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202108001,
+    "scene_id": "0202108",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202108.json.gz",
+    "view": 0,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202113008,
+    "scene_id": "0202113",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202113.json.gz",
+    "view": 7,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202115004,
+    "scene_id": "0202115",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202115.json.gz",
+    "view": 3,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202116004,
+    "scene_id": "0202116",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202116.json.gz",
+    "view": 3,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202120004,
+    "scene_id": "0202120",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202120.json.gz",
+    "view": 3,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202123007,
+    "scene_id": "0202123",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202123.json.gz",
+    "view": 6,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202124003,
+    "scene_id": "0202124",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202124.json.gz",
+    "view": 2,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202127002,
+    "scene_id": "0202127",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202127.json.gz",
+    "view": 1,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202129005,
+    "scene_id": "0202129",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202129.json.gz",
+    "view": 4,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202130003,
+    "scene_id": "0202130",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202130.json.gz",
+    "view": 2,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202132007,
+    "scene_id": "0202132",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202132.json.gz",
+    "view": 6,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202134007,
+    "scene_id": "0202134",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202134.json.gz",
+    "view": 6,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202136003,
+    "scene_id": "0202136",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202136.json.gz",
+    "view": 2,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202137002,
+    "scene_id": "0202137",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202137.json.gz",
+    "view": 1,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202140004,
+    "scene_id": "0202140",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202140.json.gz",
+    "view": 3,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202141004,
+    "scene_id": "0202141",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202141.json.gz",
+    "view": 3,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202142007,
+    "scene_id": "0202142",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202142.json.gz",
+    "view": 6,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202144007,
+    "scene_id": "0202144",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202144.json.gz",
+    "view": 6,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202153007,
+    "scene_id": "0202153",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202153.json.gz",
+    "view": 6,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202160005,
+    "scene_id": "0202160",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202160.json.gz",
+    "view": 4,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202164002,
+    "scene_id": "0202164",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202164.json.gz",
+    "view": 1,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202165005,
+    "scene_id": "0202165",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202165.json.gz",
+    "view": 4,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202166002,
+    "scene_id": "0202166",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202166.json.gz",
+    "view": 1,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202167001,
+    "scene_id": "0202167",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202167.json.gz",
+    "view": 0,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202168008,
+    "scene_id": "0202168",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202168.json.gz",
+    "view": 7,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202172007,
+    "scene_id": "0202172",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202172.json.gz",
+    "view": 6,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202175005,
+    "scene_id": "0202175",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202175.json.gz",
+    "view": 4,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202177004,
+    "scene_id": "0202177",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202177.json.gz",
+    "view": 3,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202183001,
+    "scene_id": "0202183",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202183.json.gz",
+    "view": 0,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202184004,
+    "scene_id": "0202184",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202184.json.gz",
+    "view": 3,
+    "composition": "single_model",
+    "density": "low"
+  },
+  {
+    "image_id": 202191003,
+    "scene_id": "0202191",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202191.json.gz",
+    "view": 2,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202192001,
+    "scene_id": "0202192",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202192.json.gz",
+    "view": 0,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202195001,
+    "scene_id": "0202195",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202195.json.gz",
+    "view": 0,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202198002,
+    "scene_id": "0202198",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202198.json.gz",
+    "view": 1,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202201006,
+    "scene_id": "0202201",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202201.json.gz",
+    "view": 5,
+    "composition": "single_model",
+    "density": "high"
+  },
+  {
+    "image_id": 202203008,
+    "scene_id": "0202203",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202203.json.gz",
+    "view": 7,
+    "composition": "single_model",
+    "density": "medium"
+  },
+  {
+    "image_id": 202205004,
+    "scene_id": "0202205",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202205.json.gz",
+    "view": 3,
+    "composition": "same_class_mixed",
+    "density": "low"
+  },
+  {
+    "image_id": 202208001,
+    "scene_id": "0202208",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202208.json.gz",
+    "view": 0,
+    "composition": "same_class_mixed",
+    "density": "low"
+  },
+  {
+    "image_id": 202210007,
+    "scene_id": "0202210",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202210.json.gz",
+    "view": 6,
+    "composition": "same_class_mixed",
+    "density": "high"
+  },
+  {
+    "image_id": 202220008,
+    "scene_id": "0202220",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202220.json.gz",
+    "view": 7,
+    "composition": "same_class_mixed",
+    "density": "low"
+  },
+  {
+    "image_id": 202228007,
+    "scene_id": "0202228",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202228.json.gz",
+    "view": 6,
+    "composition": "same_class_mixed",
+    "density": "high"
+  },
+  {
+    "image_id": 202230006,
+    "scene_id": "0202230",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202230.json.gz",
+    "view": 5,
+    "composition": "same_class_mixed",
+    "density": "medium"
+  },
+  {
+    "image_id": 202232008,
+    "scene_id": "0202232",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202232.json.gz",
+    "view": 7,
+    "composition": "same_class_mixed",
+    "density": "low"
+  },
+  {
+    "image_id": 202246004,
+    "scene_id": "0202246",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202246.json.gz",
+    "view": 3,
+    "composition": "same_class_mixed",
+    "density": "high"
+  },
+  {
+    "image_id": 202247006,
+    "scene_id": "0202247",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202247.json.gz",
+    "view": 5,
+    "composition": "same_class_mixed",
+    "density": "low"
+  },
+  {
+    "image_id": 202251008,
+    "scene_id": "0202251",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202251.json.gz",
+    "view": 7,
+    "composition": "same_class_mixed",
+    "density": "medium"
+  },
+  {
+    "image_id": 202252002,
+    "scene_id": "0202252",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202252.json.gz",
+    "view": 1,
+    "composition": "same_class_mixed",
+    "density": "high"
+  },
+  {
+    "image_id": 202253007,
+    "scene_id": "0202253",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202253.json.gz",
+    "view": 6,
+    "composition": "same_class_mixed",
+    "density": "low"
+  },
+  {
+    "image_id": 202254003,
+    "scene_id": "0202254",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202254.json.gz",
+    "view": 2,
+    "composition": "same_class_mixed",
+    "density": "medium"
+  },
+  {
+    "image_id": 202262007,
+    "scene_id": "0202262",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202262.json.gz",
+    "view": 6,
+    "composition": "same_class_mixed",
+    "density": "low"
+  },
+  {
+    "image_id": 202263003,
+    "scene_id": "0202263",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202263.json.gz",
+    "view": 2,
+    "composition": "same_class_mixed",
+    "density": "medium"
+  },
+  {
+    "image_id": 202266003,
+    "scene_id": "0202266",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202266.json.gz",
+    "view": 2,
+    "composition": "same_class_mixed",
+    "density": "medium"
+  },
+  {
+    "image_id": 202270003,
+    "scene_id": "0202270",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202270.json.gz",
+    "view": 2,
+    "composition": "same_class_mixed",
+    "density": "high"
+  },
+  {
+    "image_id": 202271006,
+    "scene_id": "0202271",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202271.json.gz",
+    "view": 5,
+    "composition": "same_class_mixed",
+    "density": "low"
+  },
+  {
+    "image_id": 202275003,
+    "scene_id": "0202275",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202275.json.gz",
+    "view": 2,
+    "composition": "cross_class_mixed",
+    "density": "low"
+  },
+  {
+    "image_id": 202277006,
+    "scene_id": "0202277",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202277.json.gz",
+    "view": 5,
+    "composition": "cross_class_mixed",
+    "density": "high"
+  },
+  {
+    "image_id": 202279001,
+    "scene_id": "0202279",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202279.json.gz",
+    "view": 0,
+    "composition": "cross_class_mixed",
+    "density": "medium"
+  },
+  {
+    "image_id": 202281002,
+    "scene_id": "0202281",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202281.json.gz",
+    "view": 1,
+    "composition": "cross_class_mixed",
+    "density": "low"
+  },
+  {
+    "image_id": 202283004,
+    "scene_id": "0202283",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202283.json.gz",
+    "view": 3,
+    "composition": "cross_class_mixed",
+    "density": "high"
+  },
+  {
+    "image_id": 202294007,
+    "scene_id": "0202294",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202294.json.gz",
+    "view": 6,
+    "composition": "cross_class_mixed",
+    "density": "medium"
+  },
+  {
+    "image_id": 202299006,
+    "scene_id": "0202299",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202299.json.gz",
+    "view": 5,
+    "composition": "cross_class_mixed",
+    "density": "low"
+  },
+  {
+    "image_id": 202303002,
+    "scene_id": "0202303",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202303.json.gz",
+    "view": 1,
+    "composition": "cross_class_mixed",
+    "density": "medium"
+  },
+  {
+    "image_id": 202307002,
+    "scene_id": "0202307",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202307.json.gz",
+    "view": 1,
+    "composition": "cross_class_mixed",
+    "density": "high"
+  },
+  {
+    "image_id": 202308003,
+    "scene_id": "0202308",
+    "source": "/private/rgzndzy/blender/annotations/val/coco_0202308.json.gz",
+    "view": 2,
+    "composition": "cross_class_mixed",
+    "density": "low"
+  }
+]

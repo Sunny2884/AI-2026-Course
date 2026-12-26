@@ -1,0 +1,47 @@
+{
+  "score_threshold": 0.25,
+  "iou_threshold": 0.5,
+  "matching": "score-ordered one-to-one; non-crowd GT",
+  "results": {
+    "T0": {
+      "GT": 3743,
+      "predictions": 4280,
+      "TP50": 3460,
+      "FP50": 820,
+      "FN50": 283,
+      "TP75": 3006
+    },
+    "T1": {
+      "GT": 3743,
+      "predictions": 4253,
+      "TP50": 3118,
+      "FP50": 1135,
+      "FN50": 625,
+      "TP75": 2428
+    },
+    "T2": {
+      "GT": 3743,
+      "predictions": 4320,
+      "TP50": 3402,
+      "FP50": 918,
+      "FN50": 341,
+      "TP75": 2984
+    },
+    "T3": {
+      "GT": 3743,
+      "predictions": 3912,
+      "TP50": 3131,
+      "FP50": 781,
+      "FN50": 612,
+      "TP75": 2732
+    },
+    "T4": {
+      "GT": 3743,
+      "predictions": 6041,
+      "TP50": 3151,
+      "FP50": 2890,
+      "FN50": 592,
+      "TP75": 2840
+    }
+  }
+}

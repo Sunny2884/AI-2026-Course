@@ -1,0 +1,6 @@
+{
+  "report_source_sha256": "b70efed82aa7c054af1dd025f2824ffd5bffca0877196387eda2d8a1fdebc54e",
+  "case_count": 8,
+  "score_threshold": 0.25,
+  "matching_selfcheck": "passed"
+}

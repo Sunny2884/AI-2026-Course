@@ -1,0 +1,74 @@
+# Data files and directories common in repo root
+datasets/
+data/
+weights/
+runs/
+logs/
+*.h5
+*.log
+results/
+temp/
+test/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# VS Studio Code
+.vscode
+
+# PyCharm
+.idea/
+
+# Dropbox
+.dropbox.attr
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# dotenv
+.env
+
+# virtualenv
+.venv
+venv/
+ENV/
+
+# Generated course inference output and external large checkpoints
+*.pth
+!maskdino/artifacts/edge_weights.pth
+!maskdino/artifacts/parent_ordinal_weights.pth
+!maskdino/artifacts/soft_quality_weights.pth
+maskdino/outputs/
+maskdino/blender/
+maskdino/MaskDINO/
+maskdino/geometry_stats.json
+maskdino/images.json
+submission.csv
