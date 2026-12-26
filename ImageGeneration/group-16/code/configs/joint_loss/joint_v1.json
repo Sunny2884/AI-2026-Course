@@ -1,0 +1,12 @@
+{
+  "attr_weight": 1.0,
+  "identity_weight": 2.0,
+  "background_weight": 10.0,
+  "perceptual_weight": 0.5,
+  "texture_weight": 0.05,
+  "identity_margin": 0.30,
+  "guidance_strength": 0.10,
+  "max_grad_rms": 0.10,
+  "start_fraction": 0.30,
+  "ramp_fraction": 0.10
+}
