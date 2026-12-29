@@ -14,12 +14,27 @@
 
 数据协议中，VT 比较画面与文本，VA 比较画面与音频；M1 为视觉标签，M2 为另一模态标签，M12 为整体标签。后期整体情绪采用正负二分类，独立模态保留中性类别。
 
+## 北航云盘补充材料
+
+从**北航云盘**下载 `第10组-大模型后训练-补.zip`。外层压缩包包含 Demo 视频、PPT、Word 报告和 `复现说明.md`。运行实验时，再解压其中的 `第10组-大模型后训练code.zip`，进入同名源码目录。
+
+下表路径均相对于源码目录。随包权重已放在对应位置，每份包含 `adapter_config.json` 和 `adapter_model.safetensors`。前四行的方案编号与推理脚本的 `STAGES` 一致。[查看 STAGES](code/scripts/eval/test_submissions.py)
+
+| 方案 | 权重目录 | 用途与获取方式 |
+| --- | --- | --- |
+| `01_teacher_sft800` | `outputs/distill_omni_v3/candidate_adapters/teacher_800/` | 附加实验，复测蒸馏 SFT 的独立结果时选用。权重保存在组内环境。 |
+| `02_control_sft800` | `outputs/distill_omni_v3/candidate_adapters/control_800/` | 附加实验，复测对照 SFT 的独立结果时选用。权重保存在组内环境。 |
+| `03_v4` | `outputs/vision_omni_v4_joint/candidate_adapters/vision_frozen_language_800/` | 随包提供。用于最终单模型和 Demo，也是多模型方案的视觉分支。 |
+| `04_v4_v7` | `outputs/va_conflict_v7/train/` | 随包提供。音频冲突专项 adapter，与 `03_v4` 的权重组合，用于最终多模型和 Demo 的 VA 判断。 |
+| SFT800 | `outputs/independent_omni_v2/selected_sft_adapter/` | 随包提供。用于 SFT 评估，也是 GRPO、对照 SFT 和蒸馏 SFT 的起始权重。 |
+
+**蒸馏材料为可选项。** 重新构建对照 SFT 和蒸馏 SFT 的训练数据时，需从组内获取 `sft_labels_binary_filtered.jsonl` 与 `sft_evidence_filtered.jsonl`，放入 `Dataset/codex_train_annotation_v1/distillation/`。使用随包权重复现最终测试结果或运行 Demo 时，可跳过这一步。
+
 ## 环境与准备
 
-实验环境为 Python 3.12、PyTorch 2.8.0、Transformers 4.57.1、PEFT 0.18.1、TRL 0.24.0、Gradio 5.50.0，训练使用 A100 80GB。以下首先从课程仓库根目录进入本组代码目录：
+实验环境为 Python 3.12、PyTorch 2.8.0、Transformers 4.57.1、PEFT 0.18.1、TRL 0.24.0、Gradio 5.50.0，训练使用 A100 80GB。以下命令在源码目录执行。使用北航云盘补充包时，进入解压得到的 `第10组-大模型后训练code/`。使用课程仓库中的代码时，进入 `PostTraining/group-10/code/`。
 
 ```bash
-cd PostTraining/group-10/code
 uv venv --python 3.12
 source .venv/bin/activate
 
@@ -32,12 +47,12 @@ export OMNI_MODEL_PATH="$PWD/models/Qwen2.5-Omni-7B"
 python tools/configure_local.py --model models/Qwen2.5-Omni-7B
 ```
 
-之后的命令均在 `code/` 下执行。每次重新打开终端运行推理时，先激活环境并设置 `OMNI_MODEL_PATH`。
+之后的命令均在同一源码目录下执行。每次重新打开终端运行推理时，先激活环境并设置 `OMNI_MODEL_PATH`。路径配置工具会从 `artifacts/inference/` 安装已保存的门限和权重校验信息。
 
 将课程提供的数据放在以下目录：
 
 ```text
-code/Dataset/
+Dataset/
 ├── train.jsonl
 ├── val.jsonl
 ├── test_release.jsonl
@@ -45,7 +60,7 @@ code/Dataset/
 └── videos/
 ```
 
-训练配置采用继续 LoRA 微调流程，需要准备配置所指向的起始 adapter；蒸馏实验还使用课程内部整理的 `Dataset/codex_train_annotation_v1/` 材料。数据、补充标注和模型权重保存在本地。仅运行原始基线时，需要基座模型和课程数据。
+训练配置采用继续 LoRA 微调流程，起始权重按上表及对应训练配置准备。运行原始基线需要公开基座模型和课程数据。
 
 ## 运行方法
 
@@ -75,9 +90,19 @@ CUDA_VISIBLE_DEVICES=0 python -m scripts.train.grpo   --adapter outputs/independ
 
 蒸馏、对照和专项训练的入口、配置与评估方法见 [详细使用说明](code/README.md) 及 `code/configs/sft/`。奖励函数位于 `code/scripts/train/rewards.py`，训练循环位于 `code/scripts/train/grpo.py`。
 
+### 最终测试集推理
+
+在**北航云盘包解压出的源码目录**运行以下命令。该版本的 `--final-only` 选项依次运行 `03_v4` 和 `04_v4_v7`，使用随包的两份推理权重。将 `CUDA_VISIBLE_DEVICES` 设为可用的 GPU 编号，使用新的结果目录。
+
+```bash
+CUDA_VISIBLE_DEVICES=0 python -m scripts.eval.test_submissions --final-only --output-root outputs/final_reproduction
+```
+
+预测与 `submission.csv` 分别写入 `outputs/final_reproduction/03_v4/` 和 `outputs/final_reproduction/04_v4_v7/`。
+
 ### 交互式 Demo
 
-准备选定权重后启动：
+完成上面的模型与路径配置后启动。使用内置验证集示例时需准备 `Dataset/val.jsonl` 和对应视频。
 
 ```bash
 CUDA_VISIBLE_DEVICES=0 python -m scripts.demo.app --port 7860
@@ -85,7 +110,7 @@ CUDA_VISIBLE_DEVICES=0 python -m scripts.demo.app --port 7860
 
 浏览器访问 `http://127.0.0.1:7860`，上传视频或选择本地验证集示例，比较原始与后训练模型；出现澄清问题后填写回答并更新判断。支持单模型与多模型方案切换。
 
-选定权重目录见 `code/scripts/eval/test_submissions.py` 中的 `STAGES`；已保存的门限和权重 SHA256 位于 `code/artifacts/inference/`，由配置工具安装到对应输出目录。新训练权重应重新在验证集评估并生成匹配的门限配置。
+单模型 Demo 加载 `03_v4` 的权重，多模型 Demo 在 VA 判断时另加载 `04_v4_v7` 的音频专项权重。新训练权重应重新在验证集评估并生成匹配的门限配置。
 
 ## 结果展示
 
@@ -136,4 +161,4 @@ group-10/
     └── results/
 ```
 
-本次提交包含源代码、配置、汇总统计图和运行说明。课程视频、样本级标注、私人报告、运行缓存、环境及模型权重保存在本地，组内 `.gitignore` 对应排除这些文件。汇总结果可直接在 GitHub 查看。
+GitHub 提供源代码、配置、汇总统计图和运行说明。复核所需的权重和演示材料见北航云盘补充包，课程数据通过课程渠道获取。
