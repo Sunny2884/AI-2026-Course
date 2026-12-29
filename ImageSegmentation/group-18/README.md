@@ -36,16 +36,29 @@ python maskdino/apply_torch_compat.py ../MaskDINO
 
 编译说明见 [MaskDINO](https://github.com/IDEA-Research/MaskDINO/blob/3831d8514a3728535ace8d4ecc7d28044c42dd14/INSTALL.md) 和 [Detectron2](https://github.com/facebookresearch/detectron2/blob/247691a1c292654867deb35cabb27f18d75a1363/INSTALL.md)。
 
-从课程数据包获取数据和模板，并向组内获取主模型、初始化断点和几何统计。主模型及初始化断点的校验值见 [MaskDINO 详细说明](code/maskdino/README.md#环境和权重)。
+### 下载模型和几何统计
 
-| 输入 | 内容 |
+[北航云盘下载 MaskDINO-soft_quality](https://bhpan.buaa.edu.cn/link/AA799266A7AA1243168DD4CED988C1AB12)（有效期至 2027 年 1 月 28 日 18:13，北京时间）。将文件夹保存在仓库外，保留以下文件名。示例命令假设四个文件直接位于 `/path/to/MaskDINO-soft_quality/` 下。
+
+| 文件名 | 用途 |
 | --- | --- |
-| 课程 RGB-D 数据 | RGB 图、深度图及相机信息。验证集标注位于数据根目录的 `annotations/val/*.json.gz` |
-| 外部权重目录 | `crop.pth`（交付的 `step_1500.pth`）、`official_instance_r50.pth`、`rgb_init.pth` |
-| 几何归一化统计 | 训练集生成的 `geometry_stats.json` |
-| 测试输入 | 图像与相机元数据 JSON（不含 `annotations`）及课程提交模板 CSV |
+| `crop.pth` | 最终模型（训练时的 `step_1500.pth`），全图和四个裁剪视野共用 |
+| `official_instance_r50.pth` | 初始化 MaskDINO |
+| `rgb_init.pth` | 加载 RGB 参数，随后接入几何分支 |
+| `geometry_stats.json` | 使用训练集统计量归一化深度几何特征 |
 
-仓库内的 [artifacts](code/maskdino/artifacts/) 包含 3 个小型后处理权重，合计约 72 KiB。最终提交 CSV 随结果包提供。
+`CCC_WEIGHTS` 指向上述目录，`CCC_GEOMETRY_STATS` 指向其中的 JSON 文件。下载后可按 [SHA-256 校验步骤](code/maskdino/README.md#环境和权重) 核对。三个后处理权重已随代码放在 [artifacts/](code/maskdino/artifacts/)，无需另行下载。
+
+### 两图检查和完整验证
+
+两种运行都要加载云盘中的四个文件和仓库中的三个后处理权重。请从课程数据包准备验证集，将 `CCC_DATA_ROOT` 指向含有 `annotations/`、`rgb/` 和 `depth/` 的 `blender/` 目录。
+
+| 运行方式 | 验证集输入 | 用途 |
+| --- | --- | --- |
+| 两图检查（`--split val --limit 2`） | `annotations/val/*.json.gz` 中的标注和相机内参，以及索引前两张图对应的 RGB 图和深度图 | 检查环境、模型加载和推理流程 |
+| 完整验证（`--split val`） | 同一套标注和相机内参，以及全部 2,584 对 RGB 图和深度图 | 计算完整验证集指标 |
+
+程序先扫描标注分片，再按 `--limit` 截取图像。建议两种运行都保留完整的 `annotations/val/`。验证无需测试集元数据或 CSV 模板。
 
 ## 运行
 
@@ -54,17 +67,26 @@ python maskdino/apply_torch_compat.py ../MaskDINO
 ```bash
 export CCC_MASKDINO_SRC="$(cd ../MaskDINO && pwd)"
 export CCC_DATA_ROOT=/path/to/course/blender
-export CCC_WEIGHTS=/path/to/external_weights
-export CCC_GEOMETRY_STATS=/path/to/geometry_stats.json
-export CCC_IMAGE_METADATA=/path/to/test_images_only.json
+export CCC_WEIGHTS=/path/to/MaskDINO-soft_quality
+export CCC_GEOMETRY_STATS="$CCC_WEIGHTS/geometry_stats.json"
+```
 
-# 两张验证图，检查环境和推理流程
+先运行两图检查。确认 `maskdino/outputs/check/result.json` 中的 `status` 为 `completed`、`images` 为 `2`。
+
+```bash
 CUDA_VISIBLE_DEVICES=0 python maskdino/infer.py --split val --limit 2 --output maskdino/outputs/check
+```
 
-# 完整验证
+完整验证使用同一组环境变量和独立的输出目录。
+
+```bash
 CUDA_VISIBLE_DEVICES=0 python maskdino/infer.py --split val --output maskdino/outputs/validation
+```
 
-# 测试集推理并导出提交文件
+如需导出测试集预测，请另行准备不含 `annotations` 的测试图像与相机元数据 JSON，以及课程提交模板 CSV。最终提交 CSV 随结果包提供。
+
+```bash
+export CCC_IMAGE_METADATA=/path/to/test_images_only.json
 CUDA_VISIBLE_DEVICES=0 python maskdino/infer.py --split test \
   --template /path/to/submission_template.csv --output maskdino/outputs/submission
 ```

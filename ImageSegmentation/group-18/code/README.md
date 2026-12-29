@@ -28,16 +28,11 @@ python maskdino/apply_torch_compat.py ../MaskDINO
 
 编译说明见 [MaskDINO](https://github.com/IDEA-Research/MaskDINO/blob/3831d8514a3728535ace8d4ecc7d28044c42dd14/INSTALL.md) 和 [Detectron2](https://github.com/facebookresearch/detectron2/blob/247691a1c292654867deb35cabb27f18d75a1363/INSTALL.md)。
 
-从课程数据包获取数据和模板，并向组内获取主模型、初始化断点和几何统计。主模型及初始化断点的校验值见 [MaskDINO 详细说明](maskdino/README.md#环境和权重)。
+### 准备验证文件
 
-| 输入 | 内容 |
-| --- | --- |
-| 课程 RGB-D 数据 | RGB 图、深度图及相机信息。验证集标注位于数据根目录的 `annotations/val/*.json.gz` |
-| 外部权重目录 | `crop.pth`（交付的 `step_1500.pth`）、`official_instance_r50.pth`、`rgb_init.pth` |
-| 几何归一化统计 | 训练集生成的 `geometry_stats.json` |
-| 测试输入 | 图像与相机元数据 JSON（不含 `annotations`）及课程提交模板 CSV |
+[北航云盘下载 MaskDINO-soft_quality](https://bhpan.buaa.edu.cn/link/AA799266A7AA1243168DD4CED988C1AB12)（有效期至 2027 年 1 月 28 日 18:13，北京时间）。将 `crop.pth`、`official_instance_r50.pth`、`rgb_init.pth` 和 `geometry_stats.json` 放在仓库外的同一目录，按 [SHA-256 校验步骤](maskdino/README.md#环境和权重) 核对。三个后处理权重由 [artifacts/](maskdino/artifacts/) 提供。
 
-仓库内的 [artifacts](maskdino/artifacts/) 包含 3 个小型后处理权重，合计约 72 KiB。最终提交 CSV 随结果包提供。
+两图检查和完整验证都使用上述文件及课程数据包的 `blender/annotations/val/*.json.gz`（含相机内参）。两图检查只读取索引前两张图对应的 RGB 图和深度图，完整验证读取全部 2,584 对图像。详见[验证集准备说明](../README.md#两图检查和完整验证)。
 
 ## 运行
 
@@ -46,17 +41,26 @@ python maskdino/apply_torch_compat.py ../MaskDINO
 ```bash
 export CCC_MASKDINO_SRC="$(cd ../MaskDINO && pwd)"
 export CCC_DATA_ROOT=/path/to/course/blender
-export CCC_WEIGHTS=/path/to/external_weights
-export CCC_GEOMETRY_STATS=/path/to/geometry_stats.json
-export CCC_IMAGE_METADATA=/path/to/test_images_only.json
+export CCC_WEIGHTS=/path/to/MaskDINO-soft_quality
+export CCC_GEOMETRY_STATS="$CCC_WEIGHTS/geometry_stats.json"
+```
 
-# 两张验证图，检查环境和推理流程
+先运行两图检查。确认 `maskdino/outputs/check/result.json` 中的 `status` 为 `completed`、`images` 为 `2`。
+
+```bash
 CUDA_VISIBLE_DEVICES=0 python maskdino/infer.py --split val --limit 2 --output maskdino/outputs/check
+```
 
-# 完整验证
+完整验证使用同一组环境变量和独立的输出目录。
+
+```bash
 CUDA_VISIBLE_DEVICES=0 python maskdino/infer.py --split val --output maskdino/outputs/validation
+```
 
-# 测试集推理并导出提交文件
+如需导出测试集预测，请另行准备不含 `annotations` 的测试图像与相机元数据 JSON，以及课程提交模板 CSV。最终提交 CSV 随结果包提供。
+
+```bash
+export CCC_IMAGE_METADATA=/path/to/test_images_only.json
 CUDA_VISIBLE_DEVICES=0 python maskdino/infer.py --split test \
   --template /path/to/submission_template.csv --output maskdino/outputs/submission
 ```
