@@ -29,15 +29,24 @@ Python3.10、PyTorch2.6.0+CUDA12.4、TorchVision0.21.0，其余依赖见 `requir
 | `parent_ordinal_weights.pth` | `d433f356a495e46c51d33f6785d437237515e2a4e2133a6a062d0f6c09136680` |
 | `soft_quality_weights.pth` | `dfa7ee8309a4b6a4528b3dc7730cbededd6370ec9b67fadbb04f124f8a9ce813` |
 
-大型权重、课程数据和CSV单独交付，不纳入Git。主断点 `step_1500.pth` 在外部权重目录命名为 `crop.pth`。当前模型构建复用原训练初始化流程，还需要两个初始化文件，随后被最终checkpoint严格覆盖：
+[北航云盘下载 MaskDINO-soft_quality](https://bhpan.buaa.edu.cn/link/AA799266A7AA1243168DD4CED988C1AB12)（有效期至 2027 年 1 月 28 日 18:13，北京时间）。将四个文件保存在仓库外的同一目录。模型先依次加载 `official_instance_r50.pth` 和 `rgb_init.pth`，安装几何分支后再加载最终模型 `crop.pth`（原名 `step_1500.pth`）。`geometry_stats.json` 提供训练集的几何归一化参数。
 
 | 外部文件名 | SHA-256 |
 |---|---|
 | `crop.pth` | `472463ef32044a3525417bcfe4c5ff162af424aa6e704609799bde1242ec88de` |
 | `official_instance_r50.pth` | `8c9df523ea5e53048b7b34af811d565917017009e1d22e3d9010cc00044d7d67` |
 | `rgb_init.pth` | `4ab4d45d64b6400f0c52c16a3d2fe4c8e1b3c10f6b69dbc3a8f19dc7635fc2cd` |
+| `geometry_stats.json` | `1d48ed1be50f9c7b7a3994f2732df6347ac15f1acbcdf2f26d9fcab3743b36d7` |
 
-另需原TRAIN几何归一化统计 `geometry_stats.json`、RGB-D数据和相机元数据。测试元数据JSON只接受 `images/categories/info/licenses`，不能含 `annotations`。每张图需有 `id/file_name/height/width/depth_file_name/depth_scale_m/depth_invalid_code/depth_semantics/camera.K`，图像路径相对数据根目录。
+在 Linux 下执行以下命令，将四行输出与上表逐项比对。几何统计的 SHA-256 取自 `crop.pth` 的训练记录。
+
+```bash
+(cd /path/to/MaskDINO-soft_quality && sha256sum crop.pth official_instance_r50.pth rgb_init.pth geometry_stats.json)
+```
+
+两图检查和完整验证都需要上述四个文件、`artifacts/` 中的三个权重和课程验证集标注（含相机内参）。两图检查使用索引前两对 RGB 图和深度图，完整验证使用全部 2,584 对图像。详见[验证集准备说明](../../README.md#两图检查和完整验证)。
+
+仅测试集导出需要额外的图像元数据和 CSV 模板。测试元数据JSON只接受 `images/categories/info/licenses`，不能含 `annotations`。每张图需有 `id/file_name/height/width/depth_file_name/depth_scale_m/depth_invalid_code/depth_semantics/camera.K`，图像路径相对数据根目录。
 
 ## 运行
 
@@ -47,19 +56,25 @@ Python3.10、PyTorch2.6.0+CUDA12.4、TorchVision0.21.0，其余依赖见 `requir
 cd maskdino
 export CCC_MASKDINO_SRC=/path/to/MaskDINO
 export CCC_DATA_ROOT=/path/to/blender
-export CCC_WEIGHTS=/path/to/external_weights
-export CCC_GEOMETRY_STATS=/path/to/geometry_stats.json
-export CCC_IMAGE_METADATA=/path/to/image_only_metadata.json
+export CCC_WEIGHTS=/path/to/MaskDINO-soft_quality
+export CCC_GEOMETRY_STATS="$CCC_WEIGHTS/geometry_stats.json"
 export CCC_WORKDIR=/path/to/new_outputs
 # 如需额外依赖路径可设CCC_EXTRA_PYTHONPATH，分隔符同PYTHONPATH。
 
 # 两图工程检查；需要一张空闲、约24GB的CUDA显卡
 CUDA_VISIBLE_DEVICES=0 python infer.py --split val --limit 2 --output ./outputs/check
+```
 
-# 完整验证；validation.json中segm指标量纲为0–100
+完整验证的 `validation.json` 中，`segm` 指标采用 0–100 量纲。
+
+```bash
 CUDA_VISIBLE_DEVICES=0 python infer.py --split val --output ./outputs/validation
+```
 
-# 测试入口不读取测试标注、不计算测试AP，按模板ID顺序导出
+测试入口按模板 ID 顺序导出预测，不读取测试标注或计算测试 AP。
+
+```bash
+export CCC_IMAGE_METADATA=/path/to/image_only_metadata.json
 CUDA_VISIBLE_DEVICES=0 python infer.py --split test \
   --template /path/to/submission_template.csv --output ./outputs/submission
 ```
