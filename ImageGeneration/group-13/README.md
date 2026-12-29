@@ -2,7 +2,7 @@
 
 **题目：** 基于身份感知的扩散人脸匿名化：LoRA 适配与几何/语义掩码权衡
 
-本组提交包含最终复现代码、详细运行说明、数据集说明、最终报告 PDF 和 Kaggle 提交结果展示。真实人脸数据、预训练权重和生成结果不随仓库提交。
+本组提交包含最终复现代码、详细运行说明、数据集说明、最终报告 PDF 和 Kaggle 提交结果展示。GitHub 仓库不提交真实人脸数据、模型权重和生成结果；复现主要结果所需的项目权重通过北航云盘发布，公开预训练模型按来源准备。
 
 ## 目录结构
 
@@ -12,6 +12,7 @@ ImageGeneration/group-13/
 ├── .gitignore                        本组忽略规则
 ├── code/                             项目源代码与配置
 │   ├── README.md                     详细复现说明
+│   ├── WEIGHTS.md                    权重获取、原文件名、放置路径与最终语义模型说明
 │   ├── DATASET.md                    数据集、X′ 格式与字段说明
 │   ├── THIRD_PARTY_NOTICES.md        第三方源码与资产说明
 │   ├── src/                          模型、掩码、损失、评估、管线
@@ -52,13 +53,41 @@ ImageGeneration/group-13/
 - 详细指标定义与报告表格见 `code/README.md` 和最终报告。
 - Kaggle 提交由最终语义模型（LoRA scale=0.6）生成；LoRA=0 未提交 Kaggle。
 
+### 结果样例
+
+![人脸匿名化结果样例：原图、Localized-simple、LoRA=0、Final semantic LoRA0.6](report/result_samples.png)
+
+三行样例从左到右依次为：原图、Localized-simple、LoRA=0、最终语义模型（LoRA scale=0.6）。更多结果与失败案例见最终报告。
+
 ## 数据集说明
 
 - FFHQ 的 20,000 张图像子集，按 16,000/2,000/2,000 划分为训练/验证/测试集。
 - 测试集 2,000 个 ID 及路径映射见 `code/face_dataset_test.csv`。
 - 几何掩码：面部轮廓凸包/5 点椭圆 + 膨胀；语义掩码：FaceParseNet50 的 19 类结果，可编辑类别为 `[1,2,3,4,5,6,7,10,11,12]`，排除类别 3（眼镜）并做 7×7 膨胀。
 - X′：8 候选 × 30 步 DDIM，排除候选 0，筛选后做 40 次像素级匿名精修；文件命名和 `manifest.csv` 字段见 `code/DATASET.md`。
-- **数据、权重和 X′ 中间结果不随本提交分发**；请从原课程数据源获取数据，并按 `code/README.md` 准备目录和权重。
+- **数据不随仓库提交**；请从原课程数据源获取数据。项目权重通过北航云盘发布，公开预训练模型已有来源说明。
+
+## 权重获取
+
+复现主要结果所需的初始化 LoRA、几何最终 LoRA、语义最终 LoRA、非身份均值及 `*_meta.json` 已整理为北航云盘权重包，可直接下载：
+
+**北航云盘链接：** [13组图像生成权重包](https://bhpan.buaa.edu.cn/link/AA7404FBD340D7407DB43EE37599BA9458)  
+**文件夹名：** `13组图像生成权重包`  
+**有效期限：** 永久有效
+
+权重包内保留原始文件名，下载后按 `code/WEIGHTS.md` 的放置路径放入 `code/`（原实验部署目录 `/home/chy/face_anon`）。关键文件：
+
+| 原文件名 | 放置路径（相对 `code/`） | 作用 |
+|---|---|---|
+| `lora_g_arc1000_v7.pt` | `models/lora_g_arc1000_v7.pt` | 几何/语义训练共用的初始化 LoRA |
+| `lora_g_full16k_v7.pt` | `models/lora_g_full16k_v7.pt` | 几何掩码最终 LoRA |
+| `e_mean_full16k_v7.pt` | `models/e_mean_full16k_v7.pt` | 几何/语义评估使用的非身份均值 |
+| `lora_g_full16k_semantic_v1.pt` | `semantic_v1/models/lora_g_full16k_semantic_v1.pt` | **课程报告与 Kaggle 提交使用的最终语义模型** |
+| `e_mean_semantic_v1.pt` | `semantic_v1/models/e_mean_semantic_v1.pt` | 语义训练产出的非身份均值 |
+
+**最终语义模型权重明确为：** `semantic_v1/models/lora_g_full16k_semantic_v1.pt`（LoRA scale=0.6）；语义评估默认使用 `models/e_mean_full16k_v7.pt`。
+
+完整的原文件名、放置路径、大小、SHA256 和公开预训练模型来源见 `code/WEIGHTS.md`；本地完整提交材料中已保留全部模型缓存，不依赖手工从旧工程复制。
 
 ## 环境要求
 
@@ -70,7 +99,7 @@ ImageGeneration/group-13/
 
 ## 安装与运行命令
 
-> 原实验脚本按服务器路径 `/home/chy/face_anon` 编写。复现时请把 `code/` 内容放到该路径，或修改脚本中的项目根路径。权重和数据的放置约定见 `code/README.md`。以下命令在 `group-13/code/`（部署后为 `/home/chy/face_anon`）中执行。
+> 原实验脚本按服务器路径 `/home/chy/face_anon` 编写。复现时请把 `code/` 内容放到该路径，或修改脚本中的项目根路径。权重和数据的放置约定见 `code/WEIGHTS.md` 与 `code/README.md`。以下命令在 `group-13/code/`（部署后为 `/home/chy/face_anon`）中执行。
 
 ```bash
 # 1) 环境
@@ -125,4 +154,4 @@ python scripts/make_submission.py \
 - Localized-simple 是简化基线，不等同于官方 Localized 权重与自适应属性引导实现。
 - 几何版本与语义版本的训练卡数、步数和 X′ 构建配置不同，不是严格的控制变量实验。
 - 验证集仅 20 张，checkpoint 选择存在不确定性。
-- 未包含数据、模型权重和生成结果；仅包含复现代码与结果报告。
+- GitHub 仓库不包含数据、模型权重和生成结果；权重通过北航云盘发布，本地完整提交材料中已保留全部模型缓存。

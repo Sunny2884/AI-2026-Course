@@ -1,8 +1,8 @@
 # 身份感知扩散人脸匿名化：复现代码包
 
-本目录是课程实验“基于身份感知的扩散人脸匿名化：LoRA适配与几何/语义掩码权衡”的**最终复现代码**。每个流程只保留最终使用的一版脚本；不包含旧版本、备份、PPT、报告、日志、模型权重、数据集和中间生成结果。
+本目录是课程实验“基于身份感知的扩散人脸匿名化：LoRA适配与几何/语义掩码权衡”的**最终复现代码**。每个流程只保留最终使用的一版脚本；GitHub 仓库不包含旧版本、备份、PPT、报告、日志、模型权重、数据集和中间生成结果。权重获取与最终语义模型说明见 **[WEIGHTS.md](WEIGHTS.md)**；项目权重已上传北航云盘：[13组图像生成权重包](https://bhpan.buaa.edu.cn/link/AA7404FBD340D7407DB43EE37599BA9458)（文件夹名 `13组图像生成权重包`，永久有效）。本地完整提交材料中已保留全部模型缓存。
 
-> 数据集、目录、字段格式和重新生成步骤详见 **[DATASET.md](DATASET.md)**；第三方源码与资产的许可说明见 **[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)**。
+> 数据集、目录、字段格式和重新生成步骤详见 **[DATASET.md](DATASET.md)**；权重、原文件名、放置路径与北航云盘入口见 **[WEIGHTS.md](WEIGHTS.md)**；第三方源码与资产的许可说明见 **[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)**。
 
 - 最终语义模型：全量语义掩码 + LoRA 0.6，8 卡 DDP 训练 4,000 步。
 - 最终几何模型：几何掩码 + LoRA 0.6，单卡训练 15,840 步。
@@ -14,6 +14,7 @@
 ```text
 face_anon_repro/
 ├── README.md                      本文件
+├── WEIGHTS.md                     权重获取、原文件名、放置路径与最终语义模型
 ├── DATASET.md                     数据集、X′ 格式与字段说明
 ├── THIRD_PARTY_NOTICES.md         第三方代码/资产的来源与许可提示
 ├── .gitignore                     不提交数据集、权重、输出和日志
@@ -95,9 +96,9 @@ source activate_faceanon.sh
 
 `requirements.txt` 是本实验使用的主要依赖；`environment.yml` 是原始的 Conda 环境定义。若脱离原服务器，请按 CUDA 版本先安装 `torch`/`torchvision`，再安装其余依赖。`activate_faceanon.sh` 中的 `/home/chy/anaconda3/...` 是原服务器路径，需要按实际环境修改。
 
-### 3.3 必需权重（本包不附带）
+### 3.3 必需权重（GitHub 仓库不附带；本地完整材料已包含）
 
-请从原 `face_anon` 工程或实验服务器复制以下文件，放到本包对应路径：
+项目专用权重通过北航云盘发布（入口、原文件名、放置路径和 SHA256 见 [`WEIGHTS.md`](WEIGHTS.md)）；公开预训练模型按原来源准备。本地完整提交材料 `13组_图像生成_完整提交材料` 中已按以下路径放好全部模型缓存，不需要手工复制。
 
 | 文件 | 用途 |
 |---|---|
@@ -105,8 +106,9 @@ source activate_faceanon.sh
 | `models/genderage.onnx` | 性别/年龄属性评估 |
 | `models/lora_g_arc1000_v7.pt` | 几何/语义训练的初始化 LoRA |
 | `models/lora_g_full16k_v7.pt` | 最终几何模型 |
-| `models/e_mean_full16k_v7.pt` | 非身份特征均值 |
-| `semantic_v1/models/lora_g_full16k_semantic_v1.pt` | 最终语义模型 |
+| `models/e_mean_full16k_v7.pt` | 几何/语义评估使用的非身份特征均值 |
+| `semantic_v1/models/lora_g_full16k_semantic_v1.pt` | **最终语义模型（课程报告 / Kaggle 使用）** |
+| `semantic_v1/models/e_mean_semantic_v1.pt` | 语义训练产出的非身份均值 |
 | `third_party/Face-Anonymization/assets/face_parsing/38_G.pth` | FaceParseNet50 权重 |
 
 另外需要：
@@ -116,7 +118,7 @@ source activate_faceanon.sh
 - `w600k_r50.onnx` 可由 `python scripts/download_models.py` 下载；
 - `38_G.pth` 可由 `python scripts/download_parser.py` 下载（脚本中的 Google Drive 文件 ID 为原实验使用的权重）。
 
-本包**不包含**权重和数据集，避免把大文件混入代码仓库。
+GitHub 仓库不包含权重和数据集，避免把大文件混入代码仓库；本项目发布的权重包和本地完整提交材料中已包含复现所需的项目权重，公开预训练模型缓存也已保留在本地完整材料中。
 
 ### 3.4 数据目录
 
@@ -272,7 +274,7 @@ python scripts/make_submission.py \
 2. 几何版与语义版的训练卡数、步数、X′ 构建配置不同，不是严格的控制变量实验；
 3. 验证集只有 20 张，checkpoint 选择存在不确定性；
 4. 语义掩码对透明眼镜、遮挡、侧脸和低分辨率人脸可能失败；关键点不足时回退到几何掩码；
-5. 本包不包含训练数据、权重和生成结果，只包含复现代码、配置、ID 映射和说明。
+5. GitHub 仓库不包含训练数据、项目和公开模型权重以及生成结果；项目权重通过北航云盘发布，本地完整提交材料中已保留全部模型缓存。
 
 ## 6. 结果文件位置（复现后生成）
 
